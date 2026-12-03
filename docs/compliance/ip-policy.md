@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.0`
+- Version: `v0.3.0`
 - Last updated: `2026-12-04`
-- Changeset: `Added a proposed Dependency and asset admission section (criteria, licence classes, recording, quarantine) for the product owner's decision in issue #1. Not approved policy yet.`
+- Changeset: `Dependency and asset admission section approved as written by the product owner (2026-12-04, issue #1); status banner updated. No change to the criteria or licence classes.`
 - Tipe: `referensi`
 
 ## Independent development
@@ -50,7 +50,7 @@ The diagram shows research kept separate from implementation, with implementers 
 
 ## Dependency and asset admission
 
-> **Status: proposed.** This section is a draft for the product owner's decision under [issue #1](https://github.com/ahliweb/awdesa/issues/1) (provenance worksheet checklist item 9). It is not approved policy until that decision is recorded.
+> **Status: approved.** Approved as written by the product owner on 2026-12-04 (standard choice dialog), recorded on [issue #1](https://github.com/ahliweb/awdesa/issues/1) and in provenance worksheet checklist item 9. Amendments go through a pull request and a new owner decision. The licence classes are a project policy, not legal advice.
 
 A dependency is any package, library, tool, CI action or container image used to build, test or run AWDesa. An asset is any image, icon, font, map layer, dataset, template, text or media file shipped with the product or its documentation. Nothing is admitted without a recorded admission decision in the pull request that introduces it.
 
@@ -63,7 +63,7 @@ A dependency is any package, library, tool, CI action or container image used to
 5. **Privacy.** It sends no telemetry or resident data to third parties by default; any external service also passes integration admission (AWDS-F10).
 6. **Assets.** Rights are documented: author, licence, source URL and retrieval date. No restricted, scraped or competitor material, no real personal data, no photographs of identifiable people without documented consent.
 
-### Licence classes (proposed)
+### Licence classes
 
 | Class | Licences | Decision |
 | --- | --- | --- |
@@ -101,6 +101,10 @@ The diagram shows that every new dependency or asset passes a licence class chec
 - Do not import raw benchmark materials.
 
 ## Changelog
+
+### 2026-12-04 - v0.3.0
+
+- Dependency and asset admission: status changed from proposed to approved (owner decision 2026-12-04, option "approve as written", recorded on #1). Criteria and licence classes unchanged.
 
 ### 2026-12-04 - v0.2.0
 

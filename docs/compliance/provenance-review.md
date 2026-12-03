@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.1`
+- Version: `v0.2.0`
 - Last updated: `2026-12-04`
-- Changeset: `Checklist item 9 now points to the proposed Dependency and asset admission section of the IP policy. Records no decision.`
+- Changeset: `Recorded the owner decision on checklist item 9 (dependency and asset admission policy approved as written, 2026-12-04). Overall F01 decision still open.`
 - Tipe: `referensi`
 
 This worksheet is the review instrument for [issue #1](https://github.com/ahliweb/awdesa/issues/1) (AWDS-F01). It is a draft prepared for the product owner. It is not a review and records no approval.
@@ -81,7 +81,7 @@ Derived from [IP policy](ip-policy.md) and the acceptance criteria of [issue #1]
 | 6 | Research and implementation are separated: implementers get neutral specs and audited AWCMS code only | IP policy, independent development |  |  |  |
 | 7 | Human review happens before merge; uncertain components are quarantined and then approved or replaced | IP policy, independent development and pre-publication audit |  |  |  |
 | 8 | Copyright ownership and asset rights are documented; no guarantee of non-infringement without review | IP policy, independent development |  |  |  |
-| 9 | Dependency and asset admission policy is approved, with the decision date and option recorded on issue #1 | Issue #1 acceptance criterion 3; proposed policy in [IP policy, Dependency and asset admission](ip-policy.md#dependency-and-asset-admission) |  |  |  |
+| 9 | Dependency and asset admission policy is approved, with the decision date and option recorded on issue #1 | Issue #1 acceptance criterion 3; policy in [IP policy, Dependency and asset admission](ip-policy.md#dependency-and-asset-admission) | Approved as written (policy now in force) | Product owner (standard choice dialog) | 2026-12-04 |
 | 10 | DCO contributor rights policy is approved; a CLA or dual licensing needs a separate decision and rights | IP policy, licensing; issue #1 scope |  |  |  |
 | 11 | AGPL-3.0-only for original product code; MIT notices preserved on upstream code | IP policy, licensing |  |  |  |
 | 12 | Original documentation is CC BY-SA 4.0; trademarks are kept separate | IP policy, licensing |  |  |  |
@@ -94,7 +94,7 @@ Derived from [IP policy](ip-policy.md) and the acceptance criteria of [issue #1]
 
 ## Decision record
 
-Only the product owner fills this section. This document records no approval as of its version. Evidence is a signed, sanitized review comment on [issue #1](https://github.com/ahliweb/awdesa/issues/1); the merge of this worksheet is not an approval.
+Only the product owner fills this section; it records the overall F01 decision, which is still open. Decisions on individual checklist rows are recorded in the checklist (item 9 decided 2026-12-04). Evidence is a signed, sanitized review comment on [issue #1](https://github.com/ahliweb/awdesa/issues/1); the merge of this worksheet is not an approval.
 
 | Field | Entry |
 |---|---|
@@ -116,6 +116,10 @@ flowchart LR
 The diagram shows the review flow from preparing this worksheet to reviewing each source, recording the decision on issue #1 and then updating the repository status.
 
 ## Changelog
+
+### 2026-12-04 - v0.2.0
+
+- Checklist item 9 decided by the product owner on 2026-12-04: dependency and asset admission policy approved as written. The overall F01 decision record remains empty.
 
 ### 2026-12-04 - v0.1.1
 
