@@ -1,0 +1,68 @@
+# Security gate. Today: secret scan only (gitleaks over the pushed or PR commit range).
+# Required status check: "secret-scan" (the job name below).
+#
+# Deliberately NO `paths` filter: a required check that never reports blocks merging forever.
+# Deliberately NO CodeQL (forbidden by repository policy).
+#
+# Deferred until product code exists (epic AWDS-F08, issue #8): OpenGrep SAST and `bun audit`.
+# They need a package manifest and source to analyse; see docs/engineering/ci.md.
+name: security
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GITLEAKS_VERSION: 8.30.1
+  # sha256 of gitleaks_8.30.1_linux_x64.tar.gz. Source: the "digest" field of that asset on the official
+  # GitHub release v8.30.1 (gh release view v8.30.1 -R gitleaks/gitleaks --json assets), cross-checked
+  # against the published gitleaks_8.30.1_checksums.txt of the same release. Pattern follows the
+  # internal cross-portfolio standard. Update both values together when bumping the version.
+  GITLEAKS_SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+
+jobs:
+  secret-scan:
+    name: secret-scan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      # actions/checkout v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0 # the commit range (or full history) must be available to gitleaks
+          persist-credentials: false
+
+      - name: Gitleaks (pinned version, verified checksum, commit range)
+        env:
+          # Event values go through env, never interpolated into the script, so they cannot inject commands.
+          EVENT_NAME: ${{ github.event_name }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          PUSH_AFTER: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          url="https://github.com/gitleaks/gitleaks/releases/download/v${GITLEAKS_VERSION}/gitleaks_${GITLEAKS_VERSION}_linux_x64.tar.gz"
+          curl -fsSL --retry 3 -o "$tmp/gitleaks.tgz" "$url"
+          echo "${GITLEAKS_SHA256}  $tmp/gitleaks.tgz" | sha256sum -c -
+          tar -xzf "$tmp/gitleaks.tgz" -C "$tmp" gitleaks
+          # Scan range: PR = base..head, push = before..after; a push without a usable `before`
+          # (new branch, all zeros) scans the full history. Any gitleaks error fails the job.
+          args=(git --no-banner --redact --verbose)
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            args+=("--log-opts=${PR_BASE}..${PR_HEAD}")
+          elif [ -n "$PUSH_BEFORE" ] && ! printf '%s' "$PUSH_BEFORE" | grep -Eq '^0+$'; then
+            args+=("--log-opts=${PUSH_BEFORE}..${PUSH_AFTER}")
+          fi
+          # --redact keeps secret values out of the log. Default rules; add --config only if a repo rule file is needed.
+          "$tmp/gitleaks" "${args[@]}" .

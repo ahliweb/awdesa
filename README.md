@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
+- Version: `v0.1.1`
 - Last updated: `2026-12-03`
-- Changeset: `Initial baseline with metadata and changelog; documentation index table added linking every docs file; existing statements kept. No change in substance.`
+- Changeset: `Documentation index: added the CI checks document (docs/engineering/ci.md).`
 - Tipe: `referensi`
 
 Open Technology, Empowered Villages. | Teknologi terbuka, desa berdaya.
@@ -36,6 +36,7 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 | [Civic design](docs/design/civic-design.md) | Original design tokens, journeys and accessibility tests |
 | [Quality and operations](docs/engineering/quality-operations.md) | Definition of Ready/Done, CI and production gates |
 | [Backlog](docs/engineering/backlog.md) | 54 registered issues, dependencies and traceability |
+| [CI checks](docs/engineering/ci.md) | docs-lint and secret-scan checks, local run, known gaps |
 | [Roadmap](docs/roadmap.md) | Phased roadmap |
 | [Status](docs/status.md) | Current repository state |
 
@@ -61,6 +62,10 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 Code AGPL-3.0-only; original documentation CC BY-SA 4.0 unless otherwise marked. Upstream MIT notices remain intact; third-party rights and trademarks remain separate. No government endorsement is claimed. Production requires legal, security and operational approval.
 
 ## Changelog
+
+### 2026-12-03 - v0.1.1
+
+- Added the CI checks document to the documentation index.
 
 ### 2026-12-03 - v0.1.0
 
