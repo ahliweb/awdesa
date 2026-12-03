@@ -2,12 +2,12 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
+- Version: `v1.0.0`
 - Last updated: `2026-12-04`
-- Changeset: `New proposed service model for issue #13 (AWDS-F13): principles, community support, commercial service catalogue, minimum contract terms, SLA placeholders, partner criteria and flow. Owner-set values left blank; records no decision.`
+- Changeset: `Approved by the product owner on 2026-12-04 (#13): principles, catalogue, minimum contract terms and partner criteria in force; SLA, price and format values still set by owner before the first offer.`
 - Tipe: `referensi`
 
-> **Status: proposed.** Draft for the product owner's decision under issue #13; not in force until that decision is recorded.
+> **Status: approved.** Principles, service catalogue, minimum contract terms and partner criteria approved by the product owner on 2026-12-04 (standard choice dialog), recorded on [issue #13](https://github.com/ahliweb/awdesa/issues/13). SLA values, prices, notice periods and export formats remain `(set by owner)` and must be set before the first commercial service is offered.
 
 This document states how community support and commercial or managed services around AWDesa are meant to work. It draws only on existing repository documents ([GOVERNANCE.md](../../GOVERNANCE.md), [SUPPORT.md](../../SUPPORT.md), [TRADEMARK.md](../../TRADEMARK.md), [SECURITY.md](../../SECURITY.md), the [PRD](../product/PRD.md), the [IP policy](../compliance/ip-policy.md), the [regulatory register](../compliance/regulatory.md), the [threat model](../security/privacy-threat-model.md) and [quality and operations](../engineering/quality-operations.md)). It is not legal advice, sets no prices and promises no response times.
 
@@ -97,16 +97,20 @@ The flow shows that every request is scoped and given a lawful basis first, is c
 
 ## Decision record
 
-To be completed by the product owner only. Not in force until filled and recorded on issue #13.
+Completed from the product owner's decision on 2026-12-04.
 
 | Field | Value |
 |---|---|
-| Decision date | |
-| Option chosen | |
-| SLA and price values set | |
-| Recorded on issue | |
+| Decision date | 2026-12-04 |
+| Option chosen | Approve principles and terms (Disarankan) |
+| SLA and price values set | No — remain `(set by owner)` until before the first commercial offer |
+| Recorded on issue | [#13](https://github.com/ahliweb/awdesa/issues/13) |
 
 ## Changelog
+
+### 2026-12-04 - v1.0.0
+
+- Approved by the product owner (standard choice dialog, 2026-12-04, #13): status changed from proposed to approved; decision record filled. SLA, price, notice and format values remain `(set by owner)`.
 
 ### 2026-12-04 - v0.1.0
 
