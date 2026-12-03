@@ -1,0 +1,49 @@
+# Local OpenGrep rules written for this repository (AGPL-3.0-only, like the rest of the repo).
+# Upstream rules are NOT stored here: the sast job fetches them at a pinned commit (see security.yml).
+rules:
+  - id: awdesa-child-process-shell
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: >-
+      child_process exec/execSync runs its argument through a shell, which allows command
+      injection. Use execFile/execFileSync or Bun.spawn with an argument array instead.
+    patterns:
+      - pattern-either:
+          - pattern: require("child_process").$FN(...)
+          - pattern: require("node:child_process").$FN(...)
+          - patterns:
+              - pattern-either:
+                  - pattern-inside: |
+                      $CP = require("child_process");
+                      ...
+                  - pattern-inside: |
+                      $CP = require("node:child_process");
+                      ...
+                  - pattern-inside: |
+                      import * as $CP from "child_process";
+                      ...
+                  - pattern-inside: |
+                      import * as $CP from "node:child_process";
+                      ...
+              - pattern: $CP.$FN(...)
+          - patterns:
+              - pattern-either:
+                  - pattern-inside: |
+                      import { ..., $FN, ... } from "child_process";
+                      ...
+                  - pattern-inside: |
+                      import { ..., $FN, ... } from "node:child_process";
+                      ...
+              - pattern: $FN(...)
+      - metavariable-regex:
+          metavariable: $FN
+          regex: ^(exec|execSync)$
+  - id: awdesa-spawn-shell-true
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: >-
+      Spawning a process with `shell: true` passes the command through a shell, which allows
+      command injection. Pass an argument array without a shell.
+    pattern-either:
+      - pattern: '$F(..., {..., shell: true, ...})'
+      - pattern: '$O.$F(..., {..., shell: true, ...})'
