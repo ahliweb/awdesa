@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.1`
+- Version: `v0.2.0`
 - Last updated: `2026-12-04`
-- Changeset: `Linked the provenance review worksheet used for the AWDS-F01 review (issue #1). No change to the policy.`
+- Changeset: `Added a proposed Dependency and asset admission section (criteria, licence classes, recording, quarantine) for the product owner's decision in issue #1. Not approved policy yet.`
 - Tipe: `referensi`
 
 ## Independent development
@@ -48,6 +48,52 @@ The diagram shows research kept separate from implementation, with implementers 
 - The source offer matches the deployed version; include build and install scripts as required, never secrets or real data.
 - Independent API clients are assessed case by case.
 
+## Dependency and asset admission
+
+> **Status: proposed.** This section is a draft for the product owner's decision under [issue #1](https://github.com/ahliweb/awdesa/issues/1) (provenance worksheet checklist item 9). It is not approved policy until that decision is recorded.
+
+A dependency is any package, library, tool, CI action or container image used to build, test or run AWDesa. An asset is any image, icon, font, map layer, dataset, template, text or media file shipped with the product or its documentation. Nothing is admitted without a recorded admission decision in the pull request that introduces it.
+
+### Admission criteria
+
+1. **Need and stack.** It fits the family-approved stack (Bun, Astro, PostgreSQL) and no already-admitted dependency covers the need. A new runtime, framework or language needs an ADR.
+2. **Licence.** The SPDX licence identifier is known, recorded, and compatible with AGPL-3.0-only for code, or with the target licence for documentation and assets.
+3. **Provenance.** The source is the official registry or publisher; version and checksum are pinned (lockfile with frozen install; CI actions pinned to a full commit SHA; container images pinned by digest).
+4. **Security.** No known critical or high vulnerability without a named risk owner and deadline; it is maintained, and its install scripts are reviewed.
+5. **Privacy.** It sends no telemetry or resident data to third parties by default; any external service also passes integration admission (AWDS-F10).
+6. **Assets.** Rights are documented: author, licence, source URL and retrieval date. No restricted, scraped or competitor material, no real personal data, no photographs of identifiable people without documented consent.
+
+### Licence classes (proposed)
+
+| Class | Licences | Decision |
+| --- | --- | --- |
+| Allowed for code | MIT, BSD-2-Clause, BSD-3-Clause, ISC, Apache-2.0, MPL-2.0, LGPL-2.1-or-later, LGPL-3.0, GPL-3.0, AGPL-3.0 | Admit after the criteria above |
+| Allowed for assets and docs | CC0-1.0, CC-BY-4.0, CC-BY-SA-4.0, OFL-1.1 (fonts), ODbL-1.0 (data, with attribution and database share-alike) | Admit with recorded attribution |
+| Review required | Licences not listed, dual licences, custom terms, "public domain" claims without a licence file | Quarantine until a maintainer decides and records it |
+| Not admitted | GPL-2.0-only, proprietary or no licence, SSPL, BUSL, non-commercial (CC-BY-NC) or no-derivatives (CC-BY-ND) terms | Replace |
+
+### Recording and audit
+
+- The pull request states each new dependency or asset with its SPDX identifier, source, pinned version or checksum, and admission criteria result.
+- Notices are kept in `THIRD_PARTY_NOTICES.md`; an SPDX or CycloneDX SBOM is produced in CI once product code exists (epic AWDS-F08, issue #8).
+- Transitive dependencies are checked by the same licence classes; an unknown or not-admitted transitive licence blocks the change.
+- Uncertain components are quarantined: not merged to `main` until approved or replaced.
+
+```mermaid
+flowchart TD
+ P[PR adds dependency\nor asset] --> L{Licence class}
+ L -->|Not admitted| X[Replace]
+ L -->|Review required| Q[Quarantine:\nmaintainer decision]
+ L -->|Allowed| C{Provenance pinned,\nsecurity, privacy,\nasset rights?}
+ Q -->|Approved| C
+ Q -->|Rejected| X
+ C -->|No| X
+ C -->|Yes| R[Record in PR,\nnotices and SBOM]
+ R --> M[Merge after\nrequired checks]
+```
+
+The diagram shows that every new dependency or asset passes a licence class check and then provenance, security, privacy and rights checks before it is recorded and merged; anything uncertain is quarantined and anything failing is replaced.
+
 ## Pre-publication audit
 
 - Audit SPDX/SBOM, transitive dependency licenses, assets, history, source provenance and outbound links before publication.
@@ -55,6 +101,10 @@ The diagram shows research kept separate from implementation, with implementers 
 - Do not import raw benchmark materials.
 
 ## Changelog
+
+### 2026-12-04 - v0.2.0
+
+- Added the proposed Dependency and asset admission section: admission criteria, proposed licence classes, recording and audit, quarantine flow diagram. Status proposed; decision pending in #1.
 
 ### 2026-12-04 - v0.1.1
 
