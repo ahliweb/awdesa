@@ -1,0 +1,199 @@
+# Issue form: epic (parent of sub-issues).
+# Follows the internal cross-portfolio issue and roadmap standard (DL-041).
+name: Epic
+description: Parent of several S or M sub-issues. An epic is not worked on directly.
+title: "[AWDS-<parent ID>/<SEQ>] epik: <summary>"
+labels: ["epik"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        An epic only binds and tracks. Every sub-issue must stand alone (its own Context and Acceptance Criteria).
+        Add sub-issues through the GitHub sub-issue feature; the task list below is the fallback and the initial plan.
+        For product slices, implementation sub-issues are created only after gate 9 (cross-spec review and Definition of Ready) passes for the slice, in the order 11.1 Frontend, 11.2 Backend, 11.3 Integration.
+        The title type for an epic is `epik` (the label value).
+        **This repository is public.** Never write secrets, personal or resident data, or private repository names or links here.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Why this epic exists. Name the source document or decision.
+    validations:
+      required: true
+  - type: input
+    id: goal
+    attributes:
+      label: Goal
+      description: One sentence describing the end result of the epic.
+    validations:
+      required: true
+  - type: input
+    id: parent_id
+    attributes:
+      label: Parent ID
+      description: "Parent requirement ID (`REQ`, `UI`, `THR`, `TBL`, `PERM`, `API`, comma-separated) or the stable `AWDS-xxx` ID this epic carries. Without a parent write `N/A (reason)`."
+      placeholder: "AWDS-M03"
+    validations:
+      required: true
+  - type: input
+    id: phase
+    attributes:
+      label: Phase or milestone
+      description: Phase name in the roadmap (see docs/roadmap.md), for example `F2 MVP`.
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Lawful source or provenance
+      description: "The public law or standard, or the signed sanitized user research, that this epic traces to. Do not cite restricted, private or competitor-specific sources."
+    validations:
+      required: true
+  - type: input
+    id: data_class
+    attributes:
+      label: Data classification
+      description: "Highest classification of data the epic touches, or `none (no data)`. Fixtures must be synthetic."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope (In/Out)
+      value: |
+        In:
+        - ...
+
+        Out:
+        - ...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: Planned sub-issues, one line each, in dependency order. Replace with `#number` once created.
+      value: |
+        - [ ] [AWDS-<parent ID>/01] <type>: ...
+        - [ ] [AWDS-<parent ID>/02] <type>: ...
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria (Given/When/Then)
+      description: Verifiable at epic level, beyond closing all sub-issues. Each item is a Given/When/Then scenario.
+      value: |
+        - [ ] Given ... When ... Then ...
+    validations:
+      required: true
+  - type: textarea
+    id: nfr
+    attributes:
+      label: Non-functional requirements (NFR)
+      description: "All four dimensions are required. Each holds a measurable criterion or `not relevant: reason`. Never invent thresholds; if none exists write `(set by owner)`."
+      value: |
+        - Security:
+        - Privacy:
+        - Performance:
+        - Accessibility:
+    validations:
+      required: true
+  - type: textarea
+    id: risk_rollback
+    attributes:
+      label: Risk and rollback
+      description: Impact if it fails, how to detect it, and how to roll back. If it touches no production system write `Does not touch production` and why.
+      placeholder: |
+        Impact:
+        Detection:
+        Rollback:
+    validations:
+      required: true
+  - type: textarea
+    id: test_plan
+    attributes:
+      label: Test plan
+      description: How the epic-level acceptance criteria are verified (kind, file or command), or the substitute evidence.
+    validations:
+      required: true
+  - type: checkboxes
+    id: dod
+    attributes:
+      label: Definition of Done
+      description: The epic is closed manually by the owner or orchestrator, never by a sub-issue PR.
+      options:
+        - label: All sub-issues are closed
+          required: true
+        - label: All epic-level acceptance criteria are verified
+          required: true
+        - label: Gate 9 record for the slice is linked and human approvals are recorded
+          required: true
+        - label: Affected documentation and status are updated
+          required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Issues that must finish first (`#number`), or write "none".
+      value: None
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: File paths, documents, decisions (ADR/DL) and parent requirement IDs.
+  - type: dropdown
+    id: completion_type
+    attributes:
+      label: Completion type
+      description: What counts as completion. A merge is not UAT or legal authorization.
+      options:
+        - code + evidence
+        - human review
+        - legal approval
+        - human sign-off
+        - project configuration
+    validations:
+      required: true
+  - type: textarea
+    id: approvals
+    attributes:
+      label: Human approvals required
+      description: "Who must approve before this epic is complete (legal officer, controller, security reviewer, operator, owner), or `none`."
+      value: None
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      description: An epic is by definition larger than S or M. No `ukuran:` label is applied to an epic.
+      options:
+        - L (epic, split into S/M sub-issues)
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Proposed priority
+      description: Triage sets the final label. P0 is reserved for active security incidents, data loss or release blockers.
+      options:
+        - P0
+        - P1
+        - P2
+        - P3
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Content safety check
+      options:
+        - label: This issue contains no secrets, tokens, keys or `.env` content
+          required: true
+        - label: This issue contains no personal or resident data (use synthetic or aggregate data)
+          required: true
+        - label: This issue names no private repositories, links or restricted materials
+          required: true
+        - label: Security, privacy and accessibility impact are assessed (results are in the NFR field)
+          required: true
