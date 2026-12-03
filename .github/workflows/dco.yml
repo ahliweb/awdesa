@@ -1,0 +1,42 @@
+# DCO sign-off gate: every non-merge commit of a pull request carries `Signed-off-by: Name <email>`
+# whose email equals the commit author email (scripts/dco-check.ts).
+# Candidate required status check: "dco" (the job name below). Making it required is an owner decision.
+#
+# Deliberately NO `paths` filter: a required check that never reports blocks merging forever.
+# Deliberately NO `push` to main trigger: GitHub-generated merge commits are not signed off, and the
+# commits already passed this check on the pull request before merging.
+name: dco
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dco:
+    name: dco
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      # actions/checkout v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 0 # base..head must be available locally
+          persist-credentials: false
+
+      # oven-sh/setup-bun v2.2.0, Bun version pinned exactly.
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: 1.4.5
+
+      - name: Check Signed-off-by on non-merge commits
+        env:
+          # Event values go through env, never interpolated into the script, so they cannot inject commands.
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: bun scripts/dco-check.ts "${PR_BASE}..${PR_HEAD}"
