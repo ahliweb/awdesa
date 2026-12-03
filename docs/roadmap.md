@@ -2,14 +2,16 @@
 
 ## Metadata
 
-- Version: `v1.0.0`
-- Last updated: `2026-12-03`
-- Changeset: `Initial phase roadmap F0-F5 mapped to the six GitHub milestones, with verifiable exit criteria, phase dependency diagram, gates, and status meanings. Replaces the one-line ROADMAP.md list.`
+- Version: `v1.1.0`
+- Last updated: `2026-12-04`
+- Changeset: `Vision: added the mission of inviting every Indonesian citizen, especially each village's own people, to build village potential through integrated village software (owner statement 2026-12-04).`
 - Tipe: `referensi`
 
 ## Vision
 
 AWDesa is an independent open-source platform for village administration, citizen services and village development in Indonesia. It is built for village officers, citizens (including assisted and offline users), village councils and authorized supervising offices. The goal is privacy-preserving, auditable service delivery and open data exchange that a village can run, export from and leave without lock-in. All core functionality is intended to be open; commercial services cover implementation, training, hosting and support. See the [README](../README.md) and the [PRD](product/PRD.md).
+
+**Mission.** One of AWDesa's missions is to invite every Indonesian citizen (WNI), especially the people of each village itself, to help build that village's potential in an integrated way, through integrated village software. This is a direction statement, not a feature or a date commitment; any work that follows from it still goes through the phases, gates and source traceability below.
 
 ## Principles
 
@@ -63,6 +65,10 @@ None yet. Any deferred or cancelled phase or item will be listed here with its r
 - **Human approvals are not replaced by a merge.** Legal, controller, security, operator and owner approvals stay open until actually given. The detailed quality and production gates are in [quality and operations](engineering/quality-operations.md).
 
 ## Changelog
+
+### 2026-12-04 - v1.1.0
+
+- Vision: added the mission statement (owner statement 2026-12-04) of inviting every Indonesian citizen, especially each village's own people, to build village potential through integrated village software. Phases, exit criteria and status unchanged.
 
 ### 2026-12-03 - v1.0.0
 
