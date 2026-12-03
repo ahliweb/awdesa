@@ -1,0 +1,2 @@
+# ADR-0001 — Product foundation
+Status: accepted direction, implementation pending. Use audited public AWCMS-ONE template with product-owned backend and lifecycle; AWCMS upstream MIT unchanged, AWDesa AGPL-3.0-only; original documentation CC BY-SA 4.0. Independent design/code. Pin revision, inspect actual contracts, preserve notices and exclude restricted assets/history. No template runtime dependency. Tradeoff: copyleft obligations and upstream sync discipline.

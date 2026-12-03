@@ -1,0 +1,8 @@
+# Agent working contract
+1. Read README, status, PRD, architecture, IP policy and backlog. Treat proposals as proposals; inspect public upstream AGENTS, ADRs, status, code, contracts and tests at pinned revision before changes.
+2. Use AWCMS-ONE directly as product template after audit; only family-approved stack. Product owns backend/data/routes/deployment. Generic capabilities require upstream admission ADR and regression tests. No dependency on template runtime.
+3. Public artifacts: approved public repository references only; never import private history, secrets, internal source, customer data, restricted code/assets/designs or competitor-specific references. Independent requirements, original code/UI and provenance. Verify links; no raw research notes.
+4. AWSES: discovery/grilling → glossary → ADR/spec → atomic issues → implementation → tests → independent review → human review/UAT → release → retro. GitHub Projects, issue dependencies and evidence; branch per issue, PR, protected main; semver/changelog; immutable applied migrations. Keep docs/status.md accurate.
+5. Default-deny RBAC/ABAC, FORCE RLS with non-bypass application roles, explicit tenant+scope, redaction, audit, single-flight/idempotency, OpenAPI/AsyncAPI parity, migration safety and family conformance. Never expose personal data in logs/fixtures/issues. Run actual gates and disclose failures.
+6. Persona apps separate consumers; Astro admin/public; LynxJS only after PoC and ADR. No external AI with resident data by default; human decisions.
+7. Each issue has acceptance tests, source trace, dependencies, risk, completion type, docs and review. Merge is not UAT/legal authorization. Fail closed on legal, privacy, provenance and security gates.

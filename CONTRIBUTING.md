@@ -1,0 +1,2 @@
+# Contributing
+Start with sanitized issue, user outcome, lawful/functional source, risk, scope, dependency, accessibility and acceptance tests. Feature branch, DCO sign-off (https://developercertificate.org/), SPDX identifiers, provenance, compatible dependencies. Run affected/full family gates; PR links issue and evidence. Independent review for auth/privacy/sync/migrations. No live data, confidential links, credentials, proprietary content or restricted screenshots. Bilingual user-facing changes, changelog and ADR where applicable. Human approval separate from merge.

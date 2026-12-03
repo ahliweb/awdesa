@@ -1,0 +1,2 @@
+# Copyright and licensing
+Original AWDesa code: AGPL-3.0-only. Copyright belongs to respective rights holders; stewardship by PT Ahli Web Internasional is not proof of ownership of each contribution. Verify employment/assignment and contribution rights. Original documentation CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) unless otherwise marked. Logos/third-party assets excluded unless expressly licensed. Preserve MIT notices in substantial upstream copies. No real personal data, secrets or restricted assets in distribution.

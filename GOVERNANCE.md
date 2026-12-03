@@ -1,0 +1,2 @@
+# Governance
+Steward: PT Ahli Web Internasional. Product owner prioritizes; maintainers review architecture/code; security/privacy reviewers approve controls; community proposes improvements; authorized government representatives approve lawful processing and production. Public ADRs and roadmap, not confidential deliberations. Consensus where possible, otherwise documented maintainer decision. DCO initially; dual licensing needs separate approval and rights. No core paywall. No government endorsement claim.
