@@ -2,12 +2,12 @@
 
 ## Metadata
 
-- Version: `v1.0.0`
-- Last updated: `2026-12-03`
-- Changeset: `Rewrote the backlog to the issue and roadmap standard: label taxonomy, priority remapping, epic rationale, dependency backbone diagram, and a table with kind, labels and milestone per issue. Dependency data is unchanged.`
+- Version: `v1.1.0`
+- Last updated: `2026-12-04`
+- Changeset: `Added the GitHub Project tracking section: where phase, priority, status, ID, dependency, risk and evidence live; issue status rules; no automatic closure of approval work.`
 - Tipe: `referensi`
 
-54 issues are registered: 14 foundation and governance issues and 40 product modules. All are open at baseline; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. The GitHub Project fields (ID, phase, priority, status, dependency, risk and evidence) are configured under [#14](https://github.com/ahliweb/awdesa/issues/14); approval work is never closed automatically. Update status only from evidence.
+54 issues are registered: 14 foundation and governance issues and 40 product modules. All are open at baseline; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. Project tracking is described in [GitHub Project tracking](#github-project-tracking); approval work is never closed automatically. Update status only from evidence.
 
 ## Label taxonomy applied
 
@@ -67,6 +67,26 @@ flowchart LR
 ```
 
 The diagram summarizes the backbone: `AWDS-F01` leads to the regulatory mapping, the template and the planning setup; the template and regulatory mapping lead to the tenant, design, contract and CI foundations; those foundations feed the MVP modules, which together with the foundations lead to the pilot gate `AWDS-F12`, while expansion and ecosystem modules build on the tenant, privacy and contract foundations. Some modules also depend on single modules (for example `AWDS-M03`) or on `AWDS-F09`, `AWDS-F10`; the table below is the complete list.
+
+## GitHub Project tracking
+
+All open issues are items in the maintainers' GitHub Project (owner-only, configured 2026-12-04 under [#14](https://github.com/ahliweb/awdesa/issues/14)). The project's fields are governed by the maintainers' project registry, and no repository-specific fields are added. Each tracking dimension lives here:
+
+| Dimension | Where it lives |
+| --- | --- |
+| ID | Stable `AWDS-xxx` prefix in the issue title |
+| Phase | Repository milestone (F0–F5), shown by the project's built-in Milestone field |
+| Priority | `prioritas:` label |
+| Status | Project field "Tahap" (planned, ready, running, waiting, done, cancelled); issues labelled `status:diblokir` or `status:perlu-keputusan` sit in "waiting" |
+| Dependency | Dependencies section of the issue body and the table below |
+| Risk | Risk and rollback section (tasks) or evidence and guardrails (epics) of the issue body |
+| Evidence | Linked pull requests, gate records and audit comments on the issue |
+
+Issue status rules:
+
+- An issue is the source of truth; a project card is a view and never replaces gate 9 or gate 15.
+- Pull requests close only work issues, with `Closes #n`. Epics, the gate tracker AWDS-F12 and human-approval issues are closed manually after their exit criteria or recorded decision have evidence.
+- Issues not pursued are closed as `not planned` with a reason; duplicates as `duplicate` with a link.
 
 ## Issue table
 
@@ -132,6 +152,10 @@ The diagram summarizes the backbone: `AWDS-F01` leads to the regulatory mapping,
 Verified on 2026-12-03 with a script over the table data: 54 unique IDs, all referenced dependencies exist, the directed dependency graph is acyclic, and the dependency data is identical to the previous version of this table. Specification path existence was verified when the backlog was first registered and was not re-run for this rewrite. This is planning validation only, not runtime, legal or security approval.
 
 ## Changelog
+
+### 2026-12-04 - v1.1.0
+
+- Added the GitHub Project tracking section (dimension mapping and issue status rules) after the project was configured.
 
 ### 2026-12-03 - v1.0.0
 
