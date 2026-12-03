@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.0`
+- Version: `v0.3.0`
 - Last updated: `2026-12-04`
-- Changeset: `Replaced the non-existent "verified maintainer contact" with the interim reporting channels that exist today; text split into sections. Conduct rules unchanged.`
+- Changeset: `Added the handling, actions, confidentiality and appeal process approved by the owner (2026-12-04, #13); recorded that the permanent channel is a role email whose address is still pending.`
 - Tipe: `panduan`
 
 ## Scope
@@ -28,18 +28,56 @@ A dedicated conduct contact does not exist yet. Until it is published here, use 
 - **Abusive comments, issues or pull requests:** use GitHub's "Report content" option on the item.
 - Never report conduct problems in a public issue if the report would expose the person affected.
 
-A dedicated conduct contact must be established and published here before community launch; this is tracked in [issue #13](https://github.com/ahliweb/awdesa/issues/13).
+The permanent channel will be a dedicated role email address (owner decision 2026-12-04). The address has not been provided yet, so nothing is published; it must be published here before community launch ([issue #13](https://github.com/ahliweb/awdesa/issues/13)). Until then the interim channels above apply.
 
 ## Handling reports
 
-Before community launch, the project must have in place:
+> **Status: approved.** Approved as drafted by the product owner on 2026-12-04 (standard choice dialog), recorded on [issue #13](https://github.com/ahliweb/awdesa/issues/13). The case-record retention period is still to be set by the owner.
 
-- fair investigation;
-- confidentiality for reporters and the people affected;
-- proportionate action;
-- an appeal process.
+### Who handles a report
+
+- Conduct responders are the maintainers designated by the steward (PT Ahli Web Internasional), listed in [GOVERNANCE.md](GOVERNANCE.md).
+- A responder who is involved in, or has a conflict of interest with, a report steps aside. If every responder is involved, the steward appoints another person to handle it.
+
+### Steps
+
+1. **Acknowledge** receipt to the reporter. Target: two business days; this is a target, not an SLA.
+2. **Contain first** when personal data, doxxing or safety is involved: hide or remove the content, remove the personal data, and lock or limit the thread before investigating.
+3. **Investigate fairly:** review the evidence, hear the person reported and the reporter, and keep the case record private.
+4. **Decide** a proportionate action (below) and record the reason.
+5. **Inform** the reporter and the person reported of the outcome and of the right to appeal.
+
+### Actions
+
+Actions are proportionate to impact and repetition:
+
+| Level | Action |
+| --- | --- |
+| 1 | Private note asking for a correction |
+| 2 | Formal warning with the consequences of repetition |
+| 3 | Temporary restriction from project spaces (GitHub interaction limits or block) |
+| 4 | Permanent ban from project spaces |
+
+Disclosure of personal data or a threat to safety may lead directly to level 3 or 4.
+
+### Confidentiality and records
+
+- The reporter's identity is not disclosed without their consent.
+- Case records hold only what the decision needs, are visible only to the responders and the appeal reviewer, and are kept no longer than the retention period (set by owner).
+- No case details are posted in public issues.
+
+### Appeal
+
+- The reporter or the person reported may appeal within the period stated in the decision, through the same reporting channel.
+- The appeal is reviewed by someone who did not take the original decision: another maintainer or a person appointed by the steward.
+- The appeal decision is recorded with its reason and is final within the project.
 
 ## Changelog
+
+### 2026-12-04 - v0.3.0
+
+- Handling reports: responders and conflict of interest, five steps, four action levels, confidentiality and records, appeal. Approved as drafted by the owner on 2026-12-04 (#13); retention period still to be set by the owner.
+- Reporting: permanent channel decided as a dedicated role email; address pending, nothing published; interim channels remain.
 
 ### 2026-12-04 - v0.2.0
 
