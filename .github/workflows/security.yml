@@ -1,11 +1,12 @@
-# Security gate. Today: secret scan only (gitleaks over the pushed or PR commit range).
-# Required status check: "secret-scan" (the job name below).
+# Security gate: secret scan (gitleaks over the pushed or PR commit range) and SAST (OpenGrep).
+# Required status check: "secret-scan". The "sast" job reports on every run; whether it becomes a
+# required check is the owner's ruleset decision.
 #
 # Deliberately NO `paths` filter: a required check that never reports blocks merging forever.
 # Deliberately NO CodeQL (forbidden by repository policy).
 #
-# Deferred until product code exists (epic AWDS-F08, issue #8): OpenGrep SAST and `bun audit`.
-# They need a package manifest and source to analyse; see docs/engineering/ci.md.
+# Deferred until product code exists (epic AWDS-F08, issue #8): `bun audit` (needs a package manifest
+# and lockfile); see docs/engineering/ci.md.
 name: security
 
 on:
@@ -27,6 +28,15 @@ env:
   # against the published gitleaks_8.30.1_checksums.txt of the same release. Pattern follows the
   # internal cross-portfolio standard. Update both values together when bumping the version.
   GITLEAKS_SHA256: 551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb
+  # OpenGrep engine (LGPL-2.1). sha256 of the opengrep_linux_x86 asset of release v2.1.0: the asset's
+  # "digest" field on the official GitHub release (gh api repos/opengrep/opengrep/releases/tags/v2.1.0).
+  # Update both values together when bumping the version.
+  OPENGREP_VERSION: v2.1.0
+  OPENGREP_SHA256: d6a68a84c01a3d8ee933f60847decf1b4d0fd7791a26833b32b95922baf28974
+  # opengrep-rules ("Commons Clause" over LGPL-2.1): fetched at this commit for CI use only, never
+  # stored in or shipped with this repository. Admitted for CI only by owner decision 2026-12-04
+  # (docs/compliance/ip-policy.md). Only the JavaScript and TypeScript rule files are used.
+  OPENGREP_RULES_COMMIT: f1d2b562b414783763fd02a6ed2736eaed622efa
 
 jobs:
   secret-scan:
@@ -66,3 +76,51 @@ jobs:
           fi
           # --redact keeps secret values out of the log. Default rules; add --config only if a repo rule file is needed.
           "$tmp/gitleaks" "${args[@]}" .
+
+  sast:
+    name: sast
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      # actions/checkout v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+
+      # oven-sh/setup-bun v2.2.0
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: 1.4.5
+
+      - name: Gate unit tests
+        run: bun test scripts/sast-gate.test.ts
+
+      - name: OpenGrep (pinned binary and rules commit, local rules, baseline gate)
+        env:
+          SEMGREP_SEND_METRICS: "off"
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          curl -fsSL --retry 3 -o "$tmp/opengrep" \
+            "https://github.com/opengrep/opengrep/releases/download/${OPENGREP_VERSION}/opengrep_linux_x86"
+          echo "${OPENGREP_SHA256}  $tmp/opengrep" | sha256sum -c -
+          chmod +x "$tmp/opengrep"
+          # Rules at the pinned commit; the fetched commit id is checked before use.
+          git init -q "$tmp/rules-src"
+          git -C "$tmp/rules-src" fetch -q --depth 1 https://github.com/opengrep/opengrep-rules.git "$OPENGREP_RULES_COMMIT"
+          git -C "$tmp/rules-src" checkout -q FETCH_HEAD
+          test "$(git -C "$tmp/rules-src" rev-parse HEAD)" = "$OPENGREP_RULES_COMMIT"
+          mkdir -p "$tmp/rules"
+          (cd "$tmp/rules-src" && find javascript typescript -type f \( -name '*.yaml' -o -name '*.yml' \) \
+            ! -name '*.test.yaml' ! -name '*.fixed.yaml' -print0 | xargs -0 cp --parents -t "$tmp/rules")
+          test "$(find "$tmp/rules" -type f | wc -l)" -gt 0
+          # The gate runs even when the engine exits non-zero, so its reasons are printed; either failure fails the job.
+          scan_rc=0
+          "$tmp/opengrep" scan --config "$tmp/rules" --config .github/opengrep/rules \
+            --disable-version-check --json --json-output "$tmp/report.json" --quiet \
+            --exclude node_modules --exclude .git . > /dev/null || scan_rc=$?
+          gate_rc=0
+          bun scripts/sast-gate.ts "$tmp/report.json" .github/opengrep/baseline.json || gate_rc=$?
+          if [ "$scan_rc" -ne 0 ]; then echo "opengrep exited with $scan_rc"; exit 1; fi
+          exit "$gate_rc"

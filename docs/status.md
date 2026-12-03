@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.5.0`
+- Version: `v0.6.0`
 - Last updated: `2026-12-04`
-- Changeset: `Conduct and security role mailboxes published (awdesa-conduct@ and awdesa-security@ahlikoding.com, #13); trademark clearance still pending.`
+- Changeset: `SAST job (OpenGrep, pinned) added to CI, not required; opengrep-rules admitted for CI only. #3 unblocked (#1 closed); #2 waits for the legal officer.`
 - Tipe: `referensi`
 
 ## Baseline
@@ -21,17 +21,18 @@
 ## Repository settings (verified 2026-12-04)
 
 - GitHub private vulnerability reporting is enabled; see [SECURITY](../SECURITY.md).
-- CI on every pull request and push to `main`: `docs-lint` and `secret-scan` (both required); `dco` sign-off check on pull requests (not required); see [CI checks](engineering/ci.md).
+- CI on every pull request and push to `main`: `docs-lint` and `secret-scan` (both required); `sast` (OpenGrep with pinned rules and a baseline gate) and the `dco` sign-off check (both not required); see [CI checks](engineering/ci.md).
 - Ruleset on `main`: pull request required, `docs-lint` and `secret-scan` must pass, no force-push, no deletion. No approving review is required (single maintainer); human approval of legal, UAT and production gates stays separate from merge.
 
 ## Not yet present
 
-No application or template initialization, deployment, real data, live integration, product CI (tests, SAST, dependency audit, SBOM, provenance; tracked in [#8](https://github.com/ahliweb/awdesa/issues/8)), UAT or production approval.
+No application or template initialization, deployment, real data, live integration, product CI (tests, dependency audit, SBOM, provenance; tracked in [#8](https://github.com/ahliweb/awdesa/issues/8)), UAT or production approval.
 
 ## Open items
 
 - F01 provenance review approved with conditions on 2026-12-04 ([#1](https://github.com/ahliweb/awdesa/issues/1), closed). Conditions met: requirement-to-source trace and DCO check; SBOM and dependency audit remain with [#8](https://github.com/ahliweb/awdesa/issues/8).
-- Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)), trademark clearance, source/asset audit, residency decision and pilot agreements.
+- Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)): the maintainer draft (worksheet and register) is ready; the next step is the legal officer's review. Also open: trademark clearance, source/asset audit, residency decision and pilot agreements.
+- Template initialization ([#3](https://github.com/ahliweb/awdesa/issues/3)) is no longer blocked since #1 closed; the next step is a written audit of the AWCMS-ONE template at a pinned commit, then gate 9.
 - Gate 9 (cross-spec review / Definition of Ready) has not been run for any slice, so no implementation sub-issue exists yet.
 
 ## Community and governance (verified 2026-12-04)
@@ -46,6 +47,10 @@ No application or template initialization, deployment, real data, live integrati
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-04 - v0.6.0
+
+- CI: `sast` job added (not required); opengrep-rules admitted for CI only. #3 unblocked; #2 waits for the legal officer.
 
 ### 2026-12-04 - v0.5.0
 

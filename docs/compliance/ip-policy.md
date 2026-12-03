@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.3.0`
+- Version: `v0.4.0`
 - Last updated: `2026-12-04`
-- Changeset: `Dependency and asset admission section approved as written by the product owner (2026-12-04, issue #1); status banner updated. No change to the criteria or licence classes.`
+- Changeset: `Recorded admission decisions: OpenGrep engine (LGPL-2.1) and opengrep-rules (Commons Clause over LGPL-2.1, CI use only, owner decision 2026-12-04). No change to the criteria or licence classes.`
 - Tipe: `referensi`
 
 ## Independent development
@@ -94,6 +94,14 @@ flowchart TD
 
 The diagram shows that every new dependency or asset passes a licence class check and then provenance, security, privacy and rights checks before it is recorded and merged; anything uncertain is quarantined and anything failing is replaced.
 
+### Admission decisions
+
+| Component | Use | Licence | Class | Decision |
+| --- | --- | --- | --- | --- |
+| gitleaks v8.30.1 | CI secret scan | MIT | Allowed for code | Admitted; binary pinned by SHA-256 |
+| OpenGrep v2.1.0 | CI static analysis engine | LGPL-2.1 | Allowed for code | Admitted; binary pinned by SHA-256 |
+| opengrep-rules at commit `f1d2b562` | CI static analysis rules (JavaScript and TypeScript only) | "Commons Clause" over LGPL-2.1 | Review required | Admitted for CI use only by owner decision 2026-12-04 (standard choice dialog): fetched during the CI job, never committed, vendored or shipped with AWDesa, and never sold or offered as a service. Any other use needs a new decision |
+
 ## Pre-publication audit
 
 - Audit SPDX/SBOM, transitive dependency licenses, assets, history, source provenance and outbound links before publication.
@@ -101,6 +109,10 @@ The diagram shows that every new dependency or asset passes a licence class chec
 - Do not import raw benchmark materials.
 
 ## Changelog
+
+### 2026-12-04 - v0.4.0
+
+- Added "Admission decisions": gitleaks and OpenGrep admitted (allowed class); opengrep-rules ("Commons Clause" over LGPL-2.1, review-required class) admitted for CI use only by owner decision 2026-12-04.
 
 ### 2026-12-04 - v0.3.0
 
