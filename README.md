@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.1`
-- Last updated: `2026-12-03`
-- Changeset: `Documentation index: added the CI checks document (docs/engineering/ci.md).`
+- Version: `v0.1.2`
+- Last updated: `2026-12-04`
+- Changeset: `Documentation index: added the provenance review worksheet and the legal review worksheet.`
 - Tipe: `referensi`
 
 Open Technology, Empowered Villages. | Teknologi terbuka, desa berdaya.
@@ -31,6 +31,8 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 | [Regulatory register](docs/compliance/regulatory.md) | Obligations, controls and gate owners |
 | [Standards](docs/compliance/standards.md) | Professional control map, not certification |
 | [IP policy](docs/compliance/ip-policy.md) | Independent development, provenance and licensing |
+| [Provenance review worksheet](docs/compliance/provenance-review.md) | Draft instrument for the product owner's provenance and IP review (AWDS-F01) |
+| [Legal review worksheet](docs/compliance/legal-review-worksheet.md) | Draft instrument for the legal officer's regulatory review (AWDS-F02) |
 | [Threat model](docs/security/privacy-threat-model.md) | Assets, risks, controls and DPIA requirements |
 | [Access matrix](docs/security/access-matrix.md) | Default-deny actor access and enforcement |
 | [Civic design](docs/design/civic-design.md) | Original design tokens, journeys and accessibility tests |
@@ -62,6 +64,10 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 Code AGPL-3.0-only; original documentation CC BY-SA 4.0 unless otherwise marked. Upstream MIT notices remain intact; third-party rights and trademarks remain separate. No government endorsement is claimed. Production requires legal, security and operational approval.
 
 ## Changelog
+
+### 2026-12-04 - v0.1.2
+
+- Added the provenance review worksheet and the legal review worksheet to the documentation index.
 
 ### 2026-12-03 - v0.1.1
 

@@ -2,12 +2,14 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
-- Last updated: `2026-12-03`
-- Changeset: `Initial baseline with metadata and changelog; text split into sections and a provenance flow diagram added from existing rules. No change in substance.`
+- Version: `v0.1.1`
+- Last updated: `2026-12-04`
+- Changeset: `Linked the provenance review worksheet used for the AWDS-F01 review (issue #1). No change to the policy.`
 - Tipe: `referensi`
 
 ## Independent development
+
+The [provenance review worksheet](provenance-review.md) is the draft instrument for the product owner's review of this policy and the evidence register.
 
 Accepted direction: independent requirements from legislation, public standards and user research, with original code and design.
 
@@ -53,6 +55,10 @@ The diagram shows research kept separate from implementation, with implementers 
 - Do not import raw benchmark materials.
 
 ## Changelog
+
+### 2026-12-04 - v0.1.1
+
+- Linked the provenance review worksheet. No change to the policy.
 
 ### 2026-12-03 - v0.1.0
 

@@ -2,12 +2,14 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
-- Last updated: `2026-12-03`
-- Changeset: `Initial baseline with metadata and changelog; text split into sections and an obligation-to-gate diagram added from the existing table. No change in substance.`
+- Version: `v0.1.1`
+- Last updated: `2026-12-04`
+- Changeset: `Linked the legal review worksheet used for the AWDS-F02 review (issue #2). No change to the obligations, controls or gates.`
 - Tipe: `referensi`
 
 Baseline sources R01–R06 are in [evidence](../research/evidence.md). Controls are proposed, pending article-by-article legal sign-off, amendments, local Perdes/Perkada and controller authorization.
+
+The [legal review worksheet](legal-review-worksheet.md) is the draft instrument for the legal officer's review of this register.
 
 ## Obligations, controls and gates
 
@@ -53,6 +55,10 @@ UU 14/2008 KIP; UU 25/2009 services; UU 24/2013 Adminduk; UU 43/2009 archives; U
 - Statutory retention and rights exceptions, procurement, registration, transfers and subcontractors are reviewed before production.
 
 ## Changelog
+
+### 2026-12-04 - v0.1.1
+
+- Linked the legal review worksheet. No change to the obligations, controls or gates.
 
 ### 2026-12-03 - v0.1.0
 
