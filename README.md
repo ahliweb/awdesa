@@ -2,14 +2,18 @@
 
 ## Metadata
 
-- Version: `v0.1.3`
+- Version: `v0.2.0`
 - Last updated: `2026-12-04`
-- Changeset: `Documentation index: added the proposed service model.`
+- Changeset: `Added a Mission section: inviting every Indonesian citizen, especially each village's own people, to build village potential through integrated village software (owner statement 2026-12-04).`
 - Tipe: `referensi`
 
 Open Technology, Empowered Villages. | Teknologi terbuka, desa berdaya.
 
 **Planning baseline: 2026-12-03. No application, deployment or certification is claimed.** Independent open-source village administration, citizen services and development platform stewarded by PT Ahli Web Internasional. All core functionality is intended to be open; commercial services include implementation, training, hosting and support. The product owns its backend and lifecycle.
+
+## Mission
+
+One of AWDesa's missions is to invite every Indonesian citizen (WNI), especially the people of each village itself, to help build that village's potential in an integrated way, through integrated village software. See the [roadmap vision](docs/roadmap.md#vision).
 
 Bahasa Indonesia: [README.id.md](README.id.md).
 
@@ -65,6 +69,10 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 Code AGPL-3.0-only; original documentation CC BY-SA 4.0 unless otherwise marked. Upstream MIT notices remain intact; third-party rights and trademarks remain separate. No government endorsement is claimed. Production requires legal, security and operational approval.
 
 ## Changelog
+
+### 2026-12-04 - v0.2.0
+
+- Added a Mission section (owner statement 2026-12-04): inviting every Indonesian citizen, especially each village's own people, to build village potential through integrated village software.
 
 ### 2026-12-04 - v0.1.3
 

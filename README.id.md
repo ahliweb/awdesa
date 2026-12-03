@@ -2,14 +2,18 @@
 
 ## Metadata
 
-- Version: `v0.1.3`
+- Version: `v0.2.0`
 - Last updated: `2026-12-04`
-- Changeset: `Indeks dokumentasi: menambah usulan model layanan.`
+- Changeset: `Menambah bagian Misi: mengajak seluruh WNI, khususnya warga desa itu sendiri, membangun potensi desa melalui software desa yang terintegrasi (pernyataan pemilik 2026-12-04).`
 - Tipe: `referensi`
 
 Status 3 Desember 2026: baseline perencanaan, belum ada implementasi atau layanan produksi.
 
 AWDesa mendukung pelayanan masyarakat, administrasi, pembangunan, transparansi, ekonomi dan kualitas data desa. Seluruh modul inti terbuka, dapat dipasang sendiri dan didukung layanan profesional. Fondasi hanya keluarga AWCMS; produk memiliki backend, basis data, secrets dan deployment sendiri.
+
+## Misi
+
+Salah satu misi AWDesa adalah mengajak seluruh warga negara Indonesia (WNI), khususnya warga dari desa itu sendiri, agar dapat membangun potensi desanya secara terintegrasi melalui software desa yang terintegrasi. Lihat [visi di roadmap](docs/roadmap.md#vision).
 
 Mulai dari [PRD](docs/product/PRD.md), [katalog modul](docs/product/modules.md), [arsitektur](docs/architecture/overview.md), [riset](docs/research/evidence.md), [roadmap](ROADMAP.md), [backlog](docs/engineering/backlog.md) dan [status](docs/status.md). Dokumentasi dan antarmuka bilingual Indonesia–Inggris, verifikasi terjemahan sebelum rilis.
 
@@ -48,6 +52,10 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 Berkas akar: [ROADMAP.md](ROADMAP.md), [GOVERNANCE.md](GOVERNANCE.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md), [CHANGELOG.md](CHANGELOG.md).
 
 ## Changelog
+
+### 2026-12-04 - v0.2.0
+
+- Menambah bagian Misi (pernyataan pemilik 2026-12-04): mengajak seluruh WNI, khususnya warga desa itu sendiri, membangun potensi desa melalui software desa yang terintegrasi.
 
 ### 2026-12-04 - v0.1.3
 
