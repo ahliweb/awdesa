@@ -1,5 +1,15 @@
 # Module catalog — 40 proposed modules
-All proposed, not implemented. Apply PRD, lawful authority, accessibility, minimization, audit and tests.
+
+## Metadata
+
+- Version: `v0.1.0`
+- Last updated: `2026-12-03`
+- Changeset: `Initial baseline with metadata and changelog; table unchanged. No change in substance.`
+- Tipe: `referensi`
+
+All modules are proposed, not implemented. Apply the [PRD](PRD.md), lawful authority, accessibility, minimization, audit and tests.
+
+## Catalog
 
 | ID | Domain | Module | Priority | Scope | Acceptance |
 |---|---|---|---|---|---|
@@ -43,3 +53,10 @@ All proposed, not implemented. Apply PRD, lawful authority, accessibility, minim
 | AWDS-M38 | Public information | Communication | P1 | Announcements, events and notification preferences | No bulk disclosure; preferences and audit |
 | AWDS-M39 | Data and AI | Data intelligence | P1 | Dashboards, quality rules, aggregate export, lineage | Reproducible metrics; scope/small-cell tests |
 | AWDS-M40 | Data and AI | Interoperability and AI | P2 | Authorized API gateway, evidence assistant, human review | No external PII by default; injection/citation tests |
+
+## Changelog
+
+### 2026-12-03 - v0.1.0
+
+- Initial planning baseline, first published in commit `8f0d09d`.
+- Metadata, changelog and structure added per the internal cross-portfolio document standard; no change in substance.

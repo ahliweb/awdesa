@@ -1,6 +1,51 @@
 # AWDesa — Ekosistem Digital Desa Terintegrasi
+
+## Metadata
+
+- Version: `v0.1.0`
+- Last updated: `2026-12-03`
+- Changeset: `Metadata dan changelog ditambahkan; indeks dokumentasi singkat ditambahkan; isi tetap. Tidak ada perubahan substansi.`
+- Tipe: `referensi`
+
 Status 3 Desember 2026: baseline perencanaan, belum ada implementasi atau layanan produksi.
 
 AWDesa mendukung pelayanan masyarakat, administrasi, pembangunan, transparansi, ekonomi dan kualitas data desa. Seluruh modul inti terbuka, dapat dipasang sendiri dan didukung layanan profesional. Fondasi hanya keluarga AWCMS; produk memiliki backend, basis data, secrets dan deployment sendiri.
 
 Mulai dari [PRD](docs/product/PRD.md), [katalog modul](docs/product/modules.md), [arsitektur](docs/architecture/overview.md), [riset](docs/research/evidence.md), [roadmap](ROADMAP.md), [backlog](docs/engineering/backlog.md) dan [status](docs/status.md). Dokumentasi dan antarmuka bilingual Indonesia–Inggris, verifikasi terjemahan sebelum rilis.
+
+## Indeks dokumentasi
+
+Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [README.md](README.md).
+
+| Dokumen | Fungsi |
+|---|---|
+| [PRD](docs/product/PRD.md) | Kebutuhan produk, persona, target pilot, lingkup MVP |
+| [Katalog modul](docs/product/modules.md) | 40 modul usulan dengan prioritas dan kriteria penerimaan |
+| [Arsitektur](docs/architecture/overview.md) | Fondasi, kepemilikan dan komponen usulan |
+| [Alur kerja](docs/architecture/workflows.md) | SOP permohonan layanan dan rekonsiliasi luring |
+| [Model data](docs/architecture/data-model.md) | ERD konseptual dan aturan desain data |
+| [API dan event](docs/architecture/api.md) | Rancangan rute, idempotensi dan kontrak event |
+| [ADR-0001](docs/adr/0001-product-foundation.md) | Fondasi produk dan lisensi |
+| [ADR-0002](docs/adr/0002-privacy-and-residency.md) | Privasi dan residensi data |
+| [ADR-0003](docs/adr/0003-offline-authority.md) | Operasi luring dan otoritas tulis |
+| [ADR-0004](docs/adr/0004-ai-and-persona.md) | Batas penggunaan AI dan klien persona |
+| [Bukti riset](docs/research/evidence.md) | Sumber primer dan metode keterlacakan |
+| [Register regulasi](docs/compliance/regulatory.md) | Kewajiban, kontrol dan pemilik gerbang |
+| [Standar](docs/compliance/standards.md) | Peta kontrol profesional, bukan sertifikasi |
+| [Kebijakan IP](docs/compliance/ip-policy.md) | Pengembangan independen, provenance dan lisensi |
+| [Model ancaman](docs/security/privacy-threat-model.md) | Aset, risiko, kontrol dan DPIA |
+| [Matriks akses](docs/security/access-matrix.md) | Akses per aktor, tolak secara bawaan |
+| [Desain sipil](docs/design/civic-design.md) | Token desain, perjalanan pengguna, uji aksesibilitas |
+| [Kualitas dan operasi](docs/engineering/quality-operations.md) | DoR/DoD, CI dan gerbang produksi |
+| [Backlog](docs/engineering/backlog.md) | 54 isu terdaftar dan ketergantungan |
+| [Roadmap](docs/roadmap.md) | Roadmap bertahap |
+| [Status](docs/status.md) | Kondisi repositori saat ini |
+
+Berkas akar: [ROADMAP.md](ROADMAP.md), [GOVERNANCE.md](GOVERNANCE.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md), [CHANGELOG.md](CHANGELOG.md).
+
+## Changelog
+
+### 2026-12-03 - v0.1.0
+
+- Baseline perencanaan awal, pertama kali terbit pada commit `8f0d09d`.
+- Metadata, changelog, dan indeks dokumentasi ditambahkan sesuai standar dokumen internal lintas-portofolio; tidak ada perubahan substansi.
