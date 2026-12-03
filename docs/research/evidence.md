@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.1`
+- Version: `v0.2.0`
 - Last updated: `2026-12-04`
-- Changeset: `R04 (PP 71/2019) now links the official BPK database page; the previous link failed TLS verification (#71).`
+- Changeset: `Added the Where each source is used reverse index mapping R01–R16 to modules and PRD items, from the new Sources columns (#69). No source added or changed.`
 - Tipe: `referensi`
 
 Independent research based on public regulations, open standards, official technical documentation and public-sector design principles. Reference identity and relevance were reviewed for planning; full legal and technical conformance remains pending.
@@ -43,6 +43,29 @@ flowchart LR
 
 The diagram shows the steps each requirement follows from tracing to a source through classification, tradeoff documentation and independent tests to retained evidence.
 
+## Where each source is used
+
+Reverse index of the module catalog and PRD source columns. Other documents are listed as recorded in the [provenance review](../compliance/provenance-review.md) "Used for" column. `none` means no module or PRD item cites the source; no source was added or stretched to fill a gap.
+
+| ID | Modules ([catalog](../product/modules.md)) | PRD ([PRD](../product/PRD.md)) | Other documents |
+|---|---|---|---|
+| R01 | M01, M02, M05, M37 | Requirements: Public content and aggregates are approved | regulatory.md baseline sources |
+| R02 | M03, M05, M23, M39, M40 | Overview intro; Requirements: District aggregate default | regulatory.md baseline sources |
+| R03 | M03, M09, M20, M21, M23, M24, M25 | Overview intro; Requirements: UUID internal IDs; never NIK as key or public identifier; Requirements: Public content and aggregates are approved; Requirements: District aggregate default; MVP exclusions | regulatory.md baseline sources |
+| R04 | none | Objectives: Reliability; Objectives: Recovery; Requirements: Local resilience for permitted operations with conflict review; Requirements: No mandatory commercial hosting; open export and exit | regulatory.md baseline sources |
+| R05 | none | none | regulatory.md baseline sources |
+| R06 | M31 | Requirements: No automatic eligibility, clinical, finance or land decisions; MVP exclusions | regulatory.md baseline sources |
+| R07 | M39 | Objectives: Usability; Requirements: Assisted and digital entry use the same workflow | evidence.md only |
+| R08 | M10 | Objectives: Service handling; Requirements: Configurable services with versioned fields/requirements, approval and SLA | evidence.md only |
+| R09 | M09, M10, M13, M17, M38 | Requirements: Configurable services with versioned fields/requirements, approval and SLA; Requirements: Assisted and digital entry use the same workflow | evidence.md only |
+| R10 | none | none | ip-policy.md licensing and source offer |
+| R11 | none | Objectives: Security; MVP exclusions: release after quality gates | standards.md control map |
+| R12 | none | Objectives: Security; MVP exclusions: release after quality gates | standards.md control map |
+| R13 | M37 | Objectives: Accessibility | standards.md control map |
+| R14 | none | none | standards.md control map |
+| R15 | none | none | standards.md references |
+| R16 | none | none | ip-policy.md upstream MIT notices |
+
 ## Public service design references
 
 Compare public service design patterns from these sources without copying implementation:
@@ -56,6 +79,10 @@ Compare public service design patterns from these sources without copying implem
 User research and legal article mapping remain open.
 
 ## Changelog
+
+### 2026-12-04 - v0.2.0
+
+- Added the reverse index "Where each source is used" (#69). No source added or changed.
 
 ### 2026-12-04 - v0.1.1
 
