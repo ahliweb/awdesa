@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.3.0`
+- Version: `v0.3.1`
 - Last updated: `2026-12-04`
-- Changeset: `Added the handling, actions, confidentiality and appeal process approved by the owner (2026-12-04, #13); recorded that the permanent channel is a role email whose address is still pending.`
+- Changeset: `Set case-record retention: deleted two years after closure; minimal record kept only while a permanent ban is in force (owner decision 2026-12-04, #13).`
 - Tipe: `panduan`
 
 ## Scope
@@ -32,7 +32,7 @@ The permanent channel will be a dedicated role email address (owner decision 202
 
 ## Handling reports
 
-> **Status: approved.** Approved as drafted by the product owner on 2026-12-04 (standard choice dialog), recorded on [issue #13](https://github.com/ahliweb/awdesa/issues/13). The case-record retention period is still to be set by the owner.
+> **Status: approved.** Approved as drafted by the product owner on 2026-12-04 (standard choice dialog), recorded on [issue #13](https://github.com/ahliweb/awdesa/issues/13). Case-record retention set by the owner on 2026-12-04.
 
 ### Who handles a report
 
@@ -63,7 +63,7 @@ Disclosure of personal data or a threat to safety may lead directly to level 3 o
 ### Confidentiality and records
 
 - The reporter's identity is not disclosed without their consent.
-- Case records hold only what the decision needs, are visible only to the responders and the appeal reviewer, and are kept no longer than the retention period (set by owner).
+- Case records hold only what the decision needs, are visible only to the responders and the appeal reviewer, and are deleted two years after the case is closed. For a permanent ban, only a minimal record (account identity and decision) is kept while the ban is in force.
 - No case details are posted in public issues.
 
 ### Appeal
@@ -73,6 +73,10 @@ Disclosure of personal data or a threat to safety may lead directly to level 3 o
 - The appeal decision is recorded with its reason and is final within the project.
 
 ## Changelog
+
+### 2026-12-04 - v0.3.1
+
+- Case-record retention set by the owner (2026-12-04, standard choice dialog): two years after closure; minimal record (account identity and decision) only while a permanent ban is in force.
 
 ### 2026-12-04 - v0.3.0
 
