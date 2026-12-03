@@ -2,10 +2,12 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
-- Last updated: `2026-12-03`
-- Changeset: `Initial baseline with metadata and changelog; text split into roles and rules. No change in substance.`
+- Version: `v0.2.0`
+- Last updated: `2026-12-04`
+- Changeset: `Governance approved as written by the product owner (2026-12-04, issue #13); status banner added. Content unchanged.`
 - Tipe: `referensi`
+
+> **Status: approved.** Approved as written by the product owner on 2026-12-04 (standard choice dialog), recorded on [issue #13](https://github.com/ahliweb/awdesa/issues/13). Changes go through a pull request and a new owner decision.
 
 ## Roles
 
@@ -28,6 +30,10 @@
 - No government endorsement claim.
 
 ## Changelog
+
+### 2026-12-04 - v0.2.0
+
+- Approved as written by the product owner (2026-12-04, standard choice dialog, #13). Content unchanged.
 
 ### 2026-12-03 - v0.1.0
 
