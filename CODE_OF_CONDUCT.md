@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.3.1`
+- Version: `v0.4.0`
 - Last updated: `2026-12-04`
-- Changeset: `Set case-record retention: deleted two years after closure; minimal record kept only while a permanent ban is in force (owner decision 2026-12-04, #13).`
+- Changeset: `Published the conduct role mailbox awdesa-conduct@ahlikoding.com (owner decision 2026-12-04, #13); GitHub channels kept as fallback.`
 - Tipe: `panduan`
 
 ## Scope
@@ -22,13 +22,10 @@ Treat contributors respectfully; criticize work, not people.
 
 ## Reporting
 
-A dedicated conduct contact does not exist yet. Until it is published here, use these interim channels:
-
-- **Reports involving personal data, doxxing or safety:** report privately through [GitHub private reporting](https://github.com/ahliweb/awdesa/security/advisories/new). Maintainers receive it privately. Do not repeat the personal data in the report; describe where it appears.
-- **Abusive comments, issues or pull requests:** use GitHub's "Report content" option on the item.
+- **Conduct reports:** email the conduct responders at [awdesa-conduct@ahlikoding.com](mailto:awdesa-conduct@ahlikoding.com) (role mailbox, owner decision 2026-12-04). Describe where personal data appears instead of repeating it.
+- **Abusive comments, issues or pull requests:** you can also use GitHub's "Report content" option on the item.
+- **If you cannot use email** and the report involves personal data, doxxing or safety: report privately through [GitHub private reporting](https://github.com/ahliweb/awdesa/security/advisories/new).
 - Never report conduct problems in a public issue if the report would expose the person affected.
-
-The permanent channel will be a dedicated role email address (owner decision 2026-12-04). The address has not been provided yet, so nothing is published; it must be published here before community launch ([issue #13](https://github.com/ahliweb/awdesa/issues/13)). Until then the interim channels above apply.
 
 ## Handling reports
 
@@ -73,6 +70,10 @@ Disclosure of personal data or a threat to safety may lead directly to level 3 o
 - The appeal decision is recorded with its reason and is final within the project.
 
 ## Changelog
+
+### 2026-12-04 - v0.4.0
+
+- Reporting: the role mailbox awdesa-conduct@ahlikoding.com is the primary channel (owner decision 2026-12-04, standard choice dialog, #13). GitHub "Report content" and private reporting remain as fallback channels.
 
 ### 2026-12-04 - v0.3.1
 

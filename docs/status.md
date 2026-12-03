@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.4.0`
+- Version: `v0.5.0`
 - Last updated: `2026-12-04`
-- Changeset: `F01 approved with conditions and #1 closed; DCO check; governance, conduct retention and service model approved; role-email address and trademark clearance pending (#13).`
+- Changeset: `Conduct and security role mailboxes published (awdesa-conduct@ and awdesa-security@ahlikoding.com, #13); trademark clearance still pending.`
 - Tipe: `referensi`
 
 ## Baseline
@@ -37,7 +37,7 @@ No application or template initialization, deployment, real data, live integrati
 ## Community and governance (verified 2026-12-04)
 
 - [GOVERNANCE](../GOVERNANCE.md) approved by the product owner.
-- Conduct handling and appeal process approved, case records kept two years after closure ([CODE_OF_CONDUCT](../CODE_OF_CONDUCT.md)); the permanent role-email contact is decided but the address has not been provided, so interim GitHub channels apply.
+- Conduct handling and appeal process approved, case records kept two years after closure ([CODE_OF_CONDUCT](../CODE_OF_CONDUCT.md)). Role mailboxes published on 2026-12-04: awdesa-conduct@ahlikoding.com for conduct reports and awdesa-security@ahlikoding.com as security maintainer contact; GitHub channels remain as fallback. End-to-end delivery to the responders has not yet been tested.
 - Support and commercial service model approved ([service model](governance/service-model.md)); SLA, price and format values are still to be set before the first commercial offer.
 - Trademark clearance is pending: a preliminary web search found no identical name, but the official registers were not queried and a qualified review is required ([#13](https://github.com/ahliweb/awdesa/issues/13)).
 
@@ -46,6 +46,10 @@ No application or template initialization, deployment, real data, live integrati
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-04 - v0.5.0
+
+- Conduct and security role mailboxes published (#13); delivery test still to be done. Trademark clearance pending.
 
 ### 2026-12-04 - v0.4.0
 
