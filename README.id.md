@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.2`
+- Version: `v0.1.3`
 - Last updated: `2026-12-04`
-- Changeset: `Indeks dokumentasi: menambah lembar kerja tinjauan provenance dan lembar kerja tinjauan hukum.`
+- Changeset: `Indeks dokumentasi: menambah usulan model layanan.`
 - Tipe: `referensi`
 
 Status 3 Desember 2026: baseline perencanaan, belum ada implementasi atau layanan produksi.
@@ -35,6 +35,7 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 | [Kebijakan IP](docs/compliance/ip-policy.md) | Pengembangan independen, provenance dan lisensi |
 | [Lembar kerja tinjauan provenance](docs/compliance/provenance-review.md) | Draf instrumen tinjauan provenance dan IP oleh pemilik produk (AWDS-F01) |
 | [Lembar kerja tinjauan hukum](docs/compliance/legal-review-worksheet.md) | Draf instrumen tinjauan regulasi oleh petugas hukum (AWDS-F02) |
+| [Model layanan](docs/governance/service-model.md) | Usulan dukungan komunitas, layanan komersial dan ketentuan keluar (AWDS-F13) |
 | [Model ancaman](docs/security/privacy-threat-model.md) | Aset, risiko, kontrol dan DPIA |
 | [Matriks akses](docs/security/access-matrix.md) | Akses per aktor, tolak secara bawaan |
 | [Desain sipil](docs/design/civic-design.md) | Token desain, perjalanan pengguna, uji aksesibilitas |
@@ -47,6 +48,10 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 Berkas akar: [ROADMAP.md](ROADMAP.md), [GOVERNANCE.md](GOVERNANCE.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md), [CHANGELOG.md](CHANGELOG.md).
 
 ## Changelog
+
+### 2026-12-04 - v0.1.3
+
+- Menambah usulan model layanan ke indeks dokumentasi.
 
 ### 2026-12-04 - v0.1.2
 
