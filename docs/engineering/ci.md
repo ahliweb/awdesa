@@ -2,14 +2,14 @@
 
 ## Metadata
 
-- Version: `v1.0.0`
-- Last updated: `2026-12-03`
-- Changeset: `Add the first CI: docs-quality (docs-lint, DOC-01 to DOC-12) and security (gitleaks secret scan) workflows, with local run instructions and the list of deferred checks.`
+- Version: `v1.1.0`
+- Last updated: `2026-12-04`
+- Changeset: `Add the dco job (Signed-off-by check on pull request commits, scripts/dco-check.ts), how to sign off and fix, and note that making it required is an owner decision.`
 - Tipe: `referensi`
 
 ## Purpose
 
-This repository has no product code yet, so the first CI protects what exists: the document standard and the absence of committed secrets. Both checks are cheap, fail closed, and are designed to be required status checks on `main`. The broader CI target (lint, type, tests, SAST, SCA, SBOM, provenance) is described in [Engineering and operations](quality-operations.md) and is tracked in the [backlog](backlog.md).
+This repository has no product code yet, so the first CI protects what exists: the document standard, the absence of committed secrets and the contributor sign-off (DCO). All checks are cheap and fail closed. `docs-lint` and `secret-scan` are required status checks on `main` (ruleset, verified 2026-12-04); `dco` reports on every pull request but is not required yet. The broader CI target (lint, type, tests, SAST, SCA, SBOM, provenance) is described in [Engineering and operations](quality-operations.md) and is tracked in the [backlog](backlog.md).
 
 ## Checks
 
@@ -17,10 +17,11 @@ This repository has no product code yet, so the first CI protects what exists: t
 | --- | --- | --- | --- |
 | [docs-quality.yml](../../.github/workflows/docs-quality.yml) | `docs-lint` | Runs `bun test scripts/` then `bun scripts/docs-lint.ts` on Bun 1.4.5. | A linter test fails, or any document rule below is violated. |
 | [security.yml](../../.github/workflows/security.yml) | `secret-scan` | Downloads gitleaks v8.30.1, verifies its SHA-256, and scans the commit range with `--redact`. | gitleaks reports a finding or cannot run (for example a bad checksum). |
+| [dco.yml](../../.github/workflows/dco.yml) | `dco` | Runs `bun scripts/dco-check.ts base..head` on Bun 1.4.5 over every non-merge commit of the pull request. | A commit has no `Signed-off-by: Name <email>` trailer whose email equals the commit author email, or the range cannot be read. |
 
-Common properties of both workflows:
+Common properties of the workflows:
 
-- Triggers are `pull_request` and `push` to `main`, with no `paths` filter, so the required checks always report.
+- Triggers are `pull_request` and, for `docs-quality` and `security`, `push` to `main`. `dco` runs on `pull_request` only, because GitHub-generated merge commits are not signed off and the commits were already checked on the pull request. No workflow has a `paths` filter, so the checks always report.
 - `permissions` is `contents: read`; credentials are not persisted by checkout.
 - One run per ref at a time (`concurrency` with cancel-in-progress) and a short `timeout-minutes`.
 - Every third-party action is pinned to a full commit SHA with a version comment. The gitleaks binary is pinned by version and SHA-256.
@@ -33,6 +34,19 @@ Common properties of both workflows:
 | `pull_request` | `base.sha..head.sha` |
 | `push` to `main` | `before..after` |
 | `push` without a usable `before` (all zeros) | Full history |
+
+### Sign-off rule (dco)
+
+The rule comes from the DCO requirement in [CONTRIBUTING](../../CONTRIBUTING.md). For every non-merge commit in `base.sha..head.sha`, the message must contain a trailer line `Signed-off-by: Name <email>` (not on the subject line) whose email equals the commit author email, compared case-insensitively. The name may differ. A `Co-Authored-By` line is not a sign-off. The job prints one line per failing commit with the short SHA and the reason, never names, emails or message text, and exits `0` (pass), `1` (a commit fails) or `2` (usage or git error). Merge commits are skipped.
+
+| Situation | How to fix |
+| --- | --- |
+| New commit | Commit with `git commit -s`; Git adds the trailer from `user.name` and `user.email`, which must match the author. |
+| Last commit lacks the trailer | `git commit --amend -s --no-edit`, then `git push --force-with-lease` to your own branch. |
+| Several commits lack it | `git rebase --signoff origin/main`, then `git push --force-with-lease` to your own branch. |
+| Sign-off email differs from author email | Set the same email in `user.email`, then `git rebase --signoff` (use `git commit --amend --reset-author -s` for one commit). |
+
+Bot commits (for example dependency updates) normally carry no sign-off and will fail this check until the owner decides how to handle them. Do not rewrite history on `main`.
 
 ### Document rules (docs-lint)
 
@@ -62,6 +76,7 @@ From the repository root, with Bun 1.4.5 installed:
 ```bash
 bun test scripts/
 bun scripts/docs-lint.ts
+bun scripts/dco-check.ts origin/main..HEAD
 ```
 
 The linter lists files with `git ls-files` (plus untracked files that are not ignored, so it works before `git add`). To scan for secrets locally, install gitleaks v8.30.1 and run `gitleaks git --redact --verbose .` for the full history.
@@ -72,13 +87,15 @@ The linter lists files with `git ls-files` (plus untracked files that are not ig
 flowchart LR
   PR[Pull request] --> A[docs-lint]
   PR --> B[secret-scan]
-  A --> G{Both required checks green?}
+  PR --> C[dco]
+  A --> G{Required checks green?}
   B --> G
+  C --> G
   G -- yes --> M[Eligible to merge into main]
   G -- no --> X[Blocked until fixed]
 ```
 
-A pull request is eligible to merge only when both required checks pass; merge is still not UAT or legal authorization.
+A pull request is eligible to merge only when its required checks pass; merge is still not UAT or legal authorization. `docs-lint` and `secret-scan` are required by the `main` ruleset; `dco` reports on every pull request and becomes required only by owner decision.
 
 ## Not covered yet
 
@@ -93,9 +110,13 @@ These are deliberately deferred until product code exists, and are tracked in ep
 | Signed provenance of releases | Deferred. |
 | Database and RLS tests, API and event schema parity, accessibility, DAST | Deferred, see [Engineering and operations](quality-operations.md). |
 
-Making `docs-lint` and `secret-scan` required status checks is a repository setting applied by a maintainer; this change only provides the workflows.
+`docs-lint` and `secret-scan` are required by the `main` ruleset (applied 2026-12-03). Making `dco` required is an owner decision, to be taken after the handling of bot commits is settled; this change only provides the workflow.
 
 ## Changelog
+
+### 2026-12-04 - v1.1.0
+
+- Add the `dco` job and `scripts/dco-check.ts` (Signed-off-by check), the sign-off and fix guide, and the owner-decision note on making it required.
 
 ### 2026-12-03 - v1.0.0
 
