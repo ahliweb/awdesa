@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.6.0`
+- Version: `v0.6.1`
 - Last updated: `2026-12-04`
-- Changeset: `SAST job (OpenGrep, pinned) added to CI, not required; opengrep-rules admitted for CI only. #3 unblocked (#1 closed); #2 waits for the legal officer.`
+- Changeset: `#13 unblocked: dependency on #8 removed by owner decision; foundation epic sub-issue plans tailored to their scope.`
 - Tipe: `referensi`
 
 ## Baseline
@@ -40,13 +40,17 @@ No application or template initialization, deployment, real data, live integrati
 - [GOVERNANCE](../GOVERNANCE.md) approved by the product owner.
 - Conduct handling and appeal process approved, case records kept two years after closure ([CODE_OF_CONDUCT](../CODE_OF_CONDUCT.md)). Role mailboxes published on 2026-12-04: awdesa-conduct@ahlikoding.com for conduct reports and awdesa-security@ahlikoding.com as security maintainer contact; GitHub channels remain as fallback. End-to-end delivery to the responders has not yet been tested.
 - Support and commercial service model approved ([service model](governance/service-model.md)); SLA, price and format values are still to be set before the first commercial offer.
-- Trademark clearance is pending: a preliminary web search found no identical name, but the official registers were not queried and a qualified review is required ([#13](https://github.com/ahliweb/awdesa/issues/13)).
+- Trademark clearance is pending: a preliminary web search found no identical name, but the official registers were not queried and a qualified review is required ([#13](https://github.com/ahliweb/awdesa/issues/13)). #13 is no longer blocked: its dependency on #8 was removed by owner decision on 2026-12-04.
 
 ## Maintaining this page
 
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-04 - v0.6.1
+
+- #13 unblocked (dependency on #8 removed by owner decision); foundation epics #3 to #10 now have sub-issue plans derived from their own scope.
 
 ### 2026-12-04 - v0.6.0
 
