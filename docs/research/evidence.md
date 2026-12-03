@@ -1,5 +1,15 @@
 # Evidence register — 2026-12-03
-Independent research based on public regulations, open standards, official technical documentation and public-sector design principles. Reference identity/relevance reviewed for planning; full legal and technical conformance remains pending.
+
+## Metadata
+
+- Version: `v0.1.0`
+- Last updated: `2026-12-03`
+- Changeset: `Initial baseline with metadata and changelog; text split into sections, design references listed as bullets and a traceability flow diagram added from existing rules. No change in substance.`
+- Tipe: `referensi`
+
+Independent research based on public regulations, open standards, official technical documentation and public-sector design principles. Reference identity and relevance were reviewed for planning; full legal and technical conformance remains pending.
+
+## Source register
 
 | ID | Primary source | Implication |
 |---|---|---|
@@ -20,4 +30,34 @@ Independent research based on public regulations, open standards, official techn
 | R15 | [OpenChain](https://openchainproject.org/get-started) | OSS assurance |
 | R16 | [AWCMS](https://github.com/ahliweb/awcms), [AWCMS-ONE](https://github.com/ahliweb/awcms-one), [AWCMS-Astro](https://github.com/ahliweb/awcms-astro) | public MIT code foundations; pin and audit before import |
 
-Trace each requirement to source or sanitized user research, classify mandatory vs proposed, document tradeoffs, design independent tests and retain evidence. Compare public service design patterns from https://design-system.service.gov.uk/, https://designsystem.digital.gov/, https://egramswaraj.gov.in/, https://www.ria.ee/en and https://www.worldbank.org/en/programs/govtech without copying implementation. User research and legal article mapping remain open.
+## Traceability method
+
+```mermaid
+flowchart LR
+ A[Requirement] --> B[Trace to source\nor sanitized user research]
+ B --> C[Classify:\nmandatory or proposed]
+ C --> D[Document tradeoffs]
+ D --> E[Design independent tests]
+ E --> F[Retain evidence]
+```
+
+The diagram shows the steps each requirement follows from tracing to a source through classification, tradeoff documentation and independent tests to retained evidence.
+
+## Public service design references
+
+Compare public service design patterns from these sources without copying implementation:
+
+- https://design-system.service.gov.uk/
+- https://designsystem.digital.gov/
+- https://egramswaraj.gov.in/
+- https://www.ria.ee/en
+- https://www.worldbank.org/en/programs/govtech
+
+User research and legal article mapping remain open.
+
+## Changelog
+
+### 2026-12-03 - v0.1.0
+
+- Initial planning baseline, first published in commit `8f0d09d`.
+- Metadata, changelog and structure added per the internal cross-portfolio document standard; no change in substance.

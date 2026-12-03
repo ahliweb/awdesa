@@ -1,14 +1,68 @@
 # AWDesa — Integrated Village Digital Ecosystem
 
+## Metadata
+
+- Version: `v0.1.0`
+- Last updated: `2026-12-03`
+- Changeset: `Initial baseline with metadata and changelog; documentation index table added linking every docs file; existing statements kept. No change in substance.`
+- Tipe: `referensi`
+
 Open Technology, Empowered Villages. | Teknologi terbuka, desa berdaya.
 
 **Planning baseline: 2026-12-03. No application, deployment or certification is claimed.** Independent open-source village administration, citizen services and development platform stewarded by PT Ahli Web Internasional. All core functionality is intended to be open; commercial services include implementation, training, hosting and support. The product owns its backend and lifecycle.
 
-- [Indonesia](README.id.md) · [PRD](docs/product/PRD.md) · [Modules](docs/product/modules.md) · [Roadmap](ROADMAP.md)
-- [Architecture](docs/architecture/overview.md) · [Workflows](docs/architecture/workflows.md) · [ERD](docs/architecture/data-model.md) · [API](docs/architecture/api.md)
-- [Research](docs/research/evidence.md) · [Regulatory register](docs/compliance/regulatory.md) · [Standards](docs/compliance/standards.md)
-- [Threat model](docs/security/privacy-threat-model.md) · [Access matrix](docs/security/access-matrix.md) · [Design](docs/design/civic-design.md)
-- [Quality gates](docs/engineering/quality-operations.md) · [Backlog](docs/engineering/backlog.md) · [Status](docs/status.md)
-- [Governance](GOVERNANCE.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [IP policy](docs/compliance/ip-policy.md)
+Bahasa Indonesia: [README.id.md](README.id.md).
+
+## Documentation index
+
+| Document | Purpose |
+|---|---|
+| [PRD](docs/product/PRD.md) | Product requirements, personas, pilot targets and MVP scope |
+| [Module catalog](docs/product/modules.md) | 40 proposed modules with priority, scope and acceptance |
+| [Architecture overview](docs/architecture/overview.md) | Proposed foundation, ownership and component view |
+| [Workflows](docs/architecture/workflows.md) | Service request SOP and offline reconciliation |
+| [Data model](docs/architecture/data-model.md) | Conceptual ERD and data design rules |
+| [API and events](docs/architecture/api.md) | Illustrative routes, idempotency and event contract draft |
+| [ADR-0001](docs/adr/0001-product-foundation.md) | Product foundation, template and licensing direction |
+| [ADR-0002](docs/adr/0002-privacy-and-residency.md) | Privacy, residency and default-deny controls |
+| [ADR-0003](docs/adr/0003-offline-authority.md) | Offline operation and write authority |
+| [ADR-0004](docs/adr/0004-ai-and-persona.md) | AI use and persona client boundaries |
+| [Evidence register](docs/research/evidence.md) | Primary sources R01-R16 and traceability method |
+| [Regulatory register](docs/compliance/regulatory.md) | Obligations, controls and gate owners |
+| [Standards](docs/compliance/standards.md) | Professional control map, not certification |
+| [IP policy](docs/compliance/ip-policy.md) | Independent development, provenance and licensing |
+| [Threat model](docs/security/privacy-threat-model.md) | Assets, risks, controls and DPIA requirements |
+| [Access matrix](docs/security/access-matrix.md) | Default-deny actor access and enforcement |
+| [Civic design](docs/design/civic-design.md) | Original design tokens, journeys and accessibility tests |
+| [Quality and operations](docs/engineering/quality-operations.md) | Definition of Ready/Done, CI and production gates |
+| [Backlog](docs/engineering/backlog.md) | 54 registered issues, dependencies and traceability |
+| [Roadmap](docs/roadmap.md) | Phased roadmap |
+| [Status](docs/status.md) | Current repository state |
+
+### Repository files
+
+| Document | Purpose |
+|---|---|
+| [README.id.md](README.id.md) | Indonesian summary and documentation index |
+| [ROADMAP.md](ROADMAP.md) | Indicative roadmap summary |
+| [GOVERNANCE.md](GOVERNANCE.md) | Stewardship, decision rights and licensing governance |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How to contribute |
+| [SECURITY.md](SECURITY.md) | Vulnerability reporting policy |
+| [SUPPORT.md](SUPPORT.md) | Support channels and commercial services |
+| [CHANGELOG.md](CHANGELOG.md) | Product changelog |
+| [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community conduct |
+| [COPYRIGHT.md](COPYRIGHT.md) | Copyright and licensing notice |
+| [TRADEMARK.md](TRADEMARK.md) | Trademark notice |
+| [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) | Third-party notices |
+| [LICENSE](LICENSE) | Code license text |
+
+## Licence and notices
 
 Code AGPL-3.0-only; original documentation CC BY-SA 4.0 unless otherwise marked. Upstream MIT notices remain intact; third-party rights and trademarks remain separate. No government endorsement is claimed. Production requires legal, security and operational approval.
+
+## Changelog
+
+### 2026-12-03 - v0.1.0
+
+- Initial planning baseline, first published in commit `8f0d09d`.
+- Metadata, changelog and structure added per the internal cross-portfolio document standard; no change in substance.
