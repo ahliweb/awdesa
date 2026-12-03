@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.0`
+- Version: `v0.3.0`
 - Last updated: `2026-12-04`
-- Changeset: `Governance baseline recorded: issues restructured with labels and milestones, issue forms, roadmap, docs CI and secret scan, main ruleset, issue tracking in the maintainers' GitHub Project. Product status unchanged.`
+- Changeset: `Recorded owner decisions of 2026-12-04: dependency and asset admission policy approved (#1); conduct handling and appeal process approved, role-email contact pending (#13).`
 - Tipe: `referensi`
 
 ## Baseline
@@ -30,15 +30,24 @@ No application or template initialization, deployment, real data, live integrati
 
 ## Open items
 
-- Provenance and IP policy sign-off by the product owner ([#1](https://github.com/ahliweb/awdesa/issues/1)); every other workstream depends on it.
+- Provenance and IP policy sign-off by the product owner ([#1](https://github.com/ahliweb/awdesa/issues/1)); every other workstream depends on it. The dependency and asset admission policy was approved on 2026-12-04; the 43-source provenance review is still open.
 - Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)), trademark clearance, source/asset audit, residency decision and pilot agreements.
 - Gate 9 (cross-spec review / Definition of Ready) has not been run for any slice, so no implementation sub-issue exists yet.
+
+## Community conduct (verified 2026-12-04)
+
+- The conduct handling and appeal process is approved and published in [CODE_OF_CONDUCT](../CODE_OF_CONDUCT.md).
+- The permanent conduct contact is decided as a role email, but no address has been provided yet; interim GitHub channels apply ([#13](https://github.com/ahliweb/awdesa/issues/13)).
 
 ## Maintaining this page
 
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-04 - v0.3.0
+
+- Recorded the approved dependency and asset admission policy (#1) and the approved conduct handling and appeal process with the pending role-email contact (#13).
 
 ### 2026-12-04 - v0.2.0
 
