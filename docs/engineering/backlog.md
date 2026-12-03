@@ -2,12 +2,12 @@
 
 ## Metadata
 
-- Version: `v1.1.0`
+- Version: `v1.2.0`
 - Last updated: `2026-12-04`
-- Changeset: `Added the GitHub Project tracking section: where phase, priority, status, ID, dependency, risk and evidence live; issue status rules; no automatic closure of approval work.`
+- Changeset: `Synced with actual issues: #1 and #14 closed, #3 and #13 unblocked, #13 no longer depends on #8 (owner decision); foundation epics now carry sub-issue plans tailored to their scope.`
 - Tipe: `referensi`
 
-54 issues are registered: 14 foundation and governance issues and 40 product modules. All are open at baseline; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. Project tracking is described in [GitHub Project tracking](#github-project-tracking); approval work is never closed automatically. Update status only from evidence.
+54 issues are registered: 14 foundation and governance issues and 40 product modules. As of 2026-12-04, #1 and #14 are closed and 52 are open; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. Project tracking is described in [GitHub Project tracking](#github-project-tracking); approval work is never closed automatically. Update status only from evidence.
 
 ## Label taxonomy applied
 
@@ -37,7 +37,7 @@ Nothing is `prioritas:P0`. P0 is reserved for active security incidents, data lo
 
 Each module and foundation scope is size L, so it is an epic and not a work unit. The 48 epics are `AWDS-F03` to `F10` and `AWDS-M01` to `M40`. Five issues are tasks (`AWDS-F01`, `F02`, `F11`, `F13`, `F14`, each size M) and one is the gate issue (`AWDS-F12`).
 
-Implementation sub-issues are created under an epic only after gate 9 (cross-spec review and Definition of Ready) passes for that slice. They follow the order 11.1 Frontend, then 11.2 Backend, then 11.3 Integration, each of size S or M with its own Context and Acceptance Criteria. Until a slice passes gate 9, its epic stays without implementation sub-issues; only research issues and spikes marked as spikes may be created earlier.
+Implementation sub-issues are created under an epic only after gate 9 (cross-spec review and Definition of Ready) passes for that slice. For product module slices (`AWDS-M01` to `M40`) they follow the order 11.1 Frontend, then 11.2 Backend, then 11.3 Integration. Foundation epics (`AWDS-F03` to `F10`) carry a sub-issue plan derived from their own scope and exit criteria (revised 2026-12-04), because that order does not fit work such as CI, template initialization or a sync protocol. Every sub-issue is size S or M with its own Context and Acceptance Criteria. Until a slice passes gate 9, its epic stays without implementation sub-issues; only research issues and spikes marked as spikes may be created earlier.
 
 ## Dependency backbone
 
@@ -92,9 +92,9 @@ Issue status rules:
 
 | ID | Issue | Kind | Labels | Milestone | Dependencies |
 |---|---|---|---|---|---|
-| AWDS-F01 | [#1](https://github.com/ahliweb/awdesa/issues/1) Independent research and provenance policy | Task | `prioritas:P1`, `jenis:docs`, `ukuran:M`, `area:governance`, `area:compliance`, `status:perlu-keputusan` | [F0 Discovery and legal](https://github.com/ahliweb/awdesa/milestone/1) | None |
+| AWDS-F01 | [#1](https://github.com/ahliweb/awdesa/issues/1) Independent research and provenance policy (closed 2026-12-04) | Task | `prioritas:P1`, `jenis:docs`, `ukuran:M`, `area:governance`, `area:compliance` | [F0 Discovery and legal](https://github.com/ahliweb/awdesa/milestone/1) | None |
 | AWDS-F02 | [#2](https://github.com/ahliweb/awdesa/issues/2) Regulatory mapping and lawful data governance | Task | `prioritas:P1`, `jenis:docs`, `ukuran:M`, `area:compliance`, `status:diblokir` | [F0 Discovery and legal](https://github.com/ahliweb/awdesa/milestone/1) | [#1](https://github.com/ahliweb/awdesa/issues/1) |
-| AWDS-F03 | [#3](https://github.com/ahliweb/awdesa/issues/3) Initialize from audited AWCMS-ONE template | Epic | `prioritas:P1`, `epik`, `area:platform`, `status:diblokir` | [F1 Foundation](https://github.com/ahliweb/awdesa/milestone/2) | [#1](https://github.com/ahliweb/awdesa/issues/1) |
+| AWDS-F03 | [#3](https://github.com/ahliweb/awdesa/issues/3) Initialize from audited AWCMS-ONE template | Epic | `prioritas:P1`, `epik`, `area:platform` | [F1 Foundation](https://github.com/ahliweb/awdesa/milestone/2) | [#1](https://github.com/ahliweb/awdesa/issues/1) |
 | AWDS-F04 | [#4](https://github.com/ahliweb/awdesa/issues/4) Tenant, territory authorization and RLS | Epic | `prioritas:P1`, `epik`, `area:security`, `area:platform`, `status:diblokir` | [F1 Foundation](https://github.com/ahliweb/awdesa/milestone/2) | [#3](https://github.com/ahliweb/awdesa/issues/3), [#2](https://github.com/ahliweb/awdesa/issues/2) |
 | AWDS-F05 | [#5](https://github.com/ahliweb/awdesa/issues/5) Civic design system and user research | Epic | `prioritas:P1`, `epik`, `area:design`, `status:diblokir` | [F1 Foundation](https://github.com/ahliweb/awdesa/milestone/2) | [#1](https://github.com/ahliweb/awdesa/issues/1), [#3](https://github.com/ahliweb/awdesa/issues/3) |
 | AWDS-F06 | [#6](https://github.com/ahliweb/awdesa/issues/6) Privacy, identity, audit and secure document foundation | Epic | `prioritas:P1`, `epik`, `area:security`, `status:diblokir` | [F1 Foundation](https://github.com/ahliweb/awdesa/milestone/2) | [#2](https://github.com/ahliweb/awdesa/issues/2), [#4](https://github.com/ahliweb/awdesa/issues/4) |
@@ -104,8 +104,8 @@ Issue status rules:
 | AWDS-F10 | [#10](https://github.com/ahliweb/awdesa/issues/10) Public integration admission and data residency | Epic | `prioritas:P2`, `epik`, `area:compliance`, `area:platform`, `status:diblokir` | [F4 Expansion](https://github.com/ahliweb/awdesa/milestone/5) | [#2](https://github.com/ahliweb/awdesa/issues/2), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7) |
 | AWDS-F11 | [#11](https://github.com/ahliweb/awdesa/issues/11) Persona app PoC and decision | Task | `prioritas:P3`, `jenis:riset`, `ukuran:M`, `area:platform`, `area:design`, `status:diblokir` | [F5 Ecosystem](https://github.com/ahliweb/awdesa/milestone/6) | [#3](https://github.com/ahliweb/awdesa/issues/3), [#5](https://github.com/ahliweb/awdesa/issues/5), [#7](https://github.com/ahliweb/awdesa/issues/7) |
 | AWDS-F12 | [#12](https://github.com/ahliweb/awdesa/issues/12) Pilot, UAT and production readiness | Gate | `prioritas:P1`, `gerbang:15`, `area:governance`, `status:diblokir` | [F3 Pilot](https://github.com/ahliweb/awdesa/milestone/4) | [#2](https://github.com/ahliweb/awdesa/issues/2), [#4](https://github.com/ahliweb/awdesa/issues/4), [#5](https://github.com/ahliweb/awdesa/issues/5), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7), [#8](https://github.com/ahliweb/awdesa/issues/8), [#15](https://github.com/ahliweb/awdesa/issues/15), [#16](https://github.com/ahliweb/awdesa/issues/16), [#17](https://github.com/ahliweb/awdesa/issues/17), [#18](https://github.com/ahliweb/awdesa/issues/18), [#19](https://github.com/ahliweb/awdesa/issues/19), [#21](https://github.com/ahliweb/awdesa/issues/21), [#23](https://github.com/ahliweb/awdesa/issues/23), [#24](https://github.com/ahliweb/awdesa/issues/24), [#25](https://github.com/ahliweb/awdesa/issues/25), [#27](https://github.com/ahliweb/awdesa/issues/27), [#51](https://github.com/ahliweb/awdesa/issues/51) |
-| AWDS-F13 | [#13](https://github.com/ahliweb/awdesa/issues/13) Community governance and managed service model | Task | `prioritas:P2`, `jenis:docs`, `ukuran:M`, `area:governance`, `status:diblokir` | [F5 Ecosystem](https://github.com/ahliweb/awdesa/milestone/6) | [#1](https://github.com/ahliweb/awdesa/issues/1), [#8](https://github.com/ahliweb/awdesa/issues/8) |
-| AWDS-F14 | [#14](https://github.com/ahliweb/awdesa/issues/14) Project planning and traceability | Task | `prioritas:P1`, `jenis:chore`, `ukuran:M`, `area:governance` | [F0 Discovery and legal](https://github.com/ahliweb/awdesa/milestone/1) | [#1](https://github.com/ahliweb/awdesa/issues/1) |
+| AWDS-F13 | [#13](https://github.com/ahliweb/awdesa/issues/13) Community governance and managed service model | Task | `prioritas:P2`, `jenis:docs`, `ukuran:M`, `area:governance` | [F5 Ecosystem](https://github.com/ahliweb/awdesa/milestone/6) | [#1](https://github.com/ahliweb/awdesa/issues/1); #8 removed by owner decision 2026-12-04 |
+| AWDS-F14 | [#14](https://github.com/ahliweb/awdesa/issues/14) Project planning and traceability (closed) | Task | `prioritas:P1`, `jenis:chore`, `ukuran:M`, `area:governance` | [F0 Discovery and legal](https://github.com/ahliweb/awdesa/milestone/1) | [#1](https://github.com/ahliweb/awdesa/issues/1) |
 | AWDS-M01 | [#15](https://github.com/ahliweb/awdesa/issues/15) Village profile | Epic | `prioritas:P1`, `epik`, `area:government`, `status:diblokir` | [F2 MVP](https://github.com/ahliweb/awdesa/milestone/3) | [#4](https://github.com/ahliweb/awdesa/issues/4), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7) |
 | AWDS-M02 | [#16](https://github.com/ahliweb/awdesa/issues/16) Organization | Epic | `prioritas:P1`, `epik`, `area:government`, `status:diblokir` | [F2 MVP](https://github.com/ahliweb/awdesa/milestone/3) | [#4](https://github.com/ahliweb/awdesa/issues/4), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7) |
 | AWDS-M03 | [#17](https://github.com/ahliweb/awdesa/issues/17) Population registry | Epic | `prioritas:P1`, `epik`, `area:government`, `status:diblokir` | [F2 MVP](https://github.com/ahliweb/awdesa/milestone/3) | [#4](https://github.com/ahliweb/awdesa/issues/4), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7), [#5](https://github.com/ahliweb/awdesa/issues/5) |
@@ -152,6 +152,11 @@ Issue status rules:
 Verified on 2026-12-03 with a script over the table data: 54 unique IDs, all referenced dependencies exist, the directed dependency graph is acyclic, and the dependency data is identical to the previous version of this table. Specification path existence was verified when the backlog was first registered and was not re-run for this rewrite. This is planning validation only, not runtime, legal or security approval.
 
 ## Changelog
+
+### 2026-12-04 - v1.2.0
+
+- Synced with the actual issues: #1 and #14 closed; `status:diblokir` removed from #3 (dependency #1 closed) and #13 (owner decision 2026-12-04 to drop the #8 dependency, since the remaining trademark review does not need product CI).
+- Foundation epics #3 to #10: the generic frontend → backend → integration sub-issue plan was replaced with plans derived from each epic's scope and exit criteria; the order still applies to product module slices.
 
 ### 2026-12-04 - v1.1.0
 
