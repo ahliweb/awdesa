@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
-- Last updated: `2026-12-03`
-- Changeset: `Initial baseline with metadata and changelog; text split into community, commercial and contract sections. No change in substance.`
+- Version: `v0.1.1`
+- Last updated: `2026-12-04`
+- Changeset: `Added a link to the proposed service model (issue #13). No change in the stated terms.`
 - Tipe: `panduan`
 
 ## Community support
@@ -14,12 +14,17 @@ Community support via sanitized public issues/discussions when enabled. Self-hos
 ## Commercial services
 
 Commercial migration, installation, hosting, training, backup, integration and SLA are possible; none are offered yet.
+See the proposed [service model](docs/governance/service-model.md) for principles, minimum contract terms and exit; it is not in force until the owner decides.
 
 ## Contracts
 
 Contracts define controller/processor responsibilities, export, deletion/return, continuity, procurement and exit.
 
 ## Changelog
+
+### 2026-12-04 - v0.1.1
+
+- Linked the proposed [service model](docs/governance/service-model.md) from the commercial services section.
 
 ### 2026-12-03 - v0.1.0
 
