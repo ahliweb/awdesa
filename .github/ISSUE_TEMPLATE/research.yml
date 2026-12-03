@@ -1,0 +1,156 @@
+# Issue form: time-boxed research.
+# Follows the internal cross-portfolio issue and roadmap standard (DL-041).
+name: Research
+description: Time-boxed investigation that produces a report and a decision, not product code.
+title: "[AWDS-<parent ID>/<SEQ>] riset: <question>"
+labels: ["jenis:riset"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A research issue closes with a **report comment**, not with a code PR. A code spike is allowed but never enters the release path.
+        The title type for research is `riset` (the label value), for example `[AWDS-F11/01] riset: LynxJS toolchain fit for a persona consumer`.
+        **This repository is public.** Never write secrets, personal or resident data, or private repository names or links here.
+        Research uses public or signed-consent sources only. Do not copy restricted, private or competitor-specific material.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Which decision or work waits for this answer. Name the source document or decision.
+    validations:
+      required: true
+  - type: input
+    id: goal
+    attributes:
+      label: Goal
+      description: "The research question in one sentence, answerable with yes, no, or a choice."
+    validations:
+      required: true
+  - type: input
+    id: parent_id
+    attributes:
+      label: Parent ID
+      description: "Parent requirement ID (`REQ`, `UI`, `THR`, `TBL`, `PERM`, `API`, comma-separated) or a stable `AWDS-xxx` issue ID. Without a parent write `N/A (reason)`."
+      placeholder: "AWDS-F11"
+    validations:
+      required: true
+  - type: input
+    id: timebox
+    attributes:
+      label: Timebox
+      description: "For example `4 working hours`. If it expires without an answer, report what exists and decide to continue or stop."
+    validations:
+      required: true
+  - type: textarea
+    id: provenance
+    attributes:
+      label: Lawful source or provenance
+      description: "Primary public sources first (official documentation, public law or standard, measurement) or signed sanitized user research. Mark evidence strength in the report."
+    validations:
+      required: true
+  - type: input
+    id: data_class
+    attributes:
+      label: Data classification
+      description: "Highest classification of data involved, or `none (no data)`. Real resident data is never used."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope (In/Out)
+      value: |
+        In:
+        - ...
+
+        Out:
+        - ...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: Method and ordered steps.
+      placeholder: |
+        1. ...
+        2. ...
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria (Given/When/Then)
+      description: What the closing report must contain, written as Given/When/Then scenarios.
+      value: |
+        - [ ] Given the research question When the report is posted Then it answers the question with evidence and the strength of that evidence
+        - [ ] Given the options found When the report is posted Then it lists options, trade-offs and a recommendation
+        - [ ] Given approved follow-up work When the report is posted Then follow-up issues exist and the decision (ADR/DL) is linked
+    validations:
+      required: true
+  - type: checkboxes
+    id: dod
+    attributes:
+      label: Definition of Done
+      description: Research set (DOD-R) plus the core items. Research that runs out of timebox closes with a partial report and a continue-or-stop decision.
+      options:
+        - label: A closing report comment answers the question, states evidence strength, options and trade-offs, and a recommendation
+          required: true
+        - label: All acceptance criteria are met
+          required: true
+        - label: The decision record (ADR or DL) and follow-up issues are linked
+          required: true
+        - label: Affected documentation is updated, or `none` with a reason is stated in the report
+          required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Issues or PRs that must finish first (`#number`), or write "none".
+      value: None
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: File paths, documents, decisions (ADR/DL) and parent requirement IDs.
+  - type: textarea
+    id: approvals
+    attributes:
+      label: Human approvals required
+      description: "Who must approve the resulting decision (owner, legal officer, security reviewer), or `none`. A merge or a report is not an approval."
+      value: None
+    validations:
+      required: true
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      description: L is not accepted; split it into an epic with S/M sub-issues.
+      options:
+        - S
+        - M
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Proposed priority
+      description: Triage sets the final label. P0 is reserved for active security incidents, data loss or release blockers.
+      options:
+        - P0
+        - P1
+        - P2
+        - P3
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Content safety check
+      options:
+        - label: This issue contains no secrets, tokens, keys or `.env` content
+          required: true
+        - label: This issue contains no personal or resident data (use synthetic or aggregate data)
+          required: true
+        - label: This issue names no private repositories, links or restricted materials
+          required: true
+        - label: Security, privacy and accessibility impact are assessed (stated in the context or the report)
+          required: true

@@ -1,2 +1,7 @@
-blank_issues_enabled: true
-
+# Issue template chooser. Applies after this file reaches the default branch.
+# Intake follows the internal cross-portfolio issue and roadmap standard (DL-041).
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability (private)
+    url: https://github.com/ahliweb/awdesa/security/advisories/new
+    about: Do not open a public issue for a vulnerability. Use this private channel (private vulnerability reporting is enabled).

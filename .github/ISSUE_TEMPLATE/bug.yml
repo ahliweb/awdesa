@@ -1,0 +1,190 @@
+# Issue form: bug report.
+# Follows the internal cross-portfolio issue and roadmap standard (DL-041).
+name: Bug report
+description: Behavior that is wrong compared with what the specification or acceptance criteria require.
+title: "[AWDS-<parent ID>/<SEQ>] fix: <summary>"
+labels: ["jenis:fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This repository is public.** Never paste secrets, tokens, personal or resident data, or logs that contain them. Redact first.
+        Security vulnerabilities are reported through the private channel linked on the issue chooser (security advisory), not through an issue.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Where the bug appears, the version or commit, and its impact.
+    validations:
+      required: true
+  - type: input
+    id: goal
+    attributes:
+      label: Goal
+      description: One sentence describing the corrected behavior.
+    validations:
+      required: true
+  - type: input
+    id: parent_id
+    attributes:
+      label: Parent ID
+      description: "ID of the violated requirement or specification (`REQ`, `UI`, `THR`, `TBL`, `PERM`, `API`, comma-separated) or a stable `AWDS-xxx` issue ID. Without a parent write `N/A (reason)`."
+      placeholder: "AWDS-M03, REQ-042"
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Impact on users and data, not schedule urgency (urgency is the priority).
+      options:
+        - Critical - data loss or leak, production down, or security violation
+        - High - core function fails with no workaround
+        - Medium - function fails but a workaround exists
+        - Low - cosmetic or minor disturbance
+    validations:
+      required: true
+  - type: input
+    id: data_class
+    attributes:
+      label: Data classification
+      description: "Highest classification of data involved, or `none (no data)`. Do not include the data itself."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope (In/Out)
+      description: In is the fix. Out is related findings, which are recorded as separate issues.
+      value: |
+        In:
+        - ...
+
+        Out:
+        - ...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps
+      description: Steps to reproduce, in order, using synthetic data only.
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria (Given/When/Then)
+      description: Each item is a Given/When/Then scenario and includes a regression test proving the bug does not return.
+      value: |
+        - [ ] Given ... When ... Then the bug no longer occurs
+        - [ ] A test fails before the fix and passes after it
+    validations:
+      required: true
+  - type: textarea
+    id: nfr
+    attributes:
+      label: Non-functional requirements (NFR)
+      description: "All four dimensions are required. Each holds a measurable criterion or the fix impact, or `not relevant: reason`. Never invent thresholds; if none exists write `(set by owner)`."
+      value: |
+        - Security:
+        - Privacy:
+        - Performance:
+        - Accessibility:
+    validations:
+      required: true
+  - type: textarea
+    id: risk_rollback
+    attributes:
+      label: Risk and rollback
+      description: Risk of the fix, how to detect a wrong fix, and how to roll back. If it touches no production system write `Does not touch production` and why.
+      placeholder: |
+        Impact:
+        Detection:
+        Rollback:
+    validations:
+      required: true
+  - type: textarea
+    id: test_plan
+    attributes:
+      label: Test plan
+      description: Must include the regression test (kind, file or command) that fails before the fix and passes after it, plus any other needed tests.
+      placeholder: |
+        - Regression: ...
+    validations:
+      required: true
+  - type: checkboxes
+    id: dod
+    attributes:
+      label: Definition of Done
+      description: Core DOD-U items. Per-kind sets are in the internal standard and the project quality gates.
+      options:
+        - label: All acceptance criteria are met, including the regression test
+          required: true
+        - label: Tests and required repository checks have status SUCCESS
+          required: true
+        - label: Affected documentation is updated in the same PR
+          required: true
+        - label: The PR contains `Closes #<this issue number>`
+          required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Issues or PRs that must finish first (`#number`), or write "none".
+      value: None
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: File paths, documents, decisions (ADR/DL) and parent requirement IDs.
+  - type: dropdown
+    id: size
+    attributes:
+      label: Size
+      description: L is not accepted; split it into an epic with S/M sub-issues.
+      options:
+        - S
+        - M
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Proposed priority
+      description: Triage sets the final label. P0 is reserved for active security incidents, data loss or release blockers.
+      options:
+        - P0
+        - P1
+        - P2
+        - P3
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Content safety check
+      options:
+        - label: This issue contains no secrets, tokens, keys or `.env` content
+          required: true
+        - label: This issue contains no personal or resident data (use synthetic or aggregate data)
+          required: true
+        - label: This issue names no private repositories, links or restricted materials
+          required: true
+        - label: Security, privacy and accessibility impact are assessed (results are in the NFR field)
+          required: true
