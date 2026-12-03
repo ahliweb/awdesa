@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.4.0`
+- Version: `v0.4.1`
 - Last updated: `2026-12-04`
-- Changeset: `F01 decision recorded (approved with conditions, 2026-12-04): restricted-material and reviewer-decision columns filled from independent verification, 3 licence cells corrected, checklist decided, conditions linked to #69, #70, #8, #72.`
+- Changeset: `Checklist items 1, 5 and 10 marked met after #76 and #75; item 17 partly met (R04 fixed, SBOM pending #8).`
 - Tipe: `referensi`
 
 This worksheet is the review instrument for [issue #1](https://github.com/ahliweb/awdesa/issues/1) (AWDS-F01). It is a draft prepared for the product owner. It is not a review and records no approval.
@@ -102,23 +102,23 @@ Derived from [IP policy](ip-policy.md) and the acceptance criteria of [issue #1]
 
 | # | Requirement | Where it comes from | Decision | Reviewer | Date |
 |---|---|---|---|---|---|
-| 1 | Each requirement links to a lawful public source or signed user research, and its provenance review is recorded | Issue #1 acceptance criterion 1; evidence register traceability method | Condition: requirement-to-source trace, follow-up #69 | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
+| 1 | Each requirement links to a lawful public source or signed user research, and its provenance review is recorded | Issue #1 acceptance criterion 1; evidence register traceability method | Condition met: requirement-to-source trace added in #76 (closes #69) | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 2 | The evidence register is complete for the requirements it supports | Issue #1 scope | Accepted for current scope; gaps marked 'user research needed' via #69 | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 3 | The confidentiality and provenance check finds no restricted material and no private repository reference | Issue #1 acceptance criterion 2 | Met (verified 2026-12-04) | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 4 | No copying of third-party implementation, restricted assets, database designs or documentation | IP policy, independent development | Met for the 43 listed sources; unlisted third-party designs re-checked at template initialization (#3) | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
-| 5 | A sanitized source register and provenance are kept per requirement and contribution | IP policy, independent development | Condition: per-requirement provenance, follow-up #69 | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
+| 5 | A sanitized source register and provenance are kept per requirement and contribution | IP policy, independent development | Condition met: per-requirement sources and reverse index in #76 (closes #69) | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 6 | Research and implementation are separated: implementers get neutral specs and audited AWCMS code only | IP policy, independent development | Accepted as policy; separation verified once implementation starts (#3) | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 7 | Human review happens before merge; uncertain components are quarantined and then approved or replaced | IP policy, independent development and pre-publication audit | Accepted: ruleset requires PR and checks, no approving review (single maintainer, owner decision 2026-12-03); quarantine rule documented | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 8 | Copyright ownership and asset rights are documented; no guarantee of non-infringement without review | IP policy, independent development | Met (documentation); contribution-rights verification per COPYRIGHT.md before first external contribution | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 9 | Dependency and asset admission policy is approved, with the decision date and option recorded on issue #1 | Issue #1 acceptance criterion 3; policy in [IP policy, Dependency and asset admission](ip-policy.md#dependency-and-asset-admission) | Approved as written (policy now in force) | Product owner (standard choice dialog) | 2026-12-04 |
-| 10 | DCO contributor rights policy is approved; a CLA or dual licensing needs a separate decision and rights | IP policy, licensing; issue #1 scope | Condition: automated DCO check, follow-up #70 | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
+| 10 | DCO contributor rights policy is approved; a CLA or dual licensing needs a separate decision and rights | IP policy, licensing; issue #1 scope | Condition met: `dco` CI check added in #75 (closes #70); not a required check yet | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 11 | AGPL-3.0-only for original product code; MIT notices preserved on upstream code | IP policy, licensing | Met (state); SPDX headers checked once product code exists | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 12 | Original documentation is CC BY-SA 4.0; trademarks are kept separate | IP policy, licensing | Met | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 13 | Upstream AWCMS family code is pinned and audited before import | Evidence register R16 | Met as policy; re-check at template initialization (#3) | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 14 | Corresponding source and licence notices are provided on distribution | IP policy, distribution and source offer | Met as policy; testable at first distribution | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 15 | AGPL section 13 source offer to network users of a modified covered program; the offer matches the deployed version and includes build and install scripts as required, never secrets or real data | IP policy, distribution and source offer | Met as policy; testable at first deployment | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 16 | Independent API clients are assessed case by case | IP policy, distribution and source offer | Met as policy | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
-| 17 | Before publication: SPDX/SBOM, transitive dependency licences, assets, history, source provenance and outbound links are audited | IP policy, pre-publication audit | Condition: SBOM and dependency audit via #8; R04 link fixed in #72; eGramSwaraj to be opened by the owner | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
+| 17 | Before publication: SPDX/SBOM, transitive dependency licences, assets, history, source provenance and outbound links are audited | IP policy, pre-publication audit | Condition partly met: R04 link fixed in #72; SBOM and dependency audit still via #8; eGramSwaraj to be opened by the owner | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 | 18 | No raw benchmark materials are imported | IP policy, pre-publication audit | Met | Product owner (F01 decision, standard choice dialog) | 2026-12-04 |
 
 ## Decision record
@@ -145,6 +145,10 @@ flowchart LR
 The diagram shows the review flow from preparing this worksheet to reviewing each source, recording the decision on issue #1 and then updating the repository status.
 
 ## Changelog
+
+### 2026-12-04 - v0.4.1
+
+- Follow-up status: items 1 and 5 met (#76, closes #69), item 10 met (#75, closes #70), item 17 partly met (#72; SBOM and dependency audit pending #8).
 
 ### 2026-12-04 - v0.4.0
 

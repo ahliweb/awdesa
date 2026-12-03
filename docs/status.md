@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.3.0`
+- Version: `v0.4.0`
 - Last updated: `2026-12-04`
-- Changeset: `Recorded owner decisions of 2026-12-04: dependency and asset admission policy approved (#1); conduct handling and appeal process approved, role-email contact pending (#13).`
+- Changeset: `F01 approved with conditions and #1 closed; DCO check; governance, conduct retention and service model approved; role-email address and trademark clearance pending (#13).`
 - Tipe: `referensi`
 
 ## Baseline
@@ -21,7 +21,7 @@
 ## Repository settings (verified 2026-12-04)
 
 - GitHub private vulnerability reporting is enabled; see [SECURITY](../SECURITY.md).
-- CI on every pull request and push to `main`: `docs-lint` and `secret-scan`; see [CI checks](engineering/ci.md).
+- CI on every pull request and push to `main`: `docs-lint` and `secret-scan` (both required); `dco` sign-off check on pull requests (not required); see [CI checks](engineering/ci.md).
 - Ruleset on `main`: pull request required, `docs-lint` and `secret-scan` must pass, no force-push, no deletion. No approving review is required (single maintainer); human approval of legal, UAT and production gates stays separate from merge.
 
 ## Not yet present
@@ -30,20 +30,26 @@ No application or template initialization, deployment, real data, live integrati
 
 ## Open items
 
-- Provenance and IP policy sign-off by the product owner ([#1](https://github.com/ahliweb/awdesa/issues/1)); every other workstream depends on it. The dependency and asset admission policy was approved on 2026-12-04; the 43-source provenance review is still open.
+- F01 provenance review approved with conditions on 2026-12-04 ([#1](https://github.com/ahliweb/awdesa/issues/1), closed). Conditions met: requirement-to-source trace and DCO check; SBOM and dependency audit remain with [#8](https://github.com/ahliweb/awdesa/issues/8).
 - Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)), trademark clearance, source/asset audit, residency decision and pilot agreements.
 - Gate 9 (cross-spec review / Definition of Ready) has not been run for any slice, so no implementation sub-issue exists yet.
 
-## Community conduct (verified 2026-12-04)
+## Community and governance (verified 2026-12-04)
 
-- The conduct handling and appeal process is approved and published in [CODE_OF_CONDUCT](../CODE_OF_CONDUCT.md).
-- The permanent conduct contact is decided as a role email, but no address has been provided yet; interim GitHub channels apply ([#13](https://github.com/ahliweb/awdesa/issues/13)).
+- [GOVERNANCE](../GOVERNANCE.md) approved by the product owner.
+- Conduct handling and appeal process approved, case records kept two years after closure ([CODE_OF_CONDUCT](../CODE_OF_CONDUCT.md)); the permanent role-email contact is decided but the address has not been provided, so interim GitHub channels apply.
+- Support and commercial service model approved ([service model](governance/service-model.md)); SLA, price and format values are still to be set before the first commercial offer.
+- Trademark clearance is pending: a preliminary web search found no identical name, but the official registers were not queried and a qualified review is required ([#13](https://github.com/ahliweb/awdesa/issues/13)).
 
 ## Maintaining this page
 
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-04 - v0.4.0
+
+- F01 approved with conditions (#1 closed); conditions met except SBOM (#8). DCO check added. Governance, conduct retention and service model approved; conduct email address and trademark clearance pending (#13).
 
 ### 2026-12-04 - v0.3.0
 
