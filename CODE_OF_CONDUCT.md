@@ -36,7 +36,7 @@ The permanent channel will be a dedicated role email address (owner decision 202
 
 ### Who handles a report
 
-- Conduct responders are the maintainers designated by the steward (PT Ahli Web Internasional), listed in [GOVERNANCE.md](GOVERNANCE.md).
+- Conduct responders are the maintainers designated by the steward (PT Ahli Web Internasional); roles are described in [GOVERNANCE.md](GOVERNANCE.md).
 - A responder who is involved in, or has a conflict of interest with, a report steps aside. If every responder is involved, the steward appoints another person to handle it.
 
 ### Steps
