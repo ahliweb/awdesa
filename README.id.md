@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
+- Version: `v0.1.1`
 - Last updated: `2026-12-03`
-- Changeset: `Metadata dan changelog ditambahkan; indeks dokumentasi singkat ditambahkan; isi tetap. Tidak ada perubahan substansi.`
+- Changeset: `Indeks dokumentasi: menambah dokumen pemeriksaan CI (docs/engineering/ci.md).`
 - Tipe: `referensi`
 
 Status 3 Desember 2026: baseline perencanaan, belum ada implementasi atau layanan produksi.
@@ -38,12 +38,17 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 | [Desain sipil](docs/design/civic-design.md) | Token desain, perjalanan pengguna, uji aksesibilitas |
 | [Kualitas dan operasi](docs/engineering/quality-operations.md) | DoR/DoD, CI dan gerbang produksi |
 | [Backlog](docs/engineering/backlog.md) | 54 isu terdaftar dan ketergantungan |
+| [Pemeriksaan CI](docs/engineering/ci.md) | Pemeriksaan docs-lint dan secret-scan, cara menjalankan, celah yang diketahui |
 | [Roadmap](docs/roadmap.md) | Roadmap bertahap |
 | [Status](docs/status.md) | Kondisi repositori saat ini |
 
 Berkas akar: [ROADMAP.md](ROADMAP.md), [GOVERNANCE.md](GOVERNANCE.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md), [CHANGELOG.md](CHANGELOG.md).
 
 ## Changelog
+
+### 2026-12-03 - v0.1.1
+
+- Menambah dokumen pemeriksaan CI ke indeks dokumentasi.
 
 ### 2026-12-03 - v0.1.0
 
