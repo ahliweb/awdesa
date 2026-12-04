@@ -2,14 +2,14 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
-- Last updated: `2026-12-03`
-- Changeset: `Initial baseline with metadata and changelog; text split into sections and summary sentence added to the existing diagram. No change in substance.`
+- Version: `v0.1.1`
+- Last updated: `2026-12-05`
+- Changeset: `Foundation bullet now states that the apps/cms subtree sync is squashed and pinned to a tag, per ADR-0005. No other change.`
 - Tipe: `penjelasan`
 
 ## Foundation
 
-- Public AWCMS-ONE template after audit; `apps/cms` embeds AWCMS via normal subtree sync; Astro public layer.
+- Public AWCMS-ONE template after audit; `apps/cms` embeds AWCMS via a squashed subtree sync at a pinned tag ([ADR-0005](../adr/0005-template-initialization.md)); Astro public layer.
 - Pin upstream and preserve MIT notices.
 - Family-approved stack: Bun, Astro SSR/SSG, PostgreSQL, RBAC/ABAC/RLS.
 
@@ -48,6 +48,10 @@ The diagram shows citizens, operators and reviewers reaching the Bun backend onl
 - Integration through API/events only: no shared database and no unapproved scraping.
 
 ## Changelog
+
+### 2026-12-05 - v0.1.1
+
+- Foundation bullet: subtree sync is squashed and pinned, per ADR-0005.
 
 ### 2026-12-03 - v0.1.0
 

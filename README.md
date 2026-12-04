@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.1`
-- Last updated: `2026-12-04`
-- Changeset: `Added the template audit to the documentation index; CI checks row now lists all four checks (docs-lint, secret-scan, sast, dco).`
+- Version: `v0.2.2`
+- Last updated: `2026-12-05`
+- Changeset: `Added ADR-0005 (template initialization) to the documentation index.`
 - Tipe: `referensi`
 
 Open Technology, Empowered Villages. | Teknologi terbuka, desa berdaya.
@@ -32,6 +32,7 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 | [ADR-0002](docs/adr/0002-privacy-and-residency.md) | Privacy, residency and default-deny controls |
 | [ADR-0003](docs/adr/0003-offline-authority.md) | Offline operation and write authority |
 | [ADR-0004](docs/adr/0004-ai-and-persona.md) | AI use and persona client boundaries |
+| [ADR-0005](docs/adr/0005-template-initialization.md) | Template initialization: cms sync, CI model, scope, ADR adoption |
 | [Evidence register](docs/research/evidence.md) | Primary sources R01-R16 and traceability method |
 | [Regulatory register](docs/compliance/regulatory.md) | Obligations, controls and gate owners |
 | [Standards](docs/compliance/standards.md) | Professional control map, not certification |
@@ -70,6 +71,10 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 Code AGPL-3.0-only; original documentation CC BY-SA 4.0 unless otherwise marked. Upstream MIT notices remain intact; third-party rights and trademarks remain separate. No government endorsement is claimed. Production requires legal, security and operational approval.
 
 ## Changelog
+
+### 2026-12-05 - v0.2.2
+
+- Added ADR-0005 (template initialization: cms sync, CI model, scope, ADR adoption) to the documentation index.
 
 ### 2026-12-04 - v0.2.1
 

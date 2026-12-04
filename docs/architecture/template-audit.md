@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
-- Last updated: `2026-12-04`
-- Changeset: `First written audit of the public AWCMS-ONE template at a pinned commit for #3 (AWDS-F03): licences and notices, upstream decisions, layout, exclusion list, runtime-dependency check and open questions for gate 9. Nothing is approved or initialized by this document.`
+- Version: `v0.2.0`
+- Last updated: `2026-12-05`
+- Changeset: `Section 7 records the owner decisions of 2026-12-05 for Q2, Q3, Q4 and Q6 (see ADR-0005); Q1 and Q5 stay open. History bullet and exit-criteria note updated. Nothing is initialized.`
 - Tipe: `referensi`
 
 > **Status: draft input for gate 9.** This audit records what the template contains at one pinned commit. It approves nothing, copies no template file into AWDesa and initializes no code. Items marked "needs human decision" stay open until the product owner (or, for licence questions, a qualified reviewer) decides and records the decision on [issue #3](https://github.com/ahliweb/awdesa/issues/3).
@@ -69,7 +69,7 @@
 | Reference-deployment brand strings and case studies left after `template:init` (it reports what it does not know) | No other product's brand, customer or deployment reference may enter AWDesa ([AGENTS.md](../../AGENTS.md) rule 3) |
 | Any `.env*` file other than `.env.example` | Secrets never enter the repository; the template's `.env.example` files use placeholder hosts only (`localhost`, `*.example.test`) |
 
-- **History.** "Use this template" creates a repository without template history, which satisfies "no restricted history". `apps/cms` history, however, is what ADR-0001 relies on for future subtree pulls; how AWDesa re-establishes that link is an open question (section 7).
+- **History.** "Use this template" creates a repository without template history, which satisfies "no restricted history". `apps/cms` history, however, is what ADR-0001 relies on for future subtree pulls; how AWDesa re-establishes that link was decided on 2026-12-05: a squashed `git subtree add` from `ahliweb/awcms` at a pinned tag, with every later pull also squashed ([ADR-0005](../adr/0005-template-initialization.md), Q2).
 - **Third-party embeds.** The storefront contains opt-in Google Analytics 4 (ADR-0012), YouTube and social links. AWDesa must keep every external tracker off by default and admit each one through the privacy gate ([ADR-0002](../adr/0002-privacy-and-residency.md)).
 - No secrets were found in the inspected `.env.example` files and no hard-coded production host of the template was found in `apps/storefront`, `packages`, `tools/deploy` or `compose.production.yaml` (URL scan at the pin). A full secret scan of the initialized tree is still required (section 6).
 
@@ -85,14 +85,14 @@ AWDesa must never depend on the template at runtime ([AGENTS.md](../../AGENTS.md
 
 ## 7. Open questions for gate 9
 
-| # | Question | Owner |
+| # | Question | Owner or decision |
 | --- | --- | --- |
-| Q1 | Confirm that MIT template code combined into the AGPL-3.0-only product, with notices preserved, satisfies the licence policy | Qualified reviewer (legal) |
-| Q2 | How `apps/cms` stays in sync with `ahliweb/awcms` after a historyless start: fresh `git subtree add` with public upstream history, a squashed add, or a pinned vendored copy with a documented upgrade path | Product owner |
-| Q3 | CI model: keep AWDesa's GitHub Actions checks (docs-lint, secret-scan, sast, dco), adopt the template's local-CI legs (ADR-0021), or both | Product owner |
-| Q4 | Whether the template's `commerce` module and the static storefront are removed at initialization or kept dormant behind profiles | Product owner |
-| Q5 | Whether the MIT region-code dataset is acceptable as a reference source, given that its own notice states it is a community copy and not an official Kemendagri publication; the [regulatory register](../compliance/regulatory.md) does not yet cover reference data | Product owner, legal officer (#2) |
-| Q6 | Which template ADRs AWDesa adopts as binding, and which it supersedes with its own ADRs | Product owner |
+| Q1 | Confirm that MIT template code combined into the AGPL-3.0-only product, with notices preserved, satisfies the licence policy | Open. Qualified reviewer (legal) |
+| Q2 | How `apps/cms` stays in sync with `ahliweb/awcms` after a historyless start | **Decided 2026-12-05, see [ADR-0005](../adr/0005-template-initialization.md):** `git subtree add/pull --prefix=apps/cms --squash` from public `ahliweb/awcms` at a pinned tag (latest `v10.12.0`); upstream SHA and tag in the squash commit message |
+| Q3 | CI model: keep AWDesa's GitHub Actions checks, adopt the template's local-CI legs (ADR-0021), or both | **Decided 2026-12-05, see [ADR-0005](../adr/0005-template-initialization.md):** local-CI model for product legs on a trusted CI host; docs repo checks unchanged until the owner changes the ruleset |
+| Q4 | Whether the template's `commerce` module and the static storefront are removed at initialization or kept dormant behind profiles | **Decided 2026-12-05, see [ADR-0005](../adr/0005-template-initialization.md):** neither is carried; the village public site is original Astro work |
+| Q5 | Whether the MIT region-code dataset is acceptable as a reference source, given that its own notice states it is a community copy and not an official Kemendagri publication; the [regulatory register](../compliance/regulatory.md) does not yet cover reference data | Open. Product owner, legal officer (#2) |
+| Q6 | Which template ADRs AWDesa adopts as binding, and which it supersedes with its own ADRs | **Decided 2026-12-05, see [ADR-0005](../adr/0005-template-initialization.md):** selective adoption of template ADR-0024, 0004, 0050, 0060 and 0021 as principles; ADR-0001 only partially |
 
 ## 8. Exit-criteria checklist for #3
 
@@ -102,10 +102,14 @@ AWDesa must never depend on the template at runtime ([AGENTS.md](../../AGENTS.md
 | MIT notices preserved | Not yet | Notices identified in section 2; preserved only once code is initialized |
 | AGPL scope reviewed | Needs human decision | Q1 |
 | No restricted assets, history or secrets | Not yet | Exclusion list in section 5; verified by a full-tree scan after initialization |
-| Template initialization and family checks pass | Not yet | Depends on Q2–Q4 |
+| Template initialization and family checks pass | Not yet | Depends on Q1, the initialization itself and a trusted CI host for product legs ([ADR-0005](../adr/0005-template-initialization.md)); Q2, Q3 and Q4 are decided |
 | No upstream runtime dependency | Not yet | Checks proposed in section 6 |
 
 ## Changelog
+
+### 2026-12-05 - v0.2.0
+
+- Section 7: Q2, Q3, Q4 and Q6 marked decided on 2026-12-05 (ADR-0005); Q1 and Q5 remain open. Section 5 history bullet and section 8 note updated.
 
 ### 2026-12-04 - v0.1.0
 

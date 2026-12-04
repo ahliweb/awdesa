@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
-- Last updated: `2026-12-03`
-- Changeset: `Initial baseline with metadata and changelog; restructured into Status, Context, Decision, Consequences and Trade-off analysis (not yet recorded). No change in substance.`
+- Version: `v0.1.1`
+- Last updated: `2026-12-05`
+- Changeset: `Trade-off analysis section now points to ADR-0005 for the template initialization decisions. No change in the foundation decision.`
 - Tipe: `penjelasan`
 
 ## Status
@@ -31,7 +31,7 @@ AWDesa is planned as an independent open-source product (see [PRD](../product/PR
 
 ## Trade-off analysis
 
-Not recorded yet. A trade-off analysis is required before gate 9 of the AWSES lifecycle and must cover these 11 criteria:
+The trade-off analysis for template initialization is recorded in [ADR-0005](0005-template-initialization.md). For the rest of this ADR it is not recorded yet. A trade-off analysis is required before gate 9 of the AWSES lifecycle and must cover these 11 criteria:
 
 1. Pros and cons
 2. Security
@@ -46,6 +46,10 @@ Not recorded yet. A trade-off analysis is required before gate 9 of the AWSES li
 11. Long-term implications
 
 ## Changelog
+
+### 2026-12-05 - v0.1.1
+
+- Trade-off analysis section points to ADR-0005 for template initialization; no change in the decision.
 
 ### 2026-12-03 - v0.1.0
 
