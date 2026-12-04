@@ -1,10 +1,10 @@
-# Current status — 2026-12-04
+# Current status — 2026-12-05
 
 ## Metadata
 
-- Version: `v0.6.2`
-- Last updated: `2026-12-04`
-- Changeset: `Template audit for #3 written (docs/architecture/template-audit.md), draft input for gate 9 with six open questions; nothing initialized.`
+- Version: `v0.6.3`
+- Last updated: `2026-12-05`
+- Changeset: `#3: four of six gate 9 questions decided by the owner on 2026-12-05 and recorded in ADR-0005; Q1 and Q5 open; a trusted CI host is needed before product legs. Nothing initialized.`
 - Tipe: `referensi`
 
 ## Baseline
@@ -32,7 +32,7 @@ No application or template initialization, deployment, real data, live integrati
 
 - F01 provenance review approved with conditions on 2026-12-04 ([#1](https://github.com/ahliweb/awdesa/issues/1), closed). Conditions met: requirement-to-source trace and DCO check; SBOM and dependency audit remain with [#8](https://github.com/ahliweb/awdesa/issues/8).
 - Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)): the maintainer draft (worksheet and register) is ready; the next step is the legal officer's review. Also open: trademark clearance, source/asset audit, residency decision and pilot agreements.
-- Template initialization ([#3](https://github.com/ahliweb/awdesa/issues/3)): the written [template audit](architecture/template-audit.md) at commit `73da2a40` is in place as draft input for gate 9. Six open questions (licence review, `apps/cms` sync model, CI model, commerce and storefront scope, region-code dataset, ADR adoption) need owner or reviewer decisions; no code is initialized.
+- Template initialization ([#3](https://github.com/ahliweb/awdesa/issues/3)): the written [template audit](architecture/template-audit.md) at commit `73da2a40` is in place as draft input for gate 9. Four of the six questions (`apps/cms` sync model, CI model, commerce and storefront scope, ADR adoption) were decided by the product owner on 2026-12-05 and are recorded in [ADR-0005](adr/0005-template-initialization.md). Q1 (MIT code inside the AGPL-3.0-only product, qualified reviewer) and Q5 (region-code dataset as reference source, product owner and legal officer, [#2](https://github.com/ahliweb/awdesa/issues/2)) stay open. Product legs need a trusted CI host, so product pull requests wait for it ([#8](https://github.com/ahliweb/awdesa/issues/8)); no code is initialized.
 - Gate 9 (cross-spec review / Definition of Ready) has not been run for any slice, so no implementation sub-issue exists yet.
 
 ## Community and governance (verified 2026-12-04)
@@ -47,6 +47,10 @@ No application or template initialization, deployment, real data, live integrati
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-05 - v0.6.3
+
+- #3: Q2, Q3, Q4 and Q6 decided on 2026-12-05 and recorded in ADR-0005; Q1 and Q5 open; trusted CI host needed for product legs; nothing initialized.
 
 ### 2026-12-04 - v0.6.2
 
