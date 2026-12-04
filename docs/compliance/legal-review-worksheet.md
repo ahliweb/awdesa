@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.0`
+- Version: `v0.2.1`
 - Last updated: `2026-12-05`
-- Changeset: `Added two review items from the template audit for #3: MIT code inside the AGPL-3.0-only product (Q1) and the region-code reference dataset (Q5). Records no decision.`
+- Changeset: `Pointed the How to use section to the new legal desk research as non-binding input for the legal officer. No change to the purposes, checklist or decision record.`
 - Tipe: `referensi`
 
 This worksheet is the review instrument for [issue #2](https://github.com/ahliweb/awdesa/issues/2) (AWDS-F02), which depends on [issue #1](https://github.com/ahliweb/awdesa/issues/1). It is a draft prepared for the legal officer. It is not a legal review, gives no legal interpretation and records no approval.
@@ -18,6 +18,7 @@ No real data is processed before a signed legal approval is recorded on issue #2
 - The Purpose, Data categories and Module IDs columns are drawn only from the [PRD](../product/PRD.md), the [module catalog](../product/modules.md) and the [privacy and threat model](../security/privacy-threat-model.md). Data subjects is the maintainer's reading of each module scope and is to be confirmed by the legal officer.
 - The columns from Lawful basis to Legal officer notes are intentionally empty. They are filled by the legal officer only. This worksheet does not state which article applies to which purpose.
 - Gaps found during review become follow-up issues; they are not resolved inside this document.
+- The [legal desk research](legal-desk-research.md) is non-binding maintainer input with sources for the legal officer to verify; it fills none of the legal officer's columns and records no decision.
 - Never put personal data, secrets or private repository references in this document or in the approval comment.
 
 ## Registered sources to check
@@ -126,6 +127,10 @@ flowchart LR
 The diagram shows the draft map going to legal review, gaps being opened as issues and returned to review, and a signed approval being recorded on issue #2, with no real data allowed until that approval exists.
 
 ## Changelog
+
+### 2026-12-05 - v0.2.1
+
+- Added a sentence to "How to use" pointing to the legal desk research as non-binding input for the legal officer. No change to the purposes, checklist or decision record.
 
 ### 2026-12-05 - v0.2.0
 
