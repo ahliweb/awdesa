@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.6.3`
+- Version: `v0.6.4`
 - Last updated: `2026-12-05`
-- Changeset: `#3: four of six gate 9 questions decided by the owner on 2026-12-05 and recorded in ADR-0005; Q1 and Q5 open; a trusted CI host is needed before product legs. Nothing initialized.`
+- Changeset: `#2: legal worksheet now carries template audit Q1 and Q5 for the legal officer. #13: preliminary WIPO search for AWDesa found no match; PDKI blocked automated access. Neither replaces the human reviews.`
 - Tipe: `referensi`
 
 ## Baseline
@@ -31,8 +31,9 @@ No application or template initialization, deployment, real data, live integrati
 ## Open items
 
 - F01 provenance review approved with conditions on 2026-12-04 ([#1](https://github.com/ahliweb/awdesa/issues/1), closed). Conditions met: requirement-to-source trace and DCO check; SBOM and dependency audit remain with [#8](https://github.com/ahliweb/awdesa/issues/8).
-- Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)): the maintainer draft (worksheet and register) is ready; the next step is the legal officer's review. Also open: trademark clearance, source/asset audit, residency decision and pilot agreements.
+- Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)): the maintainer draft (worksheet and register) is ready; the next step is the legal officer's review. The worksheet also carries the template audit questions Q1 (licence) and Q5 (region-code dataset) as checklist items 19 and 20, so one review covers them. Also open: trademark clearance, source/asset audit, residency decision and pilot agreements.
 - Template initialization ([#3](https://github.com/ahliweb/awdesa/issues/3)): the written [template audit](architecture/template-audit.md) at commit `73da2a40` is in place as draft input for gate 9. Four of the six questions (`apps/cms` sync model, CI model, commerce and storefront scope, ADR adoption) were decided by the product owner on 2026-12-05 and are recorded in [ADR-0005](adr/0005-template-initialization.md). Q1 (MIT code inside the AGPL-3.0-only product, qualified reviewer) and Q5 (region-code dataset as reference source, product owner and legal officer, [#2](https://github.com/ahliweb/awdesa/issues/2)) stay open. Product legs need a trusted CI host, so product pull requests wait for it ([#8](https://github.com/ahliweb/awdesa/issues/8)); no code is initialized.
+- Trademark review ([#13](https://github.com/ahliweb/awdesa/issues/13)): a preliminary search on 2026-12-05 in the WIPO Global Brand Database (brand name contains "awdesa") returned no record. PDKI (DGIP) refused automated access, so the Indonesian register was not searched. This is not a clearance; a PDKI search and the qualified review remain open.
 - Gate 9 (cross-spec review / Definition of Ready) has not been run for any slice, so no implementation sub-issue exists yet.
 
 ## Community and governance (verified 2026-12-04)
@@ -47,6 +48,10 @@ No application or template initialization, deployment, real data, live integrati
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-05 - v0.6.4
+
+- #2: legal worksheet items 19 and 20 (template audit Q1 and Q5). #13: preliminary WIPO search recorded (no match; PDKI not searched); not a clearance.
 
 ### 2026-12-05 - v0.6.3
 
