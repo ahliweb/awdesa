@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.0`
+- Version: `v0.2.1`
 - Last updated: `2026-12-04`
-- Changeset: `Added a Mission section: inviting every Indonesian citizen, especially each village's own people, to build village potential through integrated village software (owner statement 2026-12-04).`
+- Changeset: `Added the template audit to the documentation index; CI checks row now lists all four checks (docs-lint, secret-scan, sast, dco).`
 - Tipe: `referensi`
 
 Open Technology, Empowered Villages. | Teknologi terbuka, desa berdaya.
@@ -25,6 +25,7 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 | [Module catalog](docs/product/modules.md) | 40 proposed modules with priority, scope and acceptance |
 | [Architecture overview](docs/architecture/overview.md) | Proposed foundation, ownership and component view |
 | [Workflows](docs/architecture/workflows.md) | Service request SOP and offline reconciliation |
+| [Template audit](docs/architecture/template-audit.md) | AWCMS-ONE audit at a pinned commit: licences, exclusions, open questions for gate 9 (AWDS-F03) |
 | [Data model](docs/architecture/data-model.md) | Conceptual ERD and data design rules |
 | [API and events](docs/architecture/api.md) | Illustrative routes, idempotency and event contract draft |
 | [ADR-0001](docs/adr/0001-product-foundation.md) | Product foundation, template and licensing direction |
@@ -43,7 +44,7 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 | [Civic design](docs/design/civic-design.md) | Original design tokens, journeys and accessibility tests |
 | [Quality and operations](docs/engineering/quality-operations.md) | Definition of Ready/Done, CI and production gates |
 | [Backlog](docs/engineering/backlog.md) | 54 registered issues, dependencies and traceability |
-| [CI checks](docs/engineering/ci.md) | docs-lint and secret-scan checks, local run, known gaps |
+| [CI checks](docs/engineering/ci.md) | docs-lint, secret-scan, sast and dco checks, local run, known gaps |
 | [Roadmap](docs/roadmap.md) | Phased roadmap |
 | [Status](docs/status.md) | Current repository state |
 
@@ -69,6 +70,10 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 Code AGPL-3.0-only; original documentation CC BY-SA 4.0 unless otherwise marked. Upstream MIT notices remain intact; third-party rights and trademarks remain separate. No government endorsement is claimed. Production requires legal, security and operational approval.
 
 ## Changelog
+
+### 2026-12-04 - v0.2.1
+
+- Added the template audit to the documentation index; the CI checks row now lists docs-lint, secret-scan, sast and dco.
 
 ### 2026-12-04 - v0.2.0
 
