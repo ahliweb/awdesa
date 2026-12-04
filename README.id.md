@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.0`
+- Version: `v0.2.1`
 - Last updated: `2026-12-04`
-- Changeset: `Menambah bagian Misi: mengajak seluruh WNI, khususnya warga desa itu sendiri, membangun potensi desa melalui software desa yang terintegrasi (pernyataan pemilik 2026-12-04).`
+- Changeset: `Menambah audit template ke indeks dokumentasi; baris pemeriksaan CI kini menyebut keempat pemeriksaan (docs-lint, secret-scan, sast, dco).`
 - Tipe: `referensi`
 
 Status 3 Desember 2026: baseline perencanaan, belum ada implementasi atau layanan produksi.
@@ -27,6 +27,7 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 | [Katalog modul](docs/product/modules.md) | 40 modul usulan dengan prioritas dan kriteria penerimaan |
 | [Arsitektur](docs/architecture/overview.md) | Fondasi, kepemilikan dan komponen usulan |
 | [Alur kerja](docs/architecture/workflows.md) | SOP permohonan layanan dan rekonsiliasi luring |
+| [Audit template](docs/architecture/template-audit.md) | Audit AWCMS-ONE pada commit terpin: lisensi, pengecualian, pertanyaan terbuka untuk gerbang 9 (AWDS-F03) |
 | [Model data](docs/architecture/data-model.md) | ERD konseptual dan aturan desain data |
 | [API dan event](docs/architecture/api.md) | Rancangan rute, idempotensi dan kontrak event |
 | [ADR-0001](docs/adr/0001-product-foundation.md) | Fondasi produk dan lisensi |
@@ -45,13 +46,17 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 | [Desain sipil](docs/design/civic-design.md) | Token desain, perjalanan pengguna, uji aksesibilitas |
 | [Kualitas dan operasi](docs/engineering/quality-operations.md) | DoR/DoD, CI dan gerbang produksi |
 | [Backlog](docs/engineering/backlog.md) | 54 isu terdaftar dan ketergantungan |
-| [Pemeriksaan CI](docs/engineering/ci.md) | Pemeriksaan docs-lint dan secret-scan, cara menjalankan, celah yang diketahui |
+| [Pemeriksaan CI](docs/engineering/ci.md) | Pemeriksaan docs-lint, secret-scan, sast dan dco, cara menjalankan, celah yang diketahui |
 | [Roadmap](docs/roadmap.md) | Roadmap bertahap |
 | [Status](docs/status.md) | Kondisi repositori saat ini |
 
 Berkas akar: [ROADMAP.md](ROADMAP.md), [GOVERNANCE.md](GOVERNANCE.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md), [CHANGELOG.md](CHANGELOG.md).
 
 ## Changelog
+
+### 2026-12-04 - v0.2.1
+
+- Menambah audit template ke indeks dokumentasi; baris pemeriksaan CI kini menyebut docs-lint, secret-scan, sast dan dco.
 
 ### 2026-12-04 - v0.2.0
 

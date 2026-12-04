@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.6.1`
+- Version: `v0.6.2`
 - Last updated: `2026-12-04`
-- Changeset: `#13 unblocked: dependency on #8 removed by owner decision; foundation epic sub-issue plans tailored to their scope.`
+- Changeset: `Template audit for #3 written (docs/architecture/template-audit.md), draft input for gate 9 with six open questions; nothing initialized.`
 - Tipe: `referensi`
 
 ## Baseline
@@ -32,7 +32,7 @@ No application or template initialization, deployment, real data, live integrati
 
 - F01 provenance review approved with conditions on 2026-12-04 ([#1](https://github.com/ahliweb/awdesa/issues/1), closed). Conditions met: requirement-to-source trace and DCO check; SBOM and dependency audit remain with [#8](https://github.com/ahliweb/awdesa/issues/8).
 - Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)): the maintainer draft (worksheet and register) is ready; the next step is the legal officer's review. Also open: trademark clearance, source/asset audit, residency decision and pilot agreements.
-- Template initialization ([#3](https://github.com/ahliweb/awdesa/issues/3)) is no longer blocked since #1 closed; the next step is a written audit of the AWCMS-ONE template at a pinned commit, then gate 9.
+- Template initialization ([#3](https://github.com/ahliweb/awdesa/issues/3)): the written [template audit](architecture/template-audit.md) at commit `73da2a40` is in place as draft input for gate 9. Six open questions (licence review, `apps/cms` sync model, CI model, commerce and storefront scope, region-code dataset, ADR adoption) need owner or reviewer decisions; no code is initialized.
 - Gate 9 (cross-spec review / Definition of Ready) has not been run for any slice, so no implementation sub-issue exists yet.
 
 ## Community and governance (verified 2026-12-04)
@@ -47,6 +47,10 @@ No application or template initialization, deployment, real data, live integrati
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-04 - v0.6.2
+
+- Template audit for #3 written as draft input for gate 9; six open questions recorded; nothing initialized.
 
 ### 2026-12-04 - v0.6.1
 
