@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
-- Last updated: `2026-12-04`
-- Changeset: `New draft worksheet for the AWDS-F02 regulatory mapping review (issue #2): purposes from the PRD and module catalog, empty legal columns, checklist, empty decision record and review flow. Records no decision.`
+- Version: `v0.2.0`
+- Last updated: `2026-12-05`
+- Changeset: `Added two review items from the template audit for #3: MIT code inside the AGPL-3.0-only product (Q1) and the region-code reference dataset (Q5). Records no decision.`
 - Tipe: `referensi`
 
 This worksheet is the review instrument for [issue #2](https://github.com/ahliweb/awdesa/issues/2) (AWDS-F02), which depends on [issue #1](https://github.com/ahliweb/awdesa/issues/1). It is a draft prepared for the legal officer. It is not a legal review, gives no legal interpretation and records no approval.
@@ -97,6 +97,8 @@ Derived from the acceptance criteria and scope of [issue #2](https://github.com/
 | 16 | Authoritative systems remain authoritative; integrations require agreements and an approved API | Regulatory register, cross-cutting rules |  |  |  |
 | 17 | Statutory retention and rights exceptions, procurement, registration, transfers and subcontractors are reviewed before production | Regulatory register, cross-cutting rules |  |  |  |
 | 18 | Gaps found are recorded as follow-up issues | Issue #2 steps |  |  |  |
+| 19 | Licence: MIT-licensed template code (AWCMS-ONE, AWCMS) combined into the AGPL-3.0-only product, with MIT notices preserved, satisfies the licence policy (template audit Q1) | [Template audit](../architecture/template-audit.md) section 7 Q1; [ADR-0005](../adr/0005-template-initialization.md) open items; issue #3 |  |  |  |
+| 20 | Reference data: the MIT community copy of Indonesian region codes (not an official Kemendagri publication) is acceptable as a reference source, or an official source is required (template audit Q5) | [Template audit](../architecture/template-audit.md) section 7 Q5; issue #3 |  |  |  |
 
 ## Decision record
 
@@ -124,6 +126,10 @@ flowchart LR
 The diagram shows the draft map going to legal review, gaps being opened as issues and returned to review, and a signed approval being recorded on issue #2, with no real data allowed until that approval exists.
 
 ## Changelog
+
+### 2026-12-05 - v0.2.0
+
+- Added two review items from the template audit for #3: MIT code inside the AGPL-3.0-only product (Q1) and the region-code reference dataset (Q5). Records no decision.
 
 ### 2026-12-04 - v0.1.0
 
