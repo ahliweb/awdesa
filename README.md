@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.2`
+- Version: `v0.2.3`
 - Last updated: `2026-12-05`
-- Changeset: `Added ADR-0005 (template initialization) to the documentation index.`
+- Changeset: `Added the legal desk research (draft for the legal officer, AWDS-F02) to the documentation index.`
 - Tipe: `referensi`
 
 Open Technology, Empowered Villages. | Teknologi terbuka, desa berdaya.
@@ -39,6 +39,7 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 | [IP policy](docs/compliance/ip-policy.md) | Independent development, provenance and licensing |
 | [Provenance review worksheet](docs/compliance/provenance-review.md) | Draft instrument for the product owner's provenance and IP review (AWDS-F01) |
 | [Legal review worksheet](docs/compliance/legal-review-worksheet.md) | Draft instrument for the legal officer's regulatory review (AWDS-F02) |
+| [Legal desk research](docs/compliance/legal-desk-research.md) | Non-binding desk research with sources for the legal officer: candidate bases, PSE, MIT/AGPL, region codes (AWDS-F02) |
 | [Service model](docs/governance/service-model.md) | Proposed community support, commercial service and exit terms (AWDS-F13) |
 | [Threat model](docs/security/privacy-threat-model.md) | Assets, risks, controls and DPIA requirements |
 | [Access matrix](docs/security/access-matrix.md) | Default-deny actor access and enforcement |
@@ -71,6 +72,10 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 Code AGPL-3.0-only; original documentation CC BY-SA 4.0 unless otherwise marked. Upstream MIT notices remain intact; third-party rights and trademarks remain separate. No government endorsement is claimed. Production requires legal, security and operational approval.
 
 ## Changelog
+
+### 2026-12-05 - v0.2.3
+
+- Added the legal desk research (non-binding draft for the legal officer, AWDS-F02) to the documentation index.
 
 ### 2026-12-05 - v0.2.2
 
