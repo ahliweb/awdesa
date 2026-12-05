@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.3.1`
+- Version: `v0.3.2`
 - Last updated: `2026-12-05`
-- Changeset: `Annotated C1 and open question 6 with desk research round 3: no Art 97 provider list or requirements published; candidate registration route for AhliWeb; owner note to consider registration before real data. Still Proposed.`
+- Changeset: `Recorded the owner's endorsement of conditions C1–C5 and the legal review pack (2026-12-05, standard choice dialog). Not a legal sign-off; C5 stays open. Still Proposed.`
 - Tipe: `penjelasan`
 
 ## Status
@@ -121,6 +121,8 @@ Under the candidate reading of the official text (desk research round 2, re-read
 
 Until C1, C3 (if used) and C5 are met, AhliWeb servers may host only development, demonstration and test deployments with synthetic data. The product stays portable so that a village can run on PDN or its own facility without code changes.
 
+On 2026-12-05 the product owner endorsed these conditions and the [legal review pack](../compliance/legal-review-pack.md) in the standard choice dialog (option "owner endorsement"). This is not a legal sign-off: C5 stays open until a qualified legal officer signs on #2.
+
 ## Open questions for the legal officer and owner
 
 1. Does Art 87 require open and restricted village data to sit in PDN, given that Permendesa 13/2025 Art 24 places servers with the district or city?
@@ -131,6 +133,10 @@ Until C1, C3 (if used) and C5 are met, AhliWeb servers may host only development
 6. Can AhliWeb become a registered third-party cloud provider (C1) or a designated Institusi (C3), and what would each take? Desk research round 3, candidate: private-scope PSE registration through OSS as a cloud provider (Permenkominfo 5/2020 Art 1(10), Arts 2-3), then registration with the ministry under Arts 96(4) and 97, whose procedure and requirements are not yet published. Owner note (2026-12-05): the steward considers this registration before AhliWeb servers hold real data.
 
 ## Changelog
+
+### 2026-12-05 - v0.3.2
+
+- Recorded the owner's endorsement of C1–C5 and the legal review pack (2026-12-05). Not a legal sign-off; C5 open; still Proposed.
 
 ### 2026-12-05 - v0.3.1
 

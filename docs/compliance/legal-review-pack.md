@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
+- Version: `v0.1.1`
 - Last updated: `2026-12-05`
-- Changeset: `New pre-review pack for #2: evidence map for the 20 worksheet items, check of conditions C1–C5 against the official text, register-to-research consistency check, open uncertainties and a signing template. Records no approval.`
+- Changeset: `Recorded the product owner's endorsement of this pre-review and of conditions C1–C5 (2026-12-05, standard choice dialog). Not a legal sign-off; legal columns stay empty.`
 - Tipe: `referensi`
 
 ## What this is
@@ -90,6 +90,10 @@ One wording issue is listed for the legal officer: the register cites Permenkomd
 - The status of Permendagri 20/2018 and 47/2016 after PP 16/2026 needs a legal reading.
 - PP 33/2026: reported by a DPR news item but absent from official databases; its articles cannot be cited. The PDP agency is not formed, so the interim recipient of breach notices (UU PDP Art 46) needs a legal reading.
 
+## Owner endorsement
+
+On 2026-12-05 the product owner endorsed this pre-review and conditions C1–C5 in the standard choice dialog (option "owner endorsement", recorded on issue #2). The endorsement is not a legal sign-off. The worksheet columns, items 19 and 20, and the decision record stay empty until the legal officer signs.
+
 ## How to sign
 
 1. The legal officer reads the worksheet, this pack and the desk research, and checks the cited official texts.
@@ -113,6 +117,10 @@ Real data allowed: [no | only for: ...]
 ```
 
 ## Changelog
+
+### 2026-12-05 - v0.1.1
+
+- Recorded the owner's endorsement of this pre-review and of C1–C5 (2026-12-05). Not a legal sign-off.
 
 ### 2026-12-05 - v0.1.0
 
