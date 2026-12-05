@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.3`
+- Version: `v0.2.4`
 - Last updated: `2026-12-05`
-- Changeset: `Added the legal desk research (draft for the legal officer, AWDS-F02) to the documentation index.`
+- Changeset: `Added ADR-0006 (trusted CI host for product legs) to the documentation index.`
 - Tipe: `referensi`
 
 Open Technology, Empowered Villages. | Teknologi terbuka, desa berdaya.
@@ -33,6 +33,7 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 | [ADR-0003](docs/adr/0003-offline-authority.md) | Offline operation and write authority |
 | [ADR-0004](docs/adr/0004-ai-and-persona.md) | AI use and persona client boundaries |
 | [ADR-0005](docs/adr/0005-template-initialization.md) | Template initialization: cms sync, CI model, scope, ADR adoption |
+| [ADR-0006](docs/adr/0006-trusted-ci-host.md) | Trusted CI host for product legs |
 | [Evidence register](docs/research/evidence.md) | Primary sources R01-R16 and traceability method |
 | [Regulatory register](docs/compliance/regulatory.md) | Obligations, controls and gate owners |
 | [Standards](docs/compliance/standards.md) | Professional control map, not certification |
@@ -72,6 +73,10 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 Code AGPL-3.0-only; original documentation CC BY-SA 4.0 unless otherwise marked. Upstream MIT notices remain intact; third-party rights and trademarks remain separate. No government endorsement is claimed. Production requires legal, security and operational approval.
 
 ## Changelog
+
+### 2026-12-05 - v0.2.4
+
+- Added ADR-0006 (trusted CI host for product legs) to the documentation index.
 
 ### 2026-12-05 - v0.2.3
 

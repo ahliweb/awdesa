@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.1`
+- Version: `v0.3.0`
 - Last updated: `2026-12-05`
-- Changeset: `Q5 notes that the region-code decree 300.2.2-2138/2025 was amended by 300.2.2-2430/2025 and points to the legal desk research. Q5 stays open.`
+- Changeset: `Q5 product side decided by the owner on 2026-12-05: region codes come only from the official Kepmendagri annex (2138/2025 as amended by 2430/2025), pinned, without community coordinates. The legal side of Q5 stays with the legal officer (#2).`
 - Tipe: `referensi`
 
 > **Status: draft input for gate 9.** This audit records what the template contains at one pinned commit. It approves nothing, copies no template file into AWDesa and initializes no code. Items marked "needs human decision" stay open until the product owner (or, for licence questions, a qualified reviewer) decides and records the decision on [issue #3](https://github.com/ahliweb/awdesa/issues/3).
@@ -91,7 +91,7 @@ AWDesa must never depend on the template at runtime ([AGENTS.md](../../AGENTS.md
 | Q2 | How `apps/cms` stays in sync with `ahliweb/awcms` after a historyless start | **Decided 2026-12-05, see [ADR-0005](../adr/0005-template-initialization.md):** `git subtree add/pull --prefix=apps/cms --squash` from public `ahliweb/awcms` at a pinned tag (latest `v10.12.0`); upstream SHA and tag in the squash commit message |
 | Q3 | CI model: keep AWDesa's GitHub Actions checks, adopt the template's local-CI legs (ADR-0021), or both | **Decided 2026-12-05, see [ADR-0005](../adr/0005-template-initialization.md):** local-CI model for product legs on a trusted CI host; docs repo checks unchanged until the owner changes the ruleset |
 | Q4 | Whether the template's `commerce` module and the static storefront are removed at initialization or kept dormant behind profiles | **Decided 2026-12-05, see [ADR-0005](../adr/0005-template-initialization.md):** neither is carried; the village public site is original Astro work |
-| Q5 | Whether the MIT region-code dataset is acceptable as a reference source, given that its own notice states it is a community copy and not an official Kemendagri publication; the [regulatory register](../compliance/regulatory.md) does not yet cover reference data. The decree cited by the dataset (Kepmendagri 300.2.2-2138/2025) was amended by 300.2.2-2430/2025; see the [legal desk research](../compliance/legal-desk-research.md) | Open. Product owner, legal officer (#2) |
+| Q5 | Whether the MIT region-code dataset is acceptable as a reference source, given that its own notice states it is a community copy and not an official Kemendagri publication; the [regulatory register](../compliance/regulatory.md) does not yet cover reference data. The decree cited by the dataset (Kepmendagri 300.2.2-2138/2025) was amended by 300.2.2-2430/2025; see the [legal desk research](../compliance/legal-desk-research.md) | **Product side decided 2026-12-05 (owner):** use only the official Kepmendagri annex, version and source pinned, no coordinates from the community dataset; the community dataset is not used. Legal side (terms of use of the annex, any coordinates or polygons) open with the legal officer (#2) |
 | Q6 | Which template ADRs AWDesa adopts as binding, and which it supersedes with its own ADRs | **Decided 2026-12-05, see [ADR-0005](../adr/0005-template-initialization.md):** selective adoption of template ADR-0024, 0004, 0050, 0060 and 0021 as principles; ADR-0001 only partially |
 
 ## 8. Exit-criteria checklist for #3
@@ -106,6 +106,10 @@ AWDesa must never depend on the template at runtime ([AGENTS.md](../../AGENTS.md
 | No upstream runtime dependency | Not yet | Checks proposed in section 6 |
 
 ## Changelog
+
+### 2026-12-05 - v0.3.0
+
+- Q5: product-side decision of 2026-12-05 recorded (official annex only, pinned, no community coordinates); legal side still open on #2.
 
 ### 2026-12-05 - v0.2.1
 

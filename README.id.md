@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.3`
+- Version: `v0.2.4`
 - Last updated: `2026-12-05`
-- Changeset: `Menambah riset meja hukum (draf untuk petugas hukum, AWDS-F02) ke indeks dokumentasi.`
+- Changeset: `Menambah ADR-0006 (host CI tepercaya untuk leg produk) ke indeks dokumentasi.`
 - Tipe: `referensi`
 
 Status 3 Desember 2026: baseline perencanaan, belum ada implementasi atau layanan produksi.
@@ -35,6 +35,7 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 | [ADR-0003](docs/adr/0003-offline-authority.md) | Operasi luring dan otoritas tulis |
 | [ADR-0004](docs/adr/0004-ai-and-persona.md) | Batas penggunaan AI dan klien persona |
 | [ADR-0005](docs/adr/0005-template-initialization.md) | Inisialisasi template: sinkronisasi cms, model CI, cakupan, adopsi ADR |
+| [ADR-0006](docs/adr/0006-trusted-ci-host.md) | Host CI tepercaya untuk leg produk |
 | [Bukti riset](docs/research/evidence.md) | Sumber primer dan metode keterlacakan |
 | [Register regulasi](docs/compliance/regulatory.md) | Kewajiban, kontrol dan pemilik gerbang |
 | [Standar](docs/compliance/standards.md) | Peta kontrol profesional, bukan sertifikasi |
@@ -55,6 +56,10 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 Berkas akar: [ROADMAP.md](ROADMAP.md), [GOVERNANCE.md](GOVERNANCE.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md), [CHANGELOG.md](CHANGELOG.md).
 
 ## Changelog
+
+### 2026-12-05 - v0.2.4
+
+- Menambah ADR-0006 (host CI tepercaya untuk leg produk) ke indeks dokumentasi.
 
 ### 2026-12-05 - v0.2.3
 

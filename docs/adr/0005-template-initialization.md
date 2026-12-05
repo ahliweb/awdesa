@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.0`
+- Version: `v0.1.1`
 - Last updated: `2026-12-05`
-- Changeset: `First version: records four product-owner decisions for #3 (apps/cms squashed subtree sync, local-CI model, scope without commerce and storefront, selective adoption of template ADRs) with trade-off analysis; Q1 and Q5 stay open.`
+- Changeset: `Open items updated: Q5 product side decided by the owner on 2026-12-05 (official annex only), and the trusted CI host decided in ADR-0006. Q1 and the legal side of Q5 stay open.`
 - Tipe: `penjelasan`
 
 ## Status
@@ -109,8 +109,8 @@ Conclusions:
 ## Open items
 
 - Q1 (audit): whether MIT code inside the AGPL-3.0-only product satisfies the licence policy. Owner: qualified reviewer. Not decided here.
-- Q5 (audit): whether the region-code dataset is acceptable as a reference source. Owner: product owner and legal officer ([#2](https://github.com/ahliweb/awdesa/issues/2)). Not decided here.
-- Trusted CI host: needed before product legs exist; to be designed in #8, together with publishing status descriptions for external contributors.
+- Q5 (audit): product side decided by the owner on 2026-12-05 (only the official Kepmendagri annex, pinned, no community coordinates; see the [template audit](../architecture/template-audit.md)). Legal side open with the legal officer ([#2](https://github.com/ahliweb/awdesa/issues/2)).
+- Trusted CI host: decided on 2026-12-05 in [ADR-0006](0006-trusted-ci-host.md) (family CI host, registered disabled until its enable conditions hold); status descriptions for external contributors stay a follow-up in #8.
 - Squash discipline guard for subtree pulls: candidate follow-up in #8.
 
 ## References
@@ -122,6 +122,10 @@ Conclusions:
 - Issues [#3](https://github.com/ahliweb/awdesa/issues/3) and [#8](https://github.com/ahliweb/awdesa/issues/8)
 
 ## Changelog
+
+### 2026-12-05 - v0.1.1
+
+- Open items: Q5 product side decided (official annex only); trusted CI host decided in ADR-0006. Q1 and the legal side of Q5 stay open.
 
 ### 2026-12-05 - v0.1.0
 

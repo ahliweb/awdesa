@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v1.2.0`
-- Last updated: `2026-12-04`
-- Changeset: `Add the sast job: OpenGrep v2.1.0 pinned by SHA-256, opengrep-rules fetched at a pinned commit (CI only), local rules and a baseline gate (scripts/sast-gate.ts). Not a required check until the owner decides.`
+- Version: `v1.3.0`
+- Last updated: `2026-12-05`
+- Changeset: `Not covered yet: product legs will run on the family CI host chosen in ADR-0006 (registered disabled until its enable conditions hold); the documentation checks above are unchanged.`
 - Tipe: `referensi`
 
 ## Purpose
@@ -112,7 +112,7 @@ A pull request is eligible to merge only when its required checks pass; merge is
 
 ## Not covered yet
 
-These are deliberately deferred until product code exists, and are tracked in epic AWDS-F08 ([issue 8](https://github.com/ahliweb/awdesa/issues/8)).
+These are deliberately deferred until product code exists, and are tracked in epic AWDS-F08 ([issue 8](https://github.com/ahliweb/awdesa/issues/8)). When product code exists, its legs run on the family CI host chosen in [ADR-0006](../adr/0006-trusted-ci-host.md) and post exact-SHA `local-ci/*` statuses; that host entry stays disabled until the enable conditions in ADR-0006 hold.
 
 | Capability | Status |
 | --- | --- |
@@ -125,6 +125,10 @@ These are deliberately deferred until product code exists, and are tracked in ep
 `docs-lint` and `secret-scan` are required by the `main` ruleset (applied 2026-12-03). Making `dco` required is an owner decision, to be taken after the handling of bot commits is settled; this change only provides the workflow.
 
 ## Changelog
+
+### 2026-12-05 - v1.3.0
+
+- Not covered yet: pointed to ADR-0006 (family CI host for product legs, disabled until its enable conditions hold). No change to the documentation checks.
 
 ### 2026-12-04 - v1.2.0
 
