@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.2`
+- Version: `v0.2.3`
 - Last updated: `2026-12-05`
-- Changeset: `Refreshed the verbatim copy of the regulatory register obligations and candidates to register v0.2.0 (#86). No change to the purposes, checklist or decision record; legal columns stay empty.`
+- Changeset: `Linked the legal review pack (maintainer pre-review with an evidence map per checklist item and a signing template). No change to the purposes, checklist or decision record; legal columns stay empty.`
 - Tipe: `referensi`
 
 This worksheet is the review instrument for [issue #2](https://github.com/ahliweb/awdesa/issues/2) (AWDS-F02), which depends on [issue #1](https://github.com/ahliweb/awdesa/issues/1). It is a draft prepared for the legal officer. It is not a legal review, gives no legal interpretation and records no approval.
@@ -19,6 +19,7 @@ No real data is processed before a signed legal approval is recorded on issue #2
 - The columns from Lawful basis to Legal officer notes are intentionally empty. They are filled by the legal officer only. This worksheet does not state which article applies to which purpose.
 - Gaps found during review become follow-up issues; they are not resolved inside this document.
 - The [legal desk research](legal-desk-research.md) is non-binding maintainer input with sources for the legal officer to verify; it fills none of the legal officer's columns and records no decision.
+- The [legal review pack](legal-review-pack.md) maps each checklist item to its evidence and gives a template for the approval comment. It is a pre-review and fills none of the legal officer's columns.
 - Never put personal data, secrets or private repository references in this document or in the approval comment.
 
 ## Registered sources to check
@@ -131,6 +132,10 @@ flowchart LR
 The diagram shows the draft map going to legal review, gaps being opened as issues and returned to review, and a signed approval being recorded on issue #2, with no real data allowed until that approval exists.
 
 ## Changelog
+
+### 2026-12-05 - v0.2.3
+
+- Linked the legal review pack in "How to use". No change to the purposes, checklist or decision record.
 
 ### 2026-12-05 - v0.2.2
 

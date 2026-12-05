@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.3.0`
+- Version: `v0.3.1`
 - Last updated: `2026-12-05`
-- Changeset: `Recorded the owner's hosting choice of 2026-12-05 (AhliWeb-operated servers) with its conditions under the candidate reading of Permenkomdigi 5/2025 Arts 3, 87 and 96; refined R5 and the open questions from desk research round 2. Still Proposed.`
+- Changeset: `Annotated C1 and open question 6 with desk research round 3: no Art 97 provider list or requirements published; candidate registration route for AhliWeb; owner note to consider registration before real data. Still Proposed.`
 - Tipe: `penjelasan`
 
 ## Status
@@ -113,7 +113,7 @@ Under the candidate reading of the official text (desk research round 2, re-read
 
 | # | Condition | Source | State on 2026-12-05 |
 | --- | --- | --- | --- |
-| C1 | For open and restricted data, AhliWeb must be a third-party cloud provider registered with the ministry, which makes it part of PDN cloud | Arts 87(4)(c), 96(2)(b), 96(4), 97(1) | Not met: no registration; no published provider list found |
+| C1 | For open and restricted data, AhliWeb must be a third-party cloud provider registered with the ministry, which makes it part of PDN cloud | Arts 87(4)(c), 96(2)(b), 96(4), 97(1) | Not met: no registration; no published provider list or requirements found (round 3) |
 | C2 | Closed data never sits on AhliWeb servers; it stays in a government data-centre facility or the village's or district's own computing centre | Art 87(3)(b), 87(5) | Design constraint; the portability rule keeps this possible |
 | C3 | AhliWeb runs the system as an appointed Institusi only if a regulation designates it, it holds a private-scope PSE registration, is an Indonesian legal entity and has a data centre in Indonesia | Art 3(3)-(4) | Not met: no designating regulation |
 | C4 | Every village using the service still registers as a public-scope PSE and classifies its data | Arts 4, 64, 96(7) | Per deployment |
@@ -128,9 +128,13 @@ Until C1, C3 (if used) and C5 are met, AhliWeb servers may host only development
 3. May a managed-service provider run AWDesa as an appointed "Institusi" for the village (Art 1(28)), and what does that change for registration and contracts?
 4. Which deadline in Art 102 applies to existing third-party cloud use, and has it passed? Desk research round 2: Art 102(a) runs from publication of the list, which was not found; Art 102(b) depends on each contract.
 5. Who sets the classification of each data category: the village, the district or the data-owning ministry?
-6. Can AhliWeb become a registered third-party cloud provider (C1) or a designated Institusi (C3), and what would each take?
+6. Can AhliWeb become a registered third-party cloud provider (C1) or a designated Institusi (C3), and what would each take? Desk research round 3, candidate: private-scope PSE registration through OSS as a cloud provider (Permenkominfo 5/2020 Art 1(10), Arts 2-3), then registration with the ministry under Arts 96(4) and 97, whose procedure and requirements are not yet published. Owner note (2026-12-05): the steward considers this registration before AhliWeb servers hold real data.
 
 ## Changelog
+
+### 2026-12-05 - v0.3.1
+
+- C1 state and open question 6 annotated from desk research round 3 (no Art 97 list or requirements published; candidate registration route) and the owner's note of 2026-12-05. No decision changed; still Proposed.
 
 ### 2026-12-05 - v0.3.0
 
