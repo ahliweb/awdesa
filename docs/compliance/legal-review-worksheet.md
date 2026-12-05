@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.1`
+- Version: `v0.2.2`
 - Last updated: `2026-12-05`
-- Changeset: `Pointed the How to use section to the new legal desk research as non-binding input for the legal officer. No change to the purposes, checklist or decision record.`
+- Changeset: `Refreshed the verbatim copy of the regulatory register obligations and candidates to register v0.2.0 (#86). No change to the purposes, checklist or decision record; legal columns stay empty.`
 - Tipe: `referensi`
 
 This worksheet is the review instrument for [issue #2](https://github.com/ahliweb/awdesa/issues/2) (AWDS-F02), which depends on [issue #1](https://github.com/ahliweb/awdesa/issues/1). It is a draft prepared for the legal officer. It is not a legal review, gives no legal interpretation and records no approval.
@@ -27,17 +27,21 @@ Copied verbatim from the [regulatory register](regulatory.md). Baseline sources 
 
 Obligations as written in the register:
 
-- UU Desa / Permendesa SID
-- UU PDP Arts 20,34,46,53 as applicable
-- PP 71/2019 Art 20
+- UU Desa 6/2014 as amended by UU 6/2023 and UU 3/2024 (Art 86); PP 16/2026 (Art 164); Permendesa PDT 13/2025 SID
+- UU PDP Arts 20, 34, 46, 53 as applicable; Art 53(1)(b) as read by decision 151/PUU-XXII/2024
+- PP 71/2019 Art 20; Permenkomdigi 5/2025 (Arts 4, 64, 87–90, 94–97)
+- UU 24/2013 Adminduk (Arts 79, 84, 86); Permendagri 102/2019 as amended by 17/2023
+- PP 17/2025 child protection in electronic systems
 - UU Hak Cipta Arts 40–41
+- Kepmendagri 300.2.2-2138/2025 as amended by 300.2.2-2430/2025 (region codes)
 - Permendagri 20/2018
+- Permendagri 47/2016 village administration
 
 Additional candidates as written in the register:
 
-> UU 14/2008 KIP; UU 25/2009 services; UU 24/2013 Adminduk; UU 43/2009 archives; UU ITE as amended; Perpres 95/2018 SPBE; Perpres 39/2019 Satu Data; Permendagri 47/2016; PP 11/2021 BUMDes. Verify operative texts and applicability.
+> UU 14/2008 KIP; UU 25/2009 services; UU 43/2009 archives; UU ITE as amended (latest UU 1/2024); Perpres 95/2018 SPBE; Perpres 39/2019 Satu Data; PP 11/2021 BUMDes; Permenkominfo 5/2020 as amended by 10/2021 (private-scope PSE, for marketplace and transaction adapters). Verify operative texts and applicability.
 
-The register also states that controls are proposed, pending article-by-article legal sign-off, amendments, local Perdes/Perkada and controller authorization.
+The register also states that controls are proposed, pending article-by-article legal sign-off, amendments, local Perdes/Perkada and controller authorization. Its section "Pending legal reading" lists the rules issued under the revoked PP 43/2014, the unverified PP 33/2026 and the PDP agency.
 
 ## Processing purposes and data categories
 
@@ -127,6 +131,10 @@ flowchart LR
 The diagram shows the draft map going to legal review, gaps being opened as issues and returned to review, and a signed approval being recorded on issue #2, with no real data allowed until that approval exists.
 
 ## Changelog
+
+### 2026-12-05 - v0.2.2
+
+- Refreshed the verbatim copy of the regulatory register obligations and additional candidates to register v0.2.0 (#86). No change to the purposes, checklist or decision record; legal columns stay empty.
 
 ### 2026-12-05 - v0.2.1
 

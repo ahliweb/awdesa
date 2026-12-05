@@ -2,15 +2,15 @@
 
 ## Metadata
 
-- Version: `v0.6.5`
+- Version: `v0.6.6`
 - Last updated: `2026-12-05`
-- Changeset: `#2: legal desk research draft added as non-binding input for the legal officer. #13: second preliminary search (WIPO copy of the DGIP register, fuzzy and phonetic, classes 9/35/42) found no close mark. No approval or clearance.`
+- Changeset: `#2: regulatory register v0.2.0 adds the instruments found by the desk research (#86); ADR-0002 residency alignment tracked in #87. Still a draft for the legal officer; no approval.`
 - Tipe: `referensi`
 
 ## Baseline
 
 - Planning baseline published to main; AGPL v3 license present.
-- 54 issues registered (14 foundation, 40 product modules); see the [actual issue index](engineering/backlog.md).
+- 54 baseline issues registered (14 foundation, 40 product modules), plus sub-issues #86 and #87 under #2; see the [actual issue index](engineering/backlog.md).
 
 ## Governance and tracking (verified 2026-12-04)
 
@@ -31,7 +31,7 @@ No application or template initialization, deployment, real data, live integrati
 ## Open items
 
 - F01 provenance review approved with conditions on 2026-12-04 ([#1](https://github.com/ahliweb/awdesa/issues/1), closed). Conditions met: requirement-to-source trace and DCO check; SBOM and dependency audit remain with [#8](https://github.com/ahliweb/awdesa/issues/8).
-- Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)): the maintainer draft (worksheet and register) is ready; the next step is the legal officer's review. The worksheet also carries the template audit questions Q1 (licence) and Q5 (region-code dataset) as checklist items 19 and 20, so one review covers them. A non-binding [legal desk research](compliance/legal-desk-research.md) draft from official online sources (2026-12-05) gives candidate lawful bases, PSE classification and Q1/Q5 findings, and lists instruments the register is missing (for example PP 16/2026 replacing PP 43/2014, Permenkomdigi 5/2025, and the amended region-code decree); it is not legal advice or an approval. Also open: trademark clearance, source/asset audit, residency decision and pilot agreements.
+- Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)): the maintainer draft (worksheet and register) is ready; the next step is the legal officer's review. The worksheet also carries the template audit questions Q1 (licence) and Q5 (region-code dataset) as checklist items 19 and 20, so one review covers them. A non-binding [legal desk research](compliance/legal-desk-research.md) draft from official online sources (2026-12-05) gives candidate lawful bases, PSE classification and Q1/Q5 findings, and is not legal advice or an approval. The [regulatory register](compliance/regulatory.md) v0.2.0 now lists the instruments it found (for example PP 16/2026 replacing PP 43/2014, Permenkomdigi 5/2025, and the amended region-code decree) and flags Permendagri 20/2018 and 47/2016 as pending legal reading ([#86](https://github.com/ahliweb/awdesa/issues/86)); aligning ADR-0002 with Permenkomdigi 5/2025 is tracked in [#87](https://github.com/ahliweb/awdesa/issues/87). Also open: trademark clearance, source/asset audit, residency decision and pilot agreements.
 - Template initialization ([#3](https://github.com/ahliweb/awdesa/issues/3)): the written [template audit](architecture/template-audit.md) at commit `73da2a40` is in place as draft input for gate 9. Four of the six questions (`apps/cms` sync model, CI model, commerce and storefront scope, ADR adoption) were decided by the product owner on 2026-12-05 and are recorded in [ADR-0005](adr/0005-template-initialization.md). Q1 (MIT code inside the AGPL-3.0-only product, qualified reviewer) and Q5 (region-code dataset as reference source, product owner and legal officer, [#2](https://github.com/ahliweb/awdesa/issues/2)) stay open. Product legs need a trusted CI host, so product pull requests wait for it ([#8](https://github.com/ahliweb/awdesa/issues/8)); no code is initialized.
 - Trademark review ([#13](https://github.com/ahliweb/awdesa/issues/13)): preliminary searches on 2026-12-05 in the WIPO Global Brand Database, which carries the DGIP national collection, found no identical or close mark for "awdesa" in classes 9, 35 or 42 (fuzzy and phonetic; details on #13). PDKI itself refused automated access and was not searched. This is not a clearance; a PDKI search and the qualified review remain open.
 - Gate 9 (cross-spec review / Definition of Ready) has not been run for any slice, so no implementation sub-issue exists yet.
@@ -48,6 +48,10 @@ No application or template initialization, deployment, real data, live integrati
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-05 - v0.6.6
+
+- #2: regulatory register v0.2.0 with the desk-research instruments (#86); ADR-0002 residency alignment tracked in #87; backlog lists both sub-issues. No approval.
 
 ### 2026-12-05 - v0.6.5
 

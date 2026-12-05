@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v1.2.0`
-- Last updated: `2026-12-04`
-- Changeset: `Synced with actual issues: #1 and #14 closed, #3 and #13 unblocked, #13 no longer depends on #8 (owner decision); foundation epics now carry sub-issue plans tailored to their scope.`
+- Version: `v1.3.0`
+- Last updated: `2026-12-05`
+- Changeset: `Added a sub-issues section listing the two documentation follow-ups of #2 from the legal desk research (#86 register update, #87 ADR-0002 residency alignment), created on owner decision 2026-12-05.`
 - Tipe: `referensi`
 
 54 issues are registered: 14 foundation and governance issues and 40 product modules. As of 2026-12-04, #1 and #14 are closed and 52 are open; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. Project tracking is described in [GitHub Project tracking](#github-project-tracking); approval work is never closed automatically. Update status only from evidence.
@@ -147,11 +147,26 @@ Issue status rules:
 | AWDS-M39 | [#53](https://github.com/ahliweb/awdesa/issues/53) Data intelligence | Epic | `prioritas:P2`, `epik`, `area:data-ai`, `status:diblokir` | [F5 Ecosystem](https://github.com/ahliweb/awdesa/milestone/6) | [#4](https://github.com/ahliweb/awdesa/issues/4), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7) |
 | AWDS-M40 | [#54](https://github.com/ahliweb/awdesa/issues/54) Interoperability and AI | Epic | `prioritas:P3`, `epik`, `area:data-ai`, `status:diblokir` | [F5 Ecosystem](https://github.com/ahliweb/awdesa/milestone/6) | [#4](https://github.com/ahliweb/awdesa/issues/4), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7), [#10](https://github.com/ahliweb/awdesa/issues/10) |
 
+## Sub-issues
+
+Sub-issues are tracked on GitHub under their parent and are not part of the 54 baseline issues above.
+
+| ID | Issue | Parent | Labels | Origin |
+|---|---|---|---|---|
+| AWDS-F02/01 | [#86](https://github.com/ahliweb/awdesa/issues/86) Update regulatory register with 2024–2026 instruments | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:S`, `area:compliance` | Legal desk research gap 1; owner decision 2026-12-05 |
+| AWDS-F02/02 | [#87](https://github.com/ahliweb/awdesa/issues/87) Align ADR-0002 residency with Permenkomdigi 5/2025 | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:M`, `area:compliance` | Legal desk research gap 6; owner decision 2026-12-05 |
+
+Both are drafts for the legal officer; closing them does not close #2 or record a legal approval.
+
 ## Verification
 
 Verified on 2026-12-03 with a script over the table data: 54 unique IDs, all referenced dependencies exist, the directed dependency graph is acyclic, and the dependency data is identical to the previous version of this table. Specification path existence was verified when the backlog was first registered and was not re-run for this rewrite. This is planning validation only, not runtime, legal or security approval.
 
 ## Changelog
+
+### 2026-12-05 - v1.3.0
+
+- Added the Sub-issues section with #86 and #87, the documentation follow-ups of #2 from the legal desk research (owner decision 2026-12-05). The 54 baseline issues are unchanged.
 
 ### 2026-12-04 - v1.2.0
 
