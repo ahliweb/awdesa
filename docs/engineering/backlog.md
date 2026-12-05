@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v1.4.0`
+- Version: `v1.5.0`
 - Last updated: `2026-12-05`
-- Changeset: `#13 closed by owner decision 2026-12-05 (trademark searches recorded, no qualified clearance); issue counts updated. Sub-issues #86 and #87 marked closed.`
+- Changeset: `Added sub-issues #95–#103 under #2 for desk research gaps 2–12 (owner instruction 2026-12-05). The 54 baseline issues are unchanged.`
 - Tipe: `referensi`
 
 54 issues are registered: 14 foundation and governance issues and 40 product modules. As of 2026-12-05, #1, #13 and #14 are closed and 51 are open; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. Project tracking is described in [GitHub Project tracking](#github-project-tracking); approval work is never closed automatically. Update status only from evidence.
@@ -155,14 +155,27 @@ Sub-issues are tracked on GitHub under their parent and are not part of the 54 b
 |---|---|---|---|---|
 | AWDS-F02/01 | [#86](https://github.com/ahliweb/awdesa/issues/86) Update regulatory register with 2024–2026 instruments | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:S`, `area:compliance` | Legal desk research gap 1; owner decision 2026-12-05 |
 | AWDS-F02/02 | [#87](https://github.com/ahliweb/awdesa/issues/87) Align ADR-0002 residency with Permenkomdigi 5/2025 | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:M`, `area:compliance` | Legal desk research gap 6; owner decision 2026-12-05 |
+| AWDS-F02/03 | [#95](https://github.com/ahliweb/awdesa/issues/95) Obtain and read the official PP 33/2026 text and PDP agency status | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:riset`, `prioritas:P1`, `ukuran:S`, `area:compliance`, `status:diblokir` | Desk research Gaps 2–3; owner instruction 2026-12-05 |
+| AWDS-F02/04 | [#96](https://github.com/ahliweb/awdesa/issues/96) Legal reading on Permendagri 20/2018 and 47/2016 after PP 16/2026 | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:S`, `area:compliance` | Desk research Gap 4; owner instruction 2026-12-05 |
+| AWDS-F02/05 | [#97](https://github.com/ahliweb/awdesa/issues/97) Confirm village roles: controller, public body, PSE, DPO and Institusi route | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:M`, `area:compliance` | Desk research Gaps 5, 12; owner instruction 2026-12-05 |
+| AWDS-F02/06 | [#98](https://github.com/ahliweb/awdesa/issues/98) PDN hosting route, district servers and registered cloud provider list | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:riset`, `prioritas:P1`, `ukuran:M`, `area:compliance` | Desk research Gap 6; ADR-0002 C1; owner instruction 2026-12-05 |
+| AWDS-F02/07 | [#99](https://github.com/ahliweb/awdesa/issues/99) Decide the civil-registry access channel for NIK verification | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:S`, `area:compliance` | Desk research Gap 7; owner instruction 2026-12-05 |
+| AWDS-F02/08 | [#100](https://github.com/ahliweb/awdesa/issues/100) Relation of AWDesa to the national SID platform | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:riset`, `prioritas:P2`, `ukuran:S`, `area:compliance` | Desk research Gap 8; owner instruction 2026-12-05 |
+| AWDS-F02/09 | [#101](https://github.com/ahliweb/awdesa/issues/101) Sector statutes, procurement and retention schedules | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:riset`, `prioritas:P2`, `ukuran:M`, `area:compliance` | Desk research Gap 9; owner instruction 2026-12-05 |
+| AWDS-F02/10 | [#102](https://github.com/ahliweb/awdesa/issues/102) Q1 licence follow-up: authorship, Apache-2.0 and AGPL section 13 link | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:S`, `area:compliance` | Desk research Gap 10; owner instruction 2026-12-05 |
+| AWDS-F02/11 | [#103](https://github.com/ahliweb/awdesa/issues/103) Q5 follow-up: official region-code access and terms | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:riset`, `prioritas:P2`, `ukuran:S`, `area:compliance` | Desk research Gap 11; owner instruction 2026-12-05 |
 
-Both are drafts for the legal officer and were closed on 2026-12-05 after their pull requests merged; closing them does not close #2 or record a legal approval.
+#86 and #87 are drafts for the legal officer and were closed on 2026-12-05 after their pull requests merged. #95–#103 were opened on 2026-12-05 for the remaining desk research gaps; several need the legal officer. Closing any sub-issue does not close #2 or record a legal approval.
 
 ## Verification
 
 Verified on 2026-12-03 with a script over the table data: 54 unique IDs, all referenced dependencies exist, the directed dependency graph is acyclic, and the dependency data is identical to the previous version of this table. Specification path existence was verified when the backlog was first registered and was not re-run for this rewrite. This is planning validation only, not runtime, legal or security approval.
 
 ## Changelog
+
+### 2026-12-05 - v1.5.0
+
+- Added sub-issues #95–#103 under #2, one per remaining desk research gap group (gaps 2–12), on the owner's instruction of 2026-12-05. Baseline issues unchanged.
 
 ### 2026-12-05 - v1.4.0
 

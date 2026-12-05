@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.1.1`
+- Version: `v0.1.2`
 - Last updated: `2026-12-05`
-- Changeset: `Recorded the product owner's endorsement of this pre-review and of conditions C1–C5 (2026-12-05, standard choice dialog). Not a legal sign-off; legal columns stay empty.`
+- Changeset: `Item 18 evidence lists the follow-up issues #95–#103 created for desk research gaps 2–12 (2026-12-05). Not a legal sign-off; legal columns stay empty.`
 - Tipe: `referensi`
 
 ## What this is
@@ -44,7 +44,7 @@ It is not legal advice, fills none of the legal officer's columns and records no
 | 15 | Reidentification and KIP before publication | UU 14/2008 Arts 2, 17(h) | Partial: whether a Pemerintah Desa is a public body is open | Public-body status |
 | 16 | Authoritative systems stay authoritative | Register; Permendagri 102/2019 Art 4(2) | Partial: villages are not listed users; 17/2023 read only in part | NIK verification channel (DR gap 7) |
 | 17 | Retention, rights, procurement, registration, transfers and subcontractors before production | Register cross-cutting rules | Partial: depends on items 2, 8, 9 | Confirm as a production precondition |
-| 18 | Gaps become follow-up issues | Desk research gaps 1–12; #86, #87 closed | Ready | Which gaps need new issues |
+| 18 | Gaps become follow-up issues | Desk research gaps 1–12; #86, #87 closed; #95–#103 open for gaps 2–12 | Ready | Whether the follow-ups are complete; add any new gap |
 | 19 | Q1: MIT template code in the AGPL-3.0-only product | Desk research Q1 section; FSF list (DR 25); template audit Q1 | Ready as candidate: compatible if MIT notices are kept | Confirm or require changes |
 | 20 | Q5: region-code source | Desk research Q5 section; owner chose the official annex only (2026-12-05) | Ready on the product side; no official dataset or API found | Whether the official annex with checksum is sufficient |
 
@@ -117,6 +117,10 @@ Real data allowed: [no | only for: ...]
 ```
 
 ## Changelog
+
+### 2026-12-05 - v0.1.2
+
+- Item 18 evidence now lists follow-up issues #95–#103 (gaps 2–12). Not a legal sign-off.
 
 ### 2026-12-05 - v0.1.1
 

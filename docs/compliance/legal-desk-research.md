@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.3.0`
+- Version: `v0.3.1`
 - Last updated: `2026-12-05`
-- Changeset: `Round 3 verification for #2: PP 33/2026 existence reported by DPR but no official text; no PDP agency Perpres; decision 151 ruling re-read; no Art 97 provider list; candidate route to become a registered cloud provider. Candidate only; no approval.`
+- Changeset: `Linked the follow-up issues #95–#103 created for gaps 2–12 on 2026-12-05. No change to findings; candidate only; no approval.`
 - Tipe: `referensi`
 
 > **Status: maintainer and AI desk research, 2026-12-05. Not legal advice and not an approval.** This document was prepared by the maintainer with AI assistance from online sources on 2026-12-05. It records what the sources say so that the legal officer can verify, correct and sign on [issue #2](https://github.com/ahliweb/awdesa/issues/2). Every lawful basis, role and classification below is a **candidate**. The legal officer confirms, corrects or rejects each one, and records the decision on issue #2. No real data is processed until a signed approval is recorded there (fail closed). Merge of this document is not legal authorization.
@@ -278,7 +278,7 @@ Candidate reading for ADR-0002 condition C1 and open question 6. Steps marked "i
 
 ## Gaps and follow-ups
 
-Candidate follow-up issues. None was created.
+Gap 1 became #86 and gap 6 first became #87 (both closed). On 2026-12-05 the owner instructed that all remaining gaps be worked; they are tracked as sub-issues of #2: gaps 2–3 #95, gap 4 #96, gaps 5 and 12 #97, gap 6 #98, gap 7 #99, gap 8 #100, gap 9 #101, gap 10 #102, gap 11 #103.
 
 1. **Register update.** Add PP 16/2026, Permenkomdigi 5/2025, Permendagri 102/2019 with 17/2023, PP 17/2025, Constitutional Court decision 151/PUU-XXII/2024, the region-code decree with its amendment, and the 2024 amendment of UU Desa. Add a reference-data row.
 2. **PP 33/2026. Still open after round 3.** Reported dates now agree (2026-07-16; in force 2027-01-16), but only in secondary sources. Obtain the signed copy from an official source and read its provisions on DPIA, officers, transfers, retention and breach notice.
@@ -294,6 +294,10 @@ Candidate follow-up issues. None was created.
 12. **Institusi designation (new).** Permenkomdigi Art 3(4) ties an Institusi to a regulation. Decide whether the operator can be one, or whether the village stays the only public-scope PSE and the operator a hosting vendor.
 
 ## Changelog
+
+### 2026-12-05 - v0.3.1
+
+- Linked follow-up issues #95–#103 for gaps 2–12. No change to findings.
 
 ### 2026-12-05 - v0.3.0
 
