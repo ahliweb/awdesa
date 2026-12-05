@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.4`
+- Version: `v0.2.5`
 - Last updated: `2026-12-05`
-- Changeset: `Menambah ADR-0006 (host CI tepercaya untuk leg produk) ke indeks dokumentasi.`
+- Changeset: `Menambah paket tinjauan hukum (pra-tinjauan untuk petugas hukum, AWDS-F02) ke indeks dokumentasi.`
 - Tipe: `referensi`
 
 Status 3 Desember 2026: baseline perencanaan, belum ada implementasi atau layanan produksi.
@@ -43,6 +43,7 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 | [Lembar kerja tinjauan provenance](docs/compliance/provenance-review.md) | Draf instrumen tinjauan provenance dan IP oleh pemilik produk (AWDS-F01) |
 | [Lembar kerja tinjauan hukum](docs/compliance/legal-review-worksheet.md) | Draf instrumen tinjauan regulasi oleh petugas hukum (AWDS-F02) |
 | [Riset meja hukum](docs/compliance/legal-desk-research.md) | Riset meja tidak mengikat beserta sumber untuk petugas hukum: calon dasar hukum, PSE, MIT/AGPL, kode wilayah (AWDS-F02) |
+| [Paket tinjauan hukum](docs/compliance/legal-review-pack.md) | Pra-tinjauan untuk petugas hukum: peta bukti, cek C1–C5 dan templat tanda tangan; tidak mencatat persetujuan (AWDS-F02) |
 | [Model layanan](docs/governance/service-model.md) | Usulan dukungan komunitas, layanan komersial dan ketentuan keluar (AWDS-F13) |
 | [Model ancaman](docs/security/privacy-threat-model.md) | Aset, risiko, kontrol dan DPIA |
 | [Matriks akses](docs/security/access-matrix.md) | Akses per aktor, tolak secara bawaan |
@@ -56,6 +57,10 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 Berkas akar: [ROADMAP.md](ROADMAP.md), [GOVERNANCE.md](GOVERNANCE.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [SUPPORT.md](SUPPORT.md), [CHANGELOG.md](CHANGELOG.md).
 
 ## Changelog
+
+### 2026-12-05 - v0.2.5
+
+- Menambah paket tinjauan hukum ke indeks dokumentasi.
 
 ### 2026-12-05 - v0.2.4
 

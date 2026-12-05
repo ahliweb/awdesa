@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.2.0`
+- Version: `v0.3.0`
 - Last updated: `2026-12-05`
-- Changeset: `Round 2 verification for #2: PP 33/2026 and PDP agency (still no official text), Permenkomdigi 5/2025 residency and cloud arts, PP 16/2026 closing arts, FSF check, region-code sources. Candidate only; no approval.`
+- Changeset: `Round 3 verification for #2: PP 33/2026 existence reported by DPR but no official text; no PDP agency Perpres; decision 151 ruling re-read; no Art 97 provider list; candidate route to become a registered cloud provider. Candidate only; no approval.`
 - Tipe: `referensi`
 
 > **Status: maintainer and AI desk research, 2026-12-05. Not legal advice and not an approval.** This document was prepared by the maintainer with AI assistance from online sources on 2026-12-05. It records what the sources say so that the legal officer can verify, correct and sign on [issue #2](https://github.com/ahliweb/awdesa/issues/2). Every lawful basis, role and classification below is a **candidate**. The legal officer confirms, corrects or rejects each one, and records the decision on issue #2. No real data is processed until a signed approval is recorded there (fail closed). Merge of this document is not legal authorization.
@@ -30,10 +30,11 @@ This is non-binding input for the [legal review worksheet](legal-review-workshee
 7. Q1: MIT code inside an AGPL-3.0-only product is described by the FSF as GPL-compatible; round 2 read this on gnu.org itself. AGPL section 13 adds a source-offer duty for modified versions run as a network service.
 8. Q5: The decree exists and is public (annex PDF). It was amended on 2025-06-23. Round 2 found an official lookup application behind a login and a lookup-only BPS relation tool, but no open dataset or API. The community dataset also takes coordinates from a commercial map service.
 9. Round 2 (see the section "Verification pass 2026-12-05 (round 2)"): Permenkomdigi 5/2025 Art 3(3)-(4) limits an appointed "Institusi" to a body designated by a regulation. No published list of registered third-party cloud providers was found.
+10. Round 3 (see the section "Verification pass 2026-12-05 (round 3)"): official databases still carry no PP 33/2026 text, and no PDP agency Perpres was found. The ministry's 2026 decree and regulation lists show no Art 97 provider list or requirements, so the Art 102(a) clock has, on this evidence, not started.
 
 ## Source verification
 
-Rows 1 to 9 cover the sources registered in the [worksheet](legal-review-worksheet.md) and the [register](regulatory.md). Rows 10 to 20 are the additional candidates. Rows marked "added" are not in the register and were found during this research. Rows 25 to 29 were added in round 2.
+Rows 1 to 9 cover the sources registered in the [worksheet](legal-review-worksheet.md) and the [register](regulatory.md). Rows 10 to 20 are the additional candidates. Rows marked "added" are not in the register and were found during this research. Rows 25 to 29 were added in round 2. Round 3 updated rows 6, 7, 22 and 26 and added row 30.
 
 | # | Instrument | Status and amendments found | What the cited article says (paraphrase) | URL | Verified |
 |---|---|---|---|---|---|
@@ -42,8 +43,8 @@ Rows 1 to 9 cover the sources registered in the [worksheet](legal-review-workshe
 | 3 | Permendesa PDT 13/2025 SID guidelines | BPK: Berlaku. Set 2025-11-28; BPK lists promulgation 2025-12-04. Revokes SID provisions of Permendesa PDTT 21/2020 (Art 185). | Art 24: servers provided by district/city; ministry uses PDN. Art 93: interoperable data with valid reference codes. Arts 103-105: personal data not openly spread; complaints. | [Permendesa 13/2025](https://peraturan.bpk.go.id/Details/342744/permendesa-pdt-kemendesa-pdt-no-13-tahun-2025) | Yes |
 | 4 | UU PDP 27/2022, Arts 20, 34 | BPK: Berlaku (set 2022-10-17). Transition period of Art 74 ended 2024-10-17. Art 53(1)(b) read down (row 6). | Art 20(2): six bases (consent, contract, legal duty, vital interest, public-interest/public-service/authority task, legitimate interest). Art 34: DPIA for high risk, triggers listed in Art 34(2). | [UU PDP](https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022) | Yes |
 | 5 | UU PDP Arts 46, 15, 51, 56 | Same instrument. | Art 46: breach notice within 3x24 hours to subject and the agency. Art 15: listed rights exceptions. Art 51: processor acts on controller order. Art 56: transfer abroad tests. | [UU PDP](https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022) | Yes |
-| 6 | UU PDP Art 53 and Constitutional Court decision 151/PUU-XXII/2024 (added) | Decision pronounced 2025-07-30. | Art 53(1): appoint a data-protection officer when processing for public service, or regular large-scale monitoring, or large-scale specific data. The Court reads "dan" in letter b as "dan/atau". | [Decision text](https://peraturan.bpk.go.id/DownloadUjiMateri/218/putusan_mkri_151_PUU-XXII_2024.pdf) | Yes |
-| 7 | PP 33/2026 implementing UU PDP (added) | Secondary sources only. Round 2: consistent reports of 2026-07-16 and in force 2027-01-16. No official entry found on BPK or the JDIH pages reached. | Not read. Reported to cover DPIA, officers, transfers and sanctions. Treat as unknown until the signed copy is read. | [Database listing](https://www.hukumonline.com/pusatdata/detail/lt6a9164bf1e96a/peraturan-pemerintah-nomor-33-tahun-2026/) | No |
+| 6 | UU PDP Art 53 and Constitutional Court decision 151/PUU-XXII/2024 (added) | Decision decided 2025-07-16, pronounced 2025-07-30; ruling re-read in round 3. | Art 53(1): appoint a data-protection officer when processing for public service, or regular large-scale monitoring, or large-scale specific data. The Court granted the petition in full: "dan" in letter b is conditionally unconstitutional unless read as "dan/atau". | [Decision text](https://peraturan.bpk.go.id/DownloadUjiMateri/218/putusan_mkri_151_PUU-XXII_2024.pdf) | Yes |
+| 7 | PP 33/2026 implementing UU PDP (added) | Round 3: a DPR news item (2026-11-04) reportedly names it; BPK lists 2026 PPs only up to No. 31. Dates (2026-07-16; in force 2027-01-16) are secondary only. | Not read. Reported to cover DPIA, officers, transfers and sanctions. Treat as unknown until the signed copy is read. | [Database listing](https://www.hukumonline.com/pusatdata/detail/lt6a9164bf1e96a/peraturan-pemerintah-nomor-33-tahun-2026/); [BPK 2026 PP list](https://peraturan.bpk.go.id/Search?jenis=10&tahun=2026) | No |
 | 8 | PP 71/2019 Art 20 and related | BPK: Berlaku. Revokes PP 82/2012. No amendment listed. | Art 20(2): public-scope PSE manages, processes, stores in Indonesia. Art 20(3): abroad only if storage technology is unavailable at home. Art 20(6)-(7): classify data when using third parties. | [PP 71/2019](https://peraturan.bpk.go.id/Details/122030/pp-no-71-tahun-2019) | Yes |
 | 9 | UU Hak Cipta 28/2014 Arts 40-42 | BPK: Berlaku. No amendment listed. | Art 40(1): computer programs, databases, data compilations and maps are protected works. Art 41(b): ideas, systems, methods and data are not. Art 42(b): no copyright in laws and regulations. | [UU 28/2014](https://peraturan.bpk.go.id/Details/38690/uu-no-28-tahun-2014) | Yes |
 | 10 | Permendagri 20/2018 village finance | BPK: Berlaku; amends Permendagri 113/2014. Issued under PP 43/2014 (now revoked by PP 16/2026); round 2 confirmed that PP 16/2026 Arts 183-188 keep no such rule. | Art 2(1): transparent, accountable, participatory. Art 39(1): APBDes information to the community through information media. Art 72(1): reports informed to the community. | [Permendagri 20/2018](https://peraturan.bpk.go.id/Details/139714/permendagri-no-20-tahun-2018) | Yes |
@@ -58,14 +59,15 @@ Rows 1 to 9 cover the sources registered in the [worksheet](legal-review-workshe
 | 19 | Permendagri 47/2016 village administration | Official Berita Negara 1100/2016 (set 2016-07-11). Current status not checked; parent PP 43/2014 is revoked and PP 16/2026 keeps no such rule. | Art 4: record keeping in village register books. Art 6: population registers (main book, movements, summary, temporary residents, ID and family card books). | [BN 1100/2016](https://peraturan.go.id/files/bn1100-2016.pdf) | Partial |
 | 20 | PP 11/2021 BUM Desa | BPK: Berlaku. No amendment listed. | Arts 1-2: a BUM Desa is a legal entity; two types, BUM Desa and joint BUM Desa. | [PP 11/2021](https://peraturan.bpk.go.id/Details/161841/pp-no-11-tahun-2021) | Yes |
 | 21 | Permenkomdigi 5/2025 public-scope PSE (added) | BPK: Berlaku. Set 2025-03-18, promulgated and in force 2025-03-25 (BN 225/2025); 92 pages; revokes Permenkominfo 5/2015 and 10/2015. Round 2 read the PDF. | Art 1(28), Art 3(3)-(4), Arts 87-90, 96-97 and 101-102 read in round 2; see the round 2 section. Art 4: register; Art 64: classify. | [Permenkomdigi 5/2025](https://peraturan.bpk.go.id/Details/317335) | Yes |
-| 22 | Permenkominfo 5/2020 as amended by 10/2021 (added) | BPK: Berlaku; 10/2021 amends it. | Art 2: private-scope PSE must register. The text does not mention public-scope PSE. 10/2021 not opened. | [5/2020](https://peraturan.bpk.go.id/Details/203049/permenkominfo-no-5-tahun-2020); [10/2021](https://peraturan.bpk.go.id/Details/203121/permenkominfo-no-10-tahun-2021) | Partial |
+| 22 | Permenkominfo 5/2020 as amended by 10/2021 (added) | BPK: Berlaku; 10/2021 amends it. | Art 2: private-scope PSE must register. Art 1(10): a cloud provider (Penyelenggara Komputasi Awan) is a private-scope PSE. Round 3 opened 10/2021 for the route in the round 3 section. | [5/2020](https://peraturan.bpk.go.id/Details/203049/permenkominfo-no-5-tahun-2020); [10/2021](https://peraturan.bpk.go.id/Details/203121/permenkominfo-no-10-tahun-2021) | Partial |
 | 23 | PP 17/2025 children in electronic systems (added) | In force from 2025-03-27; implements UU ITE Arts 16A-16B. | Art 2: electronic system providers must protect children who use or access the system. Only Art 2 was read. | [PP 17/2025](https://peraturan.bpk.go.id/Details/316698/pp-no-17-tahun-2025) | Partial |
 | 24 | Kepmendagri 300.2.2-2138/2025 and 300.2.2-2430/2025 (added) | BPK: Berlaku. 2138 set 2025-04-25; amended by 2430 (2025-06-23). | See the Q5 section. | [2138](https://peraturan.bpk.go.id/Details/322942/keputusan-mendagri-no-nomor-30022-2138-tahun); [2430](https://peraturan.bpk.go.id/Details/322912/keputusan-mendagri-no-30022-2430-tahun-2025) | Yes |
 | 25 | FSF license list (added in round 2) | Page on gnu.org, fetched 2026-12-05. | Expat License: "a lax, permissive non-copyleft free software license, compatible with the GNU GPL". The page calls the name "MIT License" ambiguous and discourages it. | [FSF list](https://www.gnu.org/licenses/license-list.html) | Yes |
-| 26 | PDP agency under UU PDP Art 58 (added in round 2) | No Perpres text found. Reports: draft submitted to the President on 2026-11-05 via the State Secretariat; an unverified analyst remark says it was signed. | Official sources were not reachable (the Constitutional Court news pages returned 403). See the round 2 section. | [Katadata, 2026-11-05](https://katadata.co.id/digital/teknologi/6aec368e80c97/komdigi-perpres-lembaga-pengawas-pdp-masuk-tahap-final) | No |
+| 26 | PDP agency under UU PDP Art 58 (added in round 2) | No Perpres text found; round 3 checked the BPK 2026 Perpres list (Nos. 1–46, with gaps). Reports up to 2026-11-06: draft at the President, agency not formed. | Official sources were not reachable (the Constitutional Court news pages returned 403). See the round 2 section. | [Katadata, 2026-11-05](https://katadata.co.id/digital/teknologi/6aec368e80c97/komdigi-perpres-lembaga-pengawas-pdp-masuk-tahap-final) | No |
 | 27 | Kemendagri region-code application (added in round 2) | Linked from the Bina Adwil site as "Kode Data Wilayah". Only a login page was visible. | No dataset, API, version or licence statement visible without logging in. No login was attempted. | [Kode Wilayah app](https://kodewilayah.kemendagri.go.id/) | Partial |
 | 28 | BPS "Kode Relasi" tool (added in round 2) | Search tool linking BPS and Kemendagri (PUM) region codes by level and period. | Lookup only; no download or API option was visible. The periods offered were not shown. | [Kode Relasi](https://sig.bps.go.id/kode-relasi) | Partial |
 | 29 | Satu Data Indonesia catalogue (added in round 2) | Searched "kode wilayah" on data.go.id, page 1 of 5. | Local and one national-agency dataset of codes; no Kemendagri national dataset for the 2025 decree on page 1. | [data.go.id search](https://data.go.id/dataset?q=kode+wilayah) | Partial |
+| 30 | Komdigi legal database, 2026 decrees and regulations (added in round 3) | JDIH Komdigi lists read 2026-12-05: 14 ministerial decrees and regulations Nos. 1–14 for 2026. | None concerns the Art 97 list or provider requirements. The decree category may be incomplete, so this is "not found", not proof of absence. | [Kepmen 2026](https://jdih.komdigi.go.id/produk_hukum/kategori/21/2026); [Permen 2026](https://jdih.komdigi.go.id/produk_hukum/kategori/22/2026) | Partial |
 
 ## Candidate lawful bases by purpose group
 
@@ -242,13 +244,45 @@ Candidate readings only. Quotations are short paraphrases of the PDF from BPK.
 - **Community.** The community repository lists SQL dumps for the 2138 and the 2430-based versions (wiki page seen in a search result, not opened). They are not official.
 - **Effect on Q5.** The recommendation stays: build from the official annex with a checksum, and ask the ministry in writing about a dataset or the application's terms.
 
+## Verification pass 2026-12-05 (round 3)
+
+Same day, third pass, by the maintainer with an AI research agent; the maintainer re-checked the key points in the downloaded texts. Web content was treated as data. One official news page (dpr.go.id) refused a scripted client with "Access Denied"; that block was not bypassed, so its statement rests on the agent's reading.
+
+### 1. PP 33/2026
+
+- **Outcome: official-partial.** A DPR news item dated 2026-11-04 reportedly refers to the issue of "Peraturan Pemerintah Nomor 33 Tahun 2026" implementing UU PDP. The maintainer could not re-fetch it (access denied to scripted clients).
+- **Official databases.** BPK lists 2026 government regulations only up to No. 31 (re-checked by the maintainer). The State Secretariat JDIH loads by script and could not be searched.
+- **Secondary.** Title, set and promulgated 2026-07-16, in force 2027-01-16, LN 2026 No. 88, TLN 7190, 12 chapters and 225 articles, as in round 2. One news item of 2026-07-27 reports that the ministry told the Constitutional Court the draft still awaited signature, which conflicts with the 2026-07-16 date.
+- **Effect.** Unchanged: do not cite its articles until the signed copy is read. Gap 2 stays open.
+
+### 2. PDP agency
+
+- **Outcome: not found officially.** No Perpres in the BPK 2026 Perpres list. Reports of 2026-11-04 to 2026-11-06 say the draft was at the final stage with the President and the agency was not formed; the ministry supervises in the meantime. No report of signature after early November was found. Gap 3 stays open.
+
+### 3. Decision 151/PUU-XXII/2024
+
+- **Outcome: verified.** The maintainer re-read the official BPK copy (160 pages). The Court granted the petition in full and held "dan" in UU PDP Art 53(1)(b) conditionally unconstitutional unless read as "dan/atau". Decided 2025-07-16, pronounced 2025-07-30. The Constitutional Court site still returns 403.
+
+### 4. Art 97 provider list
+
+- **Outcome: not found.** Permenkomdigi 5/2025 Art 97(1) (list) and 97(2)-(3) (requirements set by the minister) were re-read. The ministry's 2026 decree and regulation lists show neither (row 30); pse.komdigi.go.id has no such page. On this evidence the Art 102(a) one-year clock has not started.
+
+### 5. Candidate route to become a registered third-party cloud provider
+
+Candidate reading for ADR-0002 condition C1 and open question 6. Steps marked "inferred" are not stated in an article.
+
+1. **Private-scope PSE registration.** A cloud provider is a private-scope PSE (Permenkominfo 5/2020 Art 1(10)) and registers through OSS before operating (Arts 2-3, as amended by 10/2021). The form states where systems and data are processed and stored (Art 3(4)(h)). Art 12 sets cloud governance duties.
+2. **Registration with the ministry under Permenkomdigi 5/2025 Art 96(4) and 97.** No procedure or requirements have been published. Registered providers must be auditable (Art 96(6)). Whether step 1 alone counts as "registered with the ministry" is inferred and unconfirmed.
+3. **Location.** Open and restricted data go to the PDN, which may include third-party services (Art 87(4)(c)); that the provider's data centre must be in Indonesia is inferred from Art 87(1).
+4. **Certification.** No article read requires ISO 27001 or an SNI; the future ministerial requirements may add such terms (unverified).
+
 ## Gaps and follow-ups
 
 Candidate follow-up issues. None was created.
 
 1. **Register update.** Add PP 16/2026, Permenkomdigi 5/2025, Permendagri 102/2019 with 17/2023, PP 17/2025, Constitutional Court decision 151/PUU-XXII/2024, the region-code decree with its amendment, and the 2024 amendment of UU Desa. Add a reference-data row.
-2. **PP 33/2026. Still open after round 2.** Reported dates now agree (2026-07-16; in force 2027-01-16), but only in secondary sources. Obtain the signed copy from an official source and read its provisions on DPIA, officers, transfers, retention and breach notice.
-3. **PDP agency. Still open after round 2.** No official Perpres was found; reports conflict (submitted 2026-11-05 versus an unverified claim of signature). Define the interim recipient for breach notices (Art 46) once the position is checked on an official source.
+2. **PP 33/2026. Still open after round 3.** Reported dates now agree (2026-07-16; in force 2027-01-16), but only in secondary sources. Obtain the signed copy from an official source and read its provisions on DPIA, officers, transfers, retention and breach notice.
+3. **PDP agency. Still open after round 3.** No official Perpres was found; reports conflict (submitted 2026-11-05 versus an unverified claim of signature). Define the interim recipient for breach notices (Art 46) once the position is checked on an official source.
 4. **Older village rules. Partly resolved.** PP 16/2026 Arts 183-188 keep no implementing ministerial rules. The legal officer decides whether Permendagri 20/2018 and 47/2016 still apply on other grounds.
 5. **Roles.** Confirm that a Pemerintah Desa is a controller, a public-scope PSE and a public body, and what local Perdes or district decisions are needed. Decide whether a district-level or shared data-protection officer is acceptable under UU PDP Art 53.
 6. **Hosting. Partly resolved.** Round 2 read Permenkomdigi Arts 87, 96-97 and 101-102 and gave candidate readings for ADR-0002 Q1, Q2 and Q4. Still open: a published registered-provider list was not found, the village onboarding route is not in the articles, and the district-server question needs the legal officer or the ministry. Update ADR-0002 only by owner decision.
@@ -260,6 +294,10 @@ Candidate follow-up issues. None was created.
 12. **Institusi designation (new).** Permenkomdigi Art 3(4) ties an Institusi to a regulation. Decide whether the operator can be one, or whether the village stays the only public-scope PSE and the operator a hosting vendor.
 
 ## Changelog
+
+### 2026-12-05 - v0.3.0
+
+- Round 3 verification: PP 33/2026 reported by DPR but not in official databases; no PDP agency Perpres; decision 151/PUU-XXII/2024 ruling re-read; no Art 97 list or requirements in the ministry's 2026 lists; candidate route to become a registered cloud provider. Rows 6, 7, 22, 26 updated and row 30 added. Candidate only; no approval.
 
 ### 2026-12-05 - v0.2.0
 
