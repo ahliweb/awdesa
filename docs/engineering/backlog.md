@@ -2,12 +2,12 @@
 
 ## Metadata
 
-- Version: `v1.5.0`
+- Version: `v1.5.1`
 - Last updated: `2026-12-05`
-- Changeset: `Added sub-issues #95–#103 under #2 for desk research gaps 2–12 (owner instruction 2026-12-05). The 54 baseline issues are unchanged.`
+- Changeset: `Open-issue count corrected: 51 baseline plus nine sub-issues #95–#103, 60 open in total as of 2026-12-05.`
 - Tipe: `referensi`
 
-54 issues are registered: 14 foundation and governance issues and 40 product modules. As of 2026-12-05, #1, #13 and #14 are closed and 51 are open; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. Project tracking is described in [GitHub Project tracking](#github-project-tracking); approval work is never closed automatically. Update status only from evidence.
+54 issues are registered: 14 foundation and governance issues and 40 product modules. As of 2026-12-05, #1, #13 and #14 are closed and 51 are open. Nine follow-up sub-issues of #2 (#95–#103) were added on 2026-12-05 and are open, so 60 issues are open in total; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. Project tracking is described in [GitHub Project tracking](#github-project-tracking); approval work is never closed automatically. Update status only from evidence.
 
 ## Label taxonomy applied
 
@@ -172,6 +172,10 @@ Sub-issues are tracked on GitHub under their parent and are not part of the 54 b
 Verified on 2026-12-03 with a script over the table data: 54 unique IDs, all referenced dependencies exist, the directed dependency graph is acyclic, and the dependency data is identical to the previous version of this table. Specification path existence was verified when the backlog was first registered and was not re-run for this rewrite. This is planning validation only, not runtime, legal or security approval.
 
 ## Changelog
+
+### 2026-12-05 - v1.5.1
+
+- Corrected the open-issue count in the introduction to include sub-issues #95–#103 (60 open in total).
 
 ### 2026-12-05 - v1.5.0
 
