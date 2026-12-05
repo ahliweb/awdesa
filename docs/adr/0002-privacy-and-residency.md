@@ -2,14 +2,14 @@
 
 ## Metadata
 
-- Version: `v0.2.0`
+- Version: `v0.3.0`
 - Last updated: `2026-12-05`
-- Changeset: `Aligned the residency profile with Permenkomdigi 5/2025 as candidate requirements (registration, classification, location, encryption, cloud, retention, domain), added the 11-criteria trade-off analysis of hosting options and open legal questions (#87). Still Proposed.`
+- Changeset: `Recorded the owner's hosting choice of 2026-12-05 (AhliWeb-operated servers) with its conditions under the candidate reading of Permenkomdigi 5/2025 Arts 3, 87 and 96; refined R5 and the open questions from desk research round 2. Still Proposed.`
 - Tipe: `penjelasan`
 
 ## Status
 
-Proposed; legal and controller approval required. The candidate residency requirements below were added on 2026-12-05 from the [legal desk research](../compliance/legal-desk-research.md) and await the legal officer's verification on [issue #2](https://github.com/ahliweb/awdesa/issues/2). No hosting option is chosen. No real data is processed before signed approval is recorded there.
+Proposed; legal and controller approval required. The candidate residency requirements below were added on 2026-12-05 from the [legal desk research](../compliance/legal-desk-research.md) and await the legal officer's verification on [issue #2](https://github.com/ahliweb/awdesa/issues/2). On 2026-12-05 the product owner chose AhliWeb-operated servers as the hosting option, subject to the conditions in [Owner hosting choice](#owner-hosting-choice-2026-12-05). The legal officer has not confirmed it. No real data is processed before signed approval is recorded there.
 
 ## Context
 
@@ -42,7 +42,7 @@ Pending legal confirmation. Article references are to Permenkomdigi 5/2025 unles
 | R2 | Data is classified as open, restricted or closed | Art 64 | Every data category carries a classification that drives location, encryption and export rules |
 | R3 | Data stays in Indonesia; open and restricted data in PDN; closed data in PDN and/or at the institution | PP 71 Art 20(2); Art 87(3)-(5) | Storage is configurable per classification, so closed data can stay on an institution facility |
 | R4 | Restricted and closed data are encrypted at rest | Art 90 | Encryption at rest is on by default for these classes; keys stay with the operator |
-| R5 | Public-scope cloud is in PDN; third-party cloud providers must be registered with the ministry | Art 96; Art 102 for existing use | No commercial cloud is assumed; a third-party cloud is used only after legal confirmation |
+| R5 | Public-scope cloud is in PDN, which includes government cloud and registered third-party cloud; closed data only in a government data-centre facility or the Instansi's own computing centre | Arts 87(4)-(5), 96(1)-(4), 97(1); Art 102 for existing use | A third-party cloud holds open and restricted data only if it is on the ministry's registered list; never closed data |
 | R6 | Retention and destruction are set by the data-owning institution and the archive schedule | Art 94(3); UU 43/2009 Art 1(22) | Retention is configuration owned by the village, not a product default |
 | R7 | The public village site uses a `.desa.id` domain | Arts 32(4), 34 | Public website deployments (M37) expect a `.desa.id` name |
 
@@ -105,15 +105,37 @@ Scope: hosting options for a village deployment. H1 is PDN for all data. H2 is a
 
 **Recommendation (not a decision):** adopt the portable profile P, with PDN as the default target for open and restricted data, closed data in PDN or at the institution, and H3 only after the legal officer confirms Art 96 and the provider's registration. The owner and the legal officer choose; the choice is recorded here and on #2 before any real data.
 
+## Owner hosting choice (2026-12-05)
+
+In the standard choice dialog the product owner did not pick one of the offered options (P, H1, H2) and answered in free text: "server di ahliweb.com", meaning servers operated by AhliWeb. This is recorded as the owner's instruction, not as acceptance of the recommendation. It is a variant of H3 in which the provider is the project's maintainer.
+
+Under the candidate reading of the official text (desk research round 2, re-read by the maintainer in the BPK copy on 2026-12-05), it holds only under these conditions:
+
+| # | Condition | Source | State on 2026-12-05 |
+| --- | --- | --- | --- |
+| C1 | For open and restricted data, AhliWeb must be a third-party cloud provider registered with the ministry, which makes it part of PDN cloud | Arts 87(4)(c), 96(2)(b), 96(4), 97(1) | Not met: no registration; no published provider list found |
+| C2 | Closed data never sits on AhliWeb servers; it stays in a government data-centre facility or the village's or district's own computing centre | Art 87(3)(b), 87(5) | Design constraint; the portability rule keeps this possible |
+| C3 | AhliWeb runs the system as an appointed Institusi only if a regulation designates it, it holds a private-scope PSE registration, is an Indonesian legal entity and has a data centre in Indonesia | Art 3(3)-(4) | Not met: no designating regulation |
+| C4 | Every village using the service still registers as a public-scope PSE and classifies its data | Arts 4, 64, 96(7) | Per deployment |
+| C5 | The legal officer confirms this reading and the choice on #2 | AGENTS rule 7 | Open |
+
+Until C1, C3 (if used) and C5 are met, AhliWeb servers may host only development, demonstration and test deployments with synthetic data. The product stays portable so that a village can run on PDN or its own facility without code changes.
+
 ## Open questions for the legal officer and owner
 
 1. Does Art 87 require open and restricted village data to sit in PDN, given that Permendesa 13/2025 Art 24 places servers with the district or city?
-2. How does a village or district obtain PDN hosting, and is the list of registered cloud providers published (Arts 96-97)?
+2. How does a village or district obtain PDN hosting, and is the list of registered cloud providers published (Arts 96-97)? Desk research round 2: no onboarding procedure in the articles (left to the minister, Art 96(8)) and no published list found.
 3. May a managed-service provider run AWDesa as an appointed "Institusi" for the village (Art 1(28)), and what does that change for registration and contracts?
-4. Which deadline in Art 102 applies to existing third-party cloud use, and has it passed?
+4. Which deadline in Art 102 applies to existing third-party cloud use, and has it passed? Desk research round 2: Art 102(a) runs from publication of the list, which was not found; Art 102(b) depends on each contract.
 5. Who sets the classification of each data category: the village, the district or the data-owning ministry?
+6. Can AhliWeb become a registered third-party cloud provider (C1) or a designated Institusi (C3), and what would each take?
 
 ## Changelog
+
+### 2026-12-05 - v0.3.0
+
+- Recorded the owner's free-text hosting choice of 2026-12-05 (AhliWeb-operated servers) with conditions C1–C5 from Permenkomdigi 5/2025 Arts 3, 4, 64, 87, 96 and 97; synthetic data only on those servers until the conditions are met.
+- R5 refined with Arts 87(4)-(5) and 96-97; open questions 2 and 4 annotated from desk research round 2; question 6 added. Status stays Proposed.
 
 ### 2026-12-05 - v0.2.0
 

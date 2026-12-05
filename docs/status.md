@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v0.6.8`
+- Version: `v0.6.9`
 - Last updated: `2026-12-05`
-- Changeset: `#2: legal desk research v0.2.0 round 2 verifies more sources (PP 16/2026 closing articles, Permenkomdigi 5/2025 articles, FSF page); PP 33/2026 and the PDP agency stay unverified. No approval.`
+- Changeset: `Owner decisions 2026-12-05: hosting on AhliWeb servers with conditions (ADR-0002), family CI host (ADR-0006), Q5 product side (official annex). #13: PDKI searched (no identical mark). No legal approval or trademark clearance.`
 - Tipe: `referensi`
 
 ## Baseline
@@ -31,9 +31,9 @@ No application or template initialization, deployment, real data, live integrati
 ## Open items
 
 - F01 provenance review approved with conditions on 2026-12-04 ([#1](https://github.com/ahliweb/awdesa/issues/1), closed). Conditions met: requirement-to-source trace and DCO check; SBOM and dependency audit remain with [#8](https://github.com/ahliweb/awdesa/issues/8).
-- Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)): the maintainer draft (worksheet and register) is ready; the next step is the legal officer's review. The worksheet also carries the template audit questions Q1 (licence) and Q5 (region-code dataset) as checklist items 19 and 20, so one review covers them. A non-binding [legal desk research](compliance/legal-desk-research.md) draft from official online sources (2026-12-05) gives candidate lawful bases, PSE classification and Q1/Q5 findings, and is not legal advice or an approval; its v0.2.0 round 2 adds article-level candidate readings for the ADR-0002 questions, while PP 33/2026 and the PDP agency are still unverified from official sources. The [regulatory register](compliance/regulatory.md) v0.2.0 now lists the instruments it found (for example PP 16/2026 replacing PP 43/2014, Permenkomdigi 5/2025, and the amended region-code decree) and flags Permendagri 20/2018 and 47/2016 as pending legal reading ([#86](https://github.com/ahliweb/awdesa/issues/86)); [ADR-0002](adr/0002-privacy-and-residency.md) v0.2.0 carries the candidate Permenkomdigi 5/2025 residency requirements, an 11-criteria trade-off of hosting options and a recommended portable profile, still Proposed with no hosting option chosen ([#87](https://github.com/ahliweb/awdesa/issues/87)). Also open: trademark clearance, source/asset audit, residency decision and pilot agreements.
-- Template initialization ([#3](https://github.com/ahliweb/awdesa/issues/3)): the written [template audit](architecture/template-audit.md) at commit `73da2a40` is in place as draft input for gate 9. Four of the six questions (`apps/cms` sync model, CI model, commerce and storefront scope, ADR adoption) were decided by the product owner on 2026-12-05 and are recorded in [ADR-0005](adr/0005-template-initialization.md). Q1 (MIT code inside the AGPL-3.0-only product, qualified reviewer) and Q5 (region-code dataset as reference source, product owner and legal officer, [#2](https://github.com/ahliweb/awdesa/issues/2)) stay open. Product legs need a trusted CI host, so product pull requests wait for it ([#8](https://github.com/ahliweb/awdesa/issues/8)); no code is initialized.
-- Trademark review ([#13](https://github.com/ahliweb/awdesa/issues/13)): preliminary searches on 2026-12-05 in the WIPO Global Brand Database, which carries the DGIP national collection, found no identical or close mark for "awdesa" in classes 9, 35 or 42 (fuzzy and phonetic; details on #13). PDKI itself refused automated access and was not searched. This is not a clearance; a PDKI search and the qualified review remain open.
+- Legal review and regulatory mapping ([#2](https://github.com/ahliweb/awdesa/issues/2)): the maintainer draft (worksheet and register) is ready; the next step is the legal officer's review. The worksheet also carries the template audit questions Q1 (licence) and Q5 (region-code dataset) as checklist items 19 and 20, so one review covers them. A non-binding [legal desk research](compliance/legal-desk-research.md) draft from official online sources (2026-12-05) gives candidate lawful bases, PSE classification and Q1/Q5 findings, and is not legal advice or an approval; its v0.2.0 round 2 adds article-level candidate readings for the ADR-0002 questions, while PP 33/2026 and the PDP agency are still unverified from official sources. The [regulatory register](compliance/regulatory.md) v0.2.0 now lists the instruments it found (for example PP 16/2026 replacing PP 43/2014, Permenkomdigi 5/2025, and the amended region-code decree) and flags Permendagri 20/2018 and 47/2016 as pending legal reading ([#86](https://github.com/ahliweb/awdesa/issues/86)); [ADR-0002](adr/0002-privacy-and-residency.md) v0.2.0 carries the candidate Permenkomdigi 5/2025 residency requirements, an 11-criteria trade-off of hosting options and a recommended portable profile, still Proposed ([#87](https://github.com/ahliweb/awdesa/issues/87)). On 2026-12-05 the owner chose AhliWeb-operated servers; under the candidate reading this needs registration as a third-party cloud provider for open and restricted data, excludes closed data, and is limited to synthetic data until the legal officer confirms (conditions C1–C5 in ADR-0002 v0.3.0). Also open: trademark clearance, source/asset audit, residency decision and pilot agreements.
+- Template initialization ([#3](https://github.com/ahliweb/awdesa/issues/3)): the written [template audit](architecture/template-audit.md) at commit `73da2a40` is in place as draft input for gate 9. Four of the six questions (`apps/cms` sync model, CI model, commerce and storefront scope, ADR adoption) were decided by the product owner on 2026-12-05 and are recorded in [ADR-0005](adr/0005-template-initialization.md). Q1 (MIT code inside the AGPL-3.0-only product, qualified reviewer) stays open. Q5 is decided on the product side (official Kepmendagri annex only, owner 2026-12-05); its legal side stays with the legal officer ([#2](https://github.com/ahliweb/awdesa/issues/2)). The trusted CI host is the family CI host ([ADR-0006](adr/0006-trusted-ci-host.md), owner 2026-12-05), registered disabled until AWDesa has `tools/ci` and the host's readiness review passes, so product pull requests still wait ([#8](https://github.com/ahliweb/awdesa/issues/8)); no code is initialized.
+- Trademark review ([#13](https://github.com/ahliweb/awdesa/issues/13)): preliminary searches on 2026-12-05 in the WIPO Global Brand Database, which carries the DGIP national collection, found no identical or close mark for "awdesa" in classes 9, 35 or 42 (fuzzy and phonetic; details on #13). A PDKI search on 2026-12-05 (normal and phonetic, all statuses) found no identical mark in any class; phonetic matches in classes 9 and 35 (one each) and none in class 42 (details on #13). This is not a clearance; the qualified review and contact remain open.
 - Gate 9 (cross-spec review / Definition of Ready) has not been run for any slice, so no implementation sub-issue exists yet.
 
 ## Community and governance (verified 2026-12-04)
@@ -41,13 +41,17 @@ No application or template initialization, deployment, real data, live integrati
 - [GOVERNANCE](../GOVERNANCE.md) approved by the product owner.
 - Conduct handling and appeal process approved, case records kept two years after closure ([CODE_OF_CONDUCT](../CODE_OF_CONDUCT.md)). Role mailboxes published on 2026-12-04: awdesa-conduct@ahlikoding.com for conduct reports and awdesa-security@ahlikoding.com as security maintainer contact; GitHub channels remain as fallback. End-to-end delivery to the responders has not yet been tested.
 - Support and commercial service model approved ([service model](governance/service-model.md)); SLA, price and format values are still to be set before the first commercial offer.
-- Trademark clearance is pending: a preliminary web search found no identical name, but the official registers were not queried and a qualified review is required ([#13](https://github.com/ahliweb/awdesa/issues/13)). #13 is no longer blocked: its dependency on #8 was removed by owner decision on 2026-12-04.
+- Trademark clearance is pending: WIPO and PDKI searches found no identical mark, but a qualified review is required ([#13](https://github.com/ahliweb/awdesa/issues/13)). #13 is no longer blocked: its dependency on #8 was removed by owner decision on 2026-12-04.
 
 ## Maintaining this page
 
 Update from actual issues/PR evidence and signed decisions, not assumptions.
 
 ## Changelog
+
+### 2026-12-05 - v0.6.9
+
+- Owner decisions 2026-12-05: hosting on AhliWeb servers under conditions C1–C5 (ADR-0002 v0.3.0), family CI host (ADR-0006), Q5 product side. #13: PDKI search recorded. No legal approval or clearance.
 
 ### 2026-12-05 - v0.6.8
 
