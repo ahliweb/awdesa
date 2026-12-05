@@ -2,12 +2,12 @@
 
 ## Metadata
 
-- Version: `v1.3.0`
+- Version: `v1.4.0`
 - Last updated: `2026-12-05`
-- Changeset: `Added a sub-issues section listing the two documentation follow-ups of #2 from the legal desk research (#86 register update, #87 ADR-0002 residency alignment), created on owner decision 2026-12-05.`
+- Changeset: `#13 closed by owner decision 2026-12-05 (trademark searches recorded, no qualified clearance); issue counts updated. Sub-issues #86 and #87 marked closed.`
 - Tipe: `referensi`
 
-54 issues are registered: 14 foundation and governance issues and 40 product modules. As of 2026-12-04, #1 and #14 are closed and 52 are open; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. Project tracking is described in [GitHub Project tracking](#github-project-tracking); approval work is never closed automatically. Update status only from evidence.
+54 issues are registered: 14 foundation and governance issues and 40 product modules. As of 2026-12-05, #1, #13 and #14 are closed and 51 are open; no implementation is inferred. GitHub Issues are the work tracker; the [module catalog](../product/modules.md) and the [PRD](../product/PRD.md) define scope, and the [roadmap](../roadmap.md) defines phases and exit criteria. Stable dependency IDs (`AWDS-xxx`) are resolved to actual issue links in the table below. Completion type is code and evidence, human review or approval, or project configuration; a merge does not satisfy legal approval or UAT. Project tracking is described in [GitHub Project tracking](#github-project-tracking); approval work is never closed automatically. Update status only from evidence.
 
 ## Label taxonomy applied
 
@@ -104,7 +104,7 @@ Issue status rules:
 | AWDS-F10 | [#10](https://github.com/ahliweb/awdesa/issues/10) Public integration admission and data residency | Epic | `prioritas:P2`, `epik`, `area:compliance`, `area:platform`, `status:diblokir` | [F4 Expansion](https://github.com/ahliweb/awdesa/milestone/5) | [#2](https://github.com/ahliweb/awdesa/issues/2), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7) |
 | AWDS-F11 | [#11](https://github.com/ahliweb/awdesa/issues/11) Persona app PoC and decision | Task | `prioritas:P3`, `jenis:riset`, `ukuran:M`, `area:platform`, `area:design`, `status:diblokir` | [F5 Ecosystem](https://github.com/ahliweb/awdesa/milestone/6) | [#3](https://github.com/ahliweb/awdesa/issues/3), [#5](https://github.com/ahliweb/awdesa/issues/5), [#7](https://github.com/ahliweb/awdesa/issues/7) |
 | AWDS-F12 | [#12](https://github.com/ahliweb/awdesa/issues/12) Pilot, UAT and production readiness | Gate | `prioritas:P1`, `gerbang:15`, `area:governance`, `status:diblokir` | [F3 Pilot](https://github.com/ahliweb/awdesa/milestone/4) | [#2](https://github.com/ahliweb/awdesa/issues/2), [#4](https://github.com/ahliweb/awdesa/issues/4), [#5](https://github.com/ahliweb/awdesa/issues/5), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7), [#8](https://github.com/ahliweb/awdesa/issues/8), [#15](https://github.com/ahliweb/awdesa/issues/15), [#16](https://github.com/ahliweb/awdesa/issues/16), [#17](https://github.com/ahliweb/awdesa/issues/17), [#18](https://github.com/ahliweb/awdesa/issues/18), [#19](https://github.com/ahliweb/awdesa/issues/19), [#21](https://github.com/ahliweb/awdesa/issues/21), [#23](https://github.com/ahliweb/awdesa/issues/23), [#24](https://github.com/ahliweb/awdesa/issues/24), [#25](https://github.com/ahliweb/awdesa/issues/25), [#27](https://github.com/ahliweb/awdesa/issues/27), [#51](https://github.com/ahliweb/awdesa/issues/51) |
-| AWDS-F13 | [#13](https://github.com/ahliweb/awdesa/issues/13) Community governance and managed service model | Task | `prioritas:P2`, `jenis:docs`, `ukuran:M`, `area:governance` | [F5 Ecosystem](https://github.com/ahliweb/awdesa/milestone/6) | [#1](https://github.com/ahliweb/awdesa/issues/1); #8 removed by owner decision 2026-12-04 |
+| AWDS-F13 | [#13](https://github.com/ahliweb/awdesa/issues/13) Community governance and managed service model | Task | `prioritas:P2`, `jenis:docs`, `ukuran:M`, `area:governance` | [F5 Ecosystem](https://github.com/ahliweb/awdesa/milestone/6) | [#1](https://github.com/ahliweb/awdesa/issues/1); #8 removed by owner decision 2026-12-04. Closed 2026-12-05 by owner decision without qualified trademark clearance |
 | AWDS-F14 | [#14](https://github.com/ahliweb/awdesa/issues/14) Project planning and traceability (closed) | Task | `prioritas:P1`, `jenis:chore`, `ukuran:M`, `area:governance` | [F0 Discovery and legal](https://github.com/ahliweb/awdesa/milestone/1) | [#1](https://github.com/ahliweb/awdesa/issues/1) |
 | AWDS-M01 | [#15](https://github.com/ahliweb/awdesa/issues/15) Village profile | Epic | `prioritas:P1`, `epik`, `area:government`, `status:diblokir` | [F2 MVP](https://github.com/ahliweb/awdesa/milestone/3) | [#4](https://github.com/ahliweb/awdesa/issues/4), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7) |
 | AWDS-M02 | [#16](https://github.com/ahliweb/awdesa/issues/16) Organization | Epic | `prioritas:P1`, `epik`, `area:government`, `status:diblokir` | [F2 MVP](https://github.com/ahliweb/awdesa/milestone/3) | [#4](https://github.com/ahliweb/awdesa/issues/4), [#6](https://github.com/ahliweb/awdesa/issues/6), [#7](https://github.com/ahliweb/awdesa/issues/7) |
@@ -156,13 +156,17 @@ Sub-issues are tracked on GitHub under their parent and are not part of the 54 b
 | AWDS-F02/01 | [#86](https://github.com/ahliweb/awdesa/issues/86) Update regulatory register with 2024–2026 instruments | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:S`, `area:compliance` | Legal desk research gap 1; owner decision 2026-12-05 |
 | AWDS-F02/02 | [#87](https://github.com/ahliweb/awdesa/issues/87) Align ADR-0002 residency with Permenkomdigi 5/2025 | [#2](https://github.com/ahliweb/awdesa/issues/2) | `jenis:docs`, `prioritas:P1`, `ukuran:M`, `area:compliance` | Legal desk research gap 6; owner decision 2026-12-05 |
 
-Both are drafts for the legal officer; closing them does not close #2 or record a legal approval.
+Both are drafts for the legal officer and were closed on 2026-12-05 after their pull requests merged; closing them does not close #2 or record a legal approval.
 
 ## Verification
 
 Verified on 2026-12-03 with a script over the table data: 54 unique IDs, all referenced dependencies exist, the directed dependency graph is acyclic, and the dependency data is identical to the previous version of this table. Specification path existence was verified when the backlog was first registered and was not re-run for this rewrite. This is planning validation only, not runtime, legal or security approval.
 
 ## Changelog
+
+### 2026-12-05 - v1.4.0
+
+- #13 closed by owner decision on 2026-12-05 on the basis of the recorded WIPO and PDKI searches; no qualified trademark clearance. Issue counts updated (#1, #13 and #14 closed; 51 open). #86 and #87 marked closed.
 
 ### 2026-12-05 - v1.3.0
 
