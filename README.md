@@ -38,6 +38,7 @@ Bahasa Indonesia: [README.id.md](README.id.md).
 | [Regulatory register](docs/compliance/regulatory.md) | Obligations, controls and gate owners |
 | [Standards](docs/compliance/standards.md) | Professional control map, not certification |
 | [IP policy](docs/compliance/ip-policy.md) | Independent development, provenance and licensing |
+| [AI quality adoption profile](docs/compliance/ai-quality-adoption.md) | Evidence-first quality checks and concept-only licence boundaries for external references; adopts nothing |
 | [Provenance review worksheet](docs/compliance/provenance-review.md) | Draft instrument for the product owner's provenance and IP review (AWDS-F01) |
 | [Legal review worksheet](docs/compliance/legal-review-worksheet.md) | Draft instrument for the legal officer's regulatory review (AWDS-F02) |
 | [Legal desk research](docs/compliance/legal-desk-research.md) | Non-binding desk research with sources for the legal officer: candidate bases, PSE, MIT/AGPL, region codes (AWDS-F02) |
