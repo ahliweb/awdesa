@@ -40,6 +40,7 @@ Dokumen teknis ditulis dalam bahasa Inggris. Versi Inggris dari README ada di [R
 | [Register regulasi](docs/compliance/regulatory.md) | Kewajiban, kontrol dan pemilik gerbang |
 | [Standar](docs/compliance/standards.md) | Peta kontrol profesional, bukan sertifikasi |
 | [Kebijakan IP](docs/compliance/ip-policy.md) | Pengembangan independen, provenance dan lisensi |
+| [Profil adopsi kualitas AI](docs/compliance/ai-quality-adoption.md) | Pemeriksaan kualitas berbasis bukti dan batas lisensi referensi eksternal hanya sebagai konsep; tidak mengadopsi apa pun |
 | [Lembar kerja tinjauan provenance](docs/compliance/provenance-review.md) | Draf instrumen tinjauan provenance dan IP oleh pemilik produk (AWDS-F01) |
 | [Lembar kerja tinjauan hukum](docs/compliance/legal-review-worksheet.md) | Draf instrumen tinjauan regulasi oleh petugas hukum (AWDS-F02) |
 | [Riset meja hukum](docs/compliance/legal-desk-research.md) | Riset meja tidak mengikat beserta sumber untuk petugas hukum: calon dasar hukum, PSE, MIT/AGPL, kode wilayah (AWDS-F02) |
